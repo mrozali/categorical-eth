@@ -1,0 +1,91 @@
+========================================================================
+GATES
+========================================================================
+  [PASS] G0 fast_states(L=14) == fib_states_int
+  [PASS] G0 fast_states(L=16) == fib_states_int
+  H sparse loop: 0.0s, raw nnz = 27342
+  L=14 bounds: [-4.0002, -1.3688]  (a = 1.3420)
+  [PASS] G1 Chebyshev vs eigh evolution (L=14, t<=200): 2.853e-13  (tol 1e-09)
+  H sparse loop: 0.0s, raw nnz = 81808
+  L=16: D = 2207, H nnz = 33791
+  L=16 typicality: 1194 block matvecs, 0.4s (bounds a = 1.5538, c = -3.0733)
+  [PASS] G2 typicality vs exact C_eps(t) (L=16, R=4): 1.167e-02  (tol 0.05)
+        C_eps(0) exact = 0.160653, plateau = 0.148892, max|Im C_typ|/C(0) = 1.79e-03
+  [PASS] G2 typicality vs exact C_c2(t) (L=16, R=4): 1.476e-02  (tol 0.05)
+        C_c2(0) exact = 0.033386, plateau = 0.023233, max|Im C_typ|/C(0) = 5.27e-03
+  [PASS] G2 typicality vs exact C_j(t) (L=16, R=4): 1.646e-02  (tol 0.05)
+        C_j(0) exact = 0.011271, plateau = 0.000000, max|Im C_typ|/C(0) = 8.21e-03
+  [WARN] G3 L=16 pair-FT vs exact connected shape, eps (t<=20, 8575 pairs): 3.295e-01  (tol 0.2)
+  [WARN] G3 L=16 pair-FT vs exact connected shape, c2 (t<=20, 8575 pairs): 2.368e-01  (tol 0.2)
+  [WARN] G3 L=16 pair-FT vs exact connected shape, j (t<=20, 8575 pairs): 2.218e-01  (tol 0.2)
+
+GATES: ALL PASS
+
+Loading L=22 pooled pairs and building C_ETH(t) ...
+  W- eps: 2000000 pairs, omega in [3.04e-05, 0.86]
+  W- c2: 2000000 pairs, omega in [3.04e-05, 0.86]
+  W- j: 2000000 pairs, omega in [3.04e-05, 0.86]
+  (2s)
+
+========================================================================
+PRODUCTION  L = 26,  lambda = 1.25
+========================================================================
+  D = 271443  (0s enumeration+chain)
+  H sparse loop: 0.4s, raw nnz = 16350282
+  H nnz = 6583879  (1s)
+  observables built  (6s)
+  Lanczos bounds: [-7.429854, -2.530089]  ->  a = 2.4989, c = -4.9800;  ~499+ Chebyshev terms total
+  exact C_eps(0) = Tr O^2/D = 0.154978,  Tr O/D = 0.381966
+  exact C_c2(0) = Tr O^2/D = 0.028728,  Tr O/D = 0.145898
+  exact C_j(0) = Tr O^2/D = 0.006936,  Tr O/D = 0.000000
+    [L=26] t =    0.000  (1/57, 0 block matvecs, 0s)
+    [L=26] t =    0.263  (9/57, 60 block matvecs, 4s)
+    [L=26] t =    0.795  (17/57, 130 block matvecs, 9s)
+    [L=26] t =    2.401  (25/57, 222 block matvecs, 15s)
+    [L=26] t =    7.254  (33/57, 350 block matvecs, 24s)
+    [L=26] t =   21.914  (41/57, 543 block matvecs, 37s)
+    [L=26] t =   66.203  (49/57, 868 block matvecs, 58s)
+    [L=26] t =  200.000  (57/57, 1505 block matvecs, 100s)
+  done: 1505 block matvecs, 107s total
+  C_eps(0): typ 0.155003 vs exact 0.154978  (rel dev 1.65e-04);  plateau est (t>=60) = 0.146592
+  C_c2(0): typ 0.028733 vs exact 0.028728  (rel dev 1.55e-04);  plateau est (t>=60) = 0.021612
+  C_j(0): typ 0.006928 vs exact 0.006936  (rel dev 1.16e-03);  plateau est (t>=60) = 0.000086
+
+  --- summary L = 26: normalized connected C(t) vs C_ETH(t) from L=22 W- pairs ---
+    eps: max|Chat - C_ETH| = 0.2295 (t in [1,5]), 0.2145 (t in [5,20]), 0.0629 (t in [20,200])
+    c2: max|Chat - C_ETH| = 0.1663 (t in [1,5]), 0.1658 (t in [5,20]), 0.0467 (t in [20,200])
+    j: max|Chat - C_ETH| = 0.2162 (t in [1,5]), 0.1952 (t in [5,20]), 0.0359 (t in [20,200])
+  -> eth_dyn_L26_lam1.25.npz
+
+========================================================================
+PRODUCTION  L = 28,  lambda = 1.25
+========================================================================
+  D = 710647  (1s enumeration+chain)
+  H sparse loop: 1.5s, raw nnz = 46098332
+  H nnz = 18508063  (2s)
+  observables built  (17s)
+  Lanczos bounds: [-8.015322, -2.717374]  ->  a = 2.7020, c = -5.3663;  ~540+ Chebyshev terms total
+  exact C_eps(0) = Tr O^2/D = 0.154329,  Tr O/D = 0.381966
+  exact C_c2(0) = Tr O^2/D = 0.028197,  Tr O/D = 0.145898
+  exact C_j(0) = Tr O^2/D = 0.006441,  Tr O/D = 0.000000
+    [L=28] t =    0.000  (1/57, 0 block matvecs, 0s)
+    [L=28] t =    0.263  (9/57, 61 block matvecs, 12s)
+    [L=28] t =    0.795  (17/57, 133 block matvecs, 27s)
+    [L=28] t =    2.401  (25/57, 226 block matvecs, 45s)
+    [L=28] t =    7.254  (33/57, 357 block matvecs, 69s)
+    [L=28] t =   21.914  (41/57, 556 block matvecs, 107s)
+    [L=28] t =   66.203  (49/57, 897 block matvecs, 170s)
+    [L=28] t =  200.000  (57/57, 1570 block matvecs, 294s)
+  done: 1570 block matvecs, 313s total
+  C_eps(0): typ 0.154410 vs exact 0.154329  (rel dev 5.25e-04);  plateau est (t>=60) = 0.146556
+  C_c2(0): typ 0.028212 vs exact 0.028197  (rel dev 5.27e-04);  plateau est (t>=60) = 0.021579
+  C_j(0): typ 0.006451 vs exact 0.006441  (rel dev 1.56e-03);  plateau est (t>=60) = 0.000063
+
+  --- summary L = 28: normalized connected C(t) vs C_ETH(t) from L=22 W- pairs ---
+    eps: max|Chat - C_ETH| = 0.2299 (t in [1,5]), 0.2141 (t in [5,20]), 0.0610 (t in [20,200])
+    c2: max|Chat - C_ETH| = 0.1669 (t in [1,5]), 0.1661 (t in [5,20]), 0.0429 (t in [20,200])
+    j: max|Chat - C_ETH| = 0.2133 (t in [1,5]), 0.1919 (t in [5,20]), 0.0336 (t in [20,200])
+  -> eth_dyn_L28_lam1.25.npz
+wrote eth_dynamics_minimal.png
+
+DONE.

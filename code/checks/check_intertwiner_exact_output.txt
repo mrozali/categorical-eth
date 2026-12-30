@@ -1,0 +1,522 @@
+=== L = 6: rebuilding Vm, Q1, U (noncentral_tube construction) ===
+  dims: untw (W+, W-) = (5, 13);  tw (1,2,3) = (13, 8, 8)
+  H sparse loop: 0.0s, raw nnz = 132
+  H sparse loop: 0.0s, raw nnz = 252
+  H sparse loop: 0.0s, raw nnz = 252
+  [PASS] lam=0.0: sigma_untw(tau) == sigma_tw(1): 2.22e-15
+  [PASS] lam=0.8: sigma_untw(tau) == sigma_tw(1): 2.00e-15
+  [PASS] lam=1.25: sigma_untw(tau) == sigma_tw(1): 1.11e-15
+  block pairing k_tw -> -k_untw; in-block phase-alignment residual = 2.22e-15
+  [DIAGNOSTIC] connected components of the H(0.8)-adjacency graph per momentum block (kt, dim, n_components):
+    (0,3,1), (1,2,1), (2,2,1), (3,2,1), (4,2,1), (5,2,1)
+  [DIAGNOSTIC] every momentum block is a single H(0.8)-connected component: U's phase is fully pinned (up to one overall phase per block) by this Hamiltonian pair.
+  [PASS] per-block phase alignment (H(0.8)) consistent: 2.22e-15
+  [PASS] CANONICITY: blockwise U intertwines H(0.0) (unused in construction): 8.06e-15
+  [PASS] U unitary: 8.21e-15
+  [PASS] U intertwines H(1.25): 1.19e-14
+  [PASS] U intertwines H(0.8): 1.51e-14
+  [PASS] U intertwines H(0.0) (full-sector check): 2.33e-14
+
+  === K-completion (antiunitary lattice reflection) at L = 6 ===
+  twisted reflection center calibrated (ANTIUNITARY criterion K H* K^dag = H): D = 3 (residual 3.91e-15)
+  full scan (D:res) = 0:1.6e+00, 1:2.2e+00, 2:2.0e+00, 3:3.9e-15, 4:2.0e+00, 5:2.2e+00, 6:1.6e+00
+  [PASS] K_untw^2 = I: 0.00e+00
+  [PASS] K_tw^2 = I: 0.00e+00
+  [PASS] K_untw H_untw(lam=0.0)* K_untw^dag = H_untw (antiunitary): 0.00e+00
+  [PASS] K_tw H_tw(lam=0.0)* K_tw^dag = H_tw (antiunitary): 6.86e-15
+  [PASS] K_untw H_untw(lam=0.8)* K_untw^dag = H_untw (antiunitary): 0.00e+00
+  [PASS] K_tw H_tw(lam=0.8)* K_tw^dag = H_tw (antiunitary): 4.80e-15
+  [PASS] K_untw H_untw(lam=1.25)* K_untw^dag = H_untw (antiunitary): 1.36e-16
+  [PASS] K_tw H_tw(lam=1.25)* K_tw^dag = H_tw (antiunitary): 3.91e-15
+  [PASS] K_untw|_Vm unitary (Vm is A-invariant): 4.06e-15
+  [PASS] K_tw|_Q1 unitary (Q1 is A-invariant): 2.60e-15
+  [PASS] K_untw|_Vm antiunitary involution (K K* = I): 4.02e-15
+  [PASS] K_tw|_Q1 antiunitary involution (K K* = I): 2.55e-15
+  ||U_Honly K_tw U_Honly^T - K_untw||_F (GLOBAL, before K-fix, antiunitary transport U (.) U^T) = <basis-dependent>
+  [NOTE] this is O(1) at EVERY block, not just flagged ones: phase_align's arbitrary per-block phase seed is invisible to H
+  [NOTE] (which only constrains RELATIVE phases) but not to the antiunitary K-transport law (sensitive to the SQUARE of that phase) -- this uniform effect is harmless for eps/c2/j, which are momentum-block-diagonal and never see a block's overall phase; see per-block fix below.
+  per-block fix (only changes RELATIVE phase between H(0.8)-components; ncomp=1 blocks get a harmless uniform per-block phase only):
+    kt= 0 (SELF-CONJ, dim  3, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=7.995e-15
+    kt= 1 (         , dim  2, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=1.307e-15
+    kt= 2 (         , dim  2, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=2.314e-15
+    kt= 3 (SELF-CONJ, dim  2, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=8.622e-16
+    kt= 4 (         , dim  2, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=2.849e-15
+    kt= 5 (         , dim  2, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=3.291e-15
+  [PASS] U_K unitary: 8.30e-15
+  [PASS] U_K STILL intertwines H(lam=0.0) after K-completion: 2.48e-14
+  [PASS] U_K STILL intertwines H(lam=0.8) after K-completion: 1.59e-14
+  [PASS] U_K STILL intertwines H(lam=1.25) after K-completion: 1.25e-14
+  ||U_K K_tw U_K^T - K_untw||_F (GLOBAL, AFTER K-completion) = 1.188e-14
+
+=== L=6 ===  c^2 = 0.0505592079867102  1/c^2 = 19.778790843852928
+  range: W1 1.000000000000000  W2 2.0e-15  W3 1.8e-15
+  partial isometry: ||E^dag E - P_-|| = 5.72e-15   ||E E^dag - Pi_1|| = 8.93e-15
+  lam=0.0: ||H_tw E - E H_u|| = 7.47e-15
+  lam=0.8: ||H_tw E - E H_u|| = 4.59e-15
+  lam=1.25: ||H_tw E - E H_u|| = 3.10e-15
+  covariance T_tw E T_u^-1 = a E: a = 1.000000000000+0.000000000000j  resid 4.41e-15
+  unprojected Y: fraction sourced from W_+ = 0.218038
+    block kt=0: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=2.3e-15
+    block kt=1: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.5e-15
+    block kt=2: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.0e-15
+    block kt=3: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.8e-15
+    block kt=4: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.5e-15
+    block kt=5: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.3e-15
+  transport eps: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 2.26e-15
+  transport c: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 2.13e-15
+  transport j: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 2.23e-15
+
+=== L = 7: rebuilding Vm, Q1, U (noncentral_tube construction) ===
+  dims: untw (W+, W-) = (8, 21);  tw (1,2,3) = (21, 13, 13)
+  H sparse loop: 0.0s, raw nnz = 245
+  H sparse loop: 0.0s, raw nnz = 469
+  H sparse loop: 0.0s, raw nnz = 469
+  [PASS] lam=0.0: sigma_untw(tau) == sigma_tw(1): 3.11e-15
+  [PASS] lam=0.8: sigma_untw(tau) == sigma_tw(1): 2.66e-15
+  [PASS] lam=1.25: sigma_untw(tau) == sigma_tw(1): 2.44e-15
+  block pairing k_tw -> -k_untw; in-block phase-alignment residual = 1.87e-13
+  [DIAGNOSTIC] connected components of the H(0.8)-adjacency graph per momentum block (kt, dim, n_components):
+    (0,3,1), (1,3,1), (2,3,1), (3,3,1), (4,3,1), (5,3,1), (6,3,1)
+  [DIAGNOSTIC] every momentum block is a single H(0.8)-connected component: U's phase is fully pinned (up to one overall phase per block) by this Hamiltonian pair.
+  [PASS] per-block phase alignment (H(0.8)) consistent: 1.87e-13
+  [PASS] CANONICITY: blockwise U intertwines H(0.0) (unused in construction): 7.33e-13
+  [PASS] U unitary: 1.56e-14
+  [PASS] U intertwines H(1.25): 2.47e-14
+  [PASS] U intertwines H(0.8): 2.85e-13
+  [PASS] U intertwines H(0.0) (full-sector check): 7.89e-13
+
+  === K-completion (antiunitary lattice reflection) at L = 7 ===
+  twisted reflection center calibrated (ANTIUNITARY criterion K H* K^dag = H): D = 0 (residual 2.07e+00)
+  full scan (D:res) = 0:2.1e+00, 1:2.7e+00, 2:2.7e+00, 3:2.1e+00, 4:2.1e+00, 5:2.7e+00, 6:2.7e+00, 7:2.1e+00
+  [PASS] K_untw^2 = I: 0.00e+00
+  [PASS] K_tw^2 = I: 0.00e+00
+  [PASS] K_untw H_untw(lam=0.0)* K_untw^dag = H_untw (antiunitary): 0.00e+00
+  [FAIL] K_tw H_tw(lam=0.0)* K_tw^dag = H_tw (antiunitary): 6.66e+00
+  [PASS] K_untw H_untw(lam=0.8)* K_untw^dag = H_untw (antiunitary): 0.00e+00
+  [FAIL] K_tw H_tw(lam=0.8)* K_tw^dag = H_tw (antiunitary): 2.89e+00
+  [PASS] K_untw H_untw(lam=1.25)* K_untw^dag = H_untw (antiunitary): 2.08e-16
+  [FAIL] K_tw H_tw(lam=1.25)* K_tw^dag = H_tw (antiunitary): 2.07e+00
+  [PASS] K_untw|_Vm unitary (Vm is A-invariant): 6.63e-15
+  [FAIL] K_tw|_Q1 unitary (Q1 is A-invariant): 2.23e+00
+  [PASS] K_untw|_Vm antiunitary involution (K K* = I): 6.62e-15
+  [FAIL] K_tw|_Q1 antiunitary involution (K K* = I): 2.23e+00
+  ||U_Honly K_tw U_Honly^T - K_untw||_F (GLOBAL, before K-fix, antiunitary transport U (.) U^T) = <basis-dependent>
+  [NOTE] this is O(1) at EVERY block, not just flagged ones: phase_align's arbitrary per-block phase seed is invisible to H
+  [NOTE] (which only constrains RELATIVE phases) but not to the antiunitary K-transport law (sensitive to the SQUARE of that phase) -- this uniform effect is harmless for eps/c2/j, which are momentum-block-diagonal and never see a block's overall phase; see per-block fix below.
+  per-block fix (only changes RELATIVE phase between H(0.8)-components; ncomp=1 blocks get a harmless uniform per-block phase only):
+    kt= 0: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 2.08e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 1: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.31e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 2: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.21e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 3: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 6.49e-02) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 4: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.35e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 5: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 9.48e-02) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 6: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.82e-01) -- SKIPPING K-fix for this block, Ub unchanged
+  [PASS] U_K unitary: 1.56e-14
+  [PASS] U_K STILL intertwines H(lam=0.0) after K-completion: 7.89e-13
+  [PASS] U_K STILL intertwines H(lam=0.8) after K-completion: 2.85e-13
+  [PASS] U_K STILL intertwines H(lam=1.25) after K-completion: 2.47e-14
+  ||U_K K_tw U_K^T - K_untw||_F (GLOBAL, AFTER K-completion) = <basis-dependent>
+
+=== L=7 ===  c^2 = 0.0505592079867102  1/c^2 = 19.778790843852928
+  range: W1 1.000000000000000  W2 2.9e-15  W3 3.0e-15
+  partial isometry: ||E^dag E - P_-|| = 7.51e-15   ||E E^dag - Pi_1|| = 1.49e-14
+  lam=0.0: ||H_tw E - E H_u|| = 1.14e-14
+  lam=0.8: ||H_tw E - E H_u|| = 6.77e-15
+  lam=1.25: ||H_tw E - E H_u|| = 4.99e-15
+  covariance T_tw E T_u^-1 = a E: a = 1.000000000000+0.000000000000j  resid 6.72e-15
+  unprojected Y: fraction sourced from W_+ = 0.179277
+    block kt=0: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.6e-15
+    block kt=1: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.8e-14
+    block kt=2: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=3.2e-15
+    block kt=3: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=3.0e-13
+    block kt=4: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.1e-13
+    block kt=5: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=5.9e-15
+    block kt=6: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.9e-14
+  transport eps: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 3.23e-15
+  transport c: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 2.91e-15
+  transport j: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 3.14e-15
+
+=== L = 8: rebuilding Vm, Q1, U (noncentral_tube construction) ===
+  dims: untw (W+, W-) = (13, 34);  tw (1,2,3) = (34, 21, 21)
+  H sparse loop: 0.0s, raw nnz = 456
+  H sparse loop: 0.0s, raw nnz = 872
+  H sparse loop: 0.0s, raw nnz = 872
+  [PASS] lam=0.0: sigma_untw(tau) == sigma_tw(1): 3.55e-15
+  [PASS] lam=0.8: sigma_untw(tau) == sigma_tw(1): 3.11e-15
+  [PASS] lam=1.25: sigma_untw(tau) == sigma_tw(1): 2.22e-15
+  block pairing k_tw -> -k_untw; in-block phase-alignment residual = 1.38e-14
+  [DIAGNOSTIC] connected components of the H(0.8)-adjacency graph per momentum block (kt, dim, n_components):
+    (0,5,1), (1,4,1), (2,4,1), (3,4,1), (4,5,2), (5,4,1), (6,4,1), (7,4,1)
+  [DIAGNOSTIC] 1 block(s) have >1 connected component: H(0.8) does NOT connect all H(1.25)-eigenstates within that momentum block, so U carries an UNRESOLVED relative phase between those components (invisible to any H-only gate, since H is block-diagonal in momentum and has no cross-component matrix elements to test). An observable whose matrix elements
+  [DIAGNOSTIC] connect across those unresolved components will fail the phased test below even though it is isospectral / passes the independent per-block moduli test.
+  [PASS] per-block phase alignment (H(0.8)) consistent: 1.38e-14
+  [PASS] CANONICITY: blockwise U intertwines H(0.0) (unused in construction): 9.78e-14
+  [PASS] U unitary: 2.20e-14
+  [PASS] U intertwines H(1.25): 3.76e-14
+  [PASS] U intertwines H(0.8): 7.34e-14
+  [PASS] U intertwines H(0.0) (full-sector check): 1.67e-13
+
+  === K-completion (antiunitary lattice reflection) at L = 8 ===
+  twisted reflection center calibrated (ANTIUNITARY criterion K H* K^dag = H): D = 4 (residual 9.67e-15)
+  full scan (D:res) = 0:2.6e+00, 1:3.5e+00, 2:3.5e+00, 3:3.1e+00, 4:9.7e-15, 5:3.1e+00, 6:3.5e+00, 7:3.5e+00, 8:2.6e+00
+  [PASS] K_untw^2 = I: 0.00e+00
+  [PASS] K_tw^2 = I: 0.00e+00
+  [PASS] K_untw H_untw(lam=0.0)* K_untw^dag = H_untw (antiunitary): 1.26e-15
+  [PASS] K_tw H_tw(lam=0.0)* K_tw^dag = H_tw (antiunitary): 1.86e-14
+  [PASS] K_untw H_untw(lam=0.8)* K_untw^dag = H_untw (antiunitary): 1.47e-15
+  [PASS] K_tw H_tw(lam=0.8)* K_tw^dag = H_tw (antiunitary): 1.26e-14
+  [PASS] K_untw H_untw(lam=1.25)* K_untw^dag = H_untw (antiunitary): 1.29e-15
+  [PASS] K_tw H_tw(lam=1.25)* K_tw^dag = H_tw (antiunitary): 9.67e-15
+  [PASS] K_untw|_Vm unitary (Vm is A-invariant): 7.97e-15
+  [PASS] K_tw|_Q1 unitary (Q1 is A-invariant): 4.80e-15
+  [PASS] K_untw|_Vm antiunitary involution (K K* = I): 7.88e-15
+  [PASS] K_tw|_Q1 antiunitary involution (K K* = I): 4.75e-15
+  ||U_Honly K_tw U_Honly^T - K_untw||_F (GLOBAL, before K-fix, antiunitary transport U (.) U^T) = <basis-dependent>
+  [NOTE] this is O(1) at EVERY block, not just flagged ones: phase_align's arbitrary per-block phase seed is invisible to H
+  [NOTE] (which only constrains RELATIVE phases) but not to the antiunitary K-transport law (sensitive to the SQUARE of that phase) -- this uniform effect is harmless for eps/c2/j, which are momentum-block-diagonal and never see a block's overall phase; see per-block fix below.
+  per-block fix (only changes RELATIVE phase between H(0.8)-components; ncomp=1 blocks get a harmless uniform per-block phase only):
+    kt= 0 (SELF-CONJ, dim  5, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=2.077e-14
+    kt= 1 (         , dim  4, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=6.325e-14
+    kt= 2 (         , dim  4, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=2.085e-14
+    kt= 3 (         , dim  4, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=6.831e-14
+    kt= 4 (SELF-CONJ, dim  5, ncomp_H(0.8)=2): [K]_before=<basis-dependent>  [K]_after=4.151e-14, per-component phases/pi = [<basis-dependent>, <basis-dependent>]
+    kt= 5 (         , dim  4, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=3.909e-14
+    kt= 6 (         , dim  4, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=5.152e-14
+    kt= 7 (         , dim  4, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=3.360e-14
+  [PASS] U_K unitary: 2.15e-14
+  [PASS] U_K STILL intertwines H(lam=0.0) after K-completion: 1.61e-13
+  [PASS] U_K STILL intertwines H(lam=0.8) after K-completion: 7.08e-14
+  [PASS] U_K STILL intertwines H(lam=1.25) after K-completion: 3.67e-14
+  ||U_K K_tw U_K^T - K_untw||_F (GLOBAL, AFTER K-completion) = 1.297e-13
+
+=== L=8 ===  c^2 = 0.0505592079867102  1/c^2 = 19.778790843852942
+  range: W1 1.000000000000000  W2 3.5e-15  W3 3.4e-15
+  partial isometry: ||E^dag E - P_-|| = 9.66e-15   ||E E^dag - Pi_1|| = 1.59e-14
+  lam=0.0: ||H_tw E - E H_u|| = 1.61e-14
+  lam=0.8: ||H_tw E - E H_u|| = 9.95e-15
+  lam=1.25: ||H_tw E - E H_u|| = 7.28e-15
+  covariance T_tw E T_u^-1 = a E: a = 1.000000000000+0.000000000000j  resid 8.03e-15
+  unprojected Y: fraction sourced from W_+ = 0.166096
+    block kt=0: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=6.8e-15
+    block kt=1: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.6e-14
+    block kt=2: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=6.2e-15
+    block kt=3: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.8e-14
+    block kt=4: E21_spec K_u = z * E21_cov,  |z|=<basis-dependent> arg/pi=<basis-dependent>  resid=<basis-dependent>
+    block kt=5: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.0e-14
+    block kt=6: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.4e-14
+    block kt=7: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.3e-14
+  transport eps: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 2.63e-15
+  transport c: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 2.31e-15
+  transport j: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 2.49e-15
+
+=== L = 9: rebuilding Vm, Q1, U (noncentral_tube construction) ===
+  dims: untw (W+, W-) = (21, 55);  tw (1,2,3) = (55, 34, 34)
+  H sparse loop: 0.0s, raw nnz = 828
+  H sparse loop: 0.0s, raw nnz = 1584
+  H sparse loop: 0.0s, raw nnz = 1584
+  [PASS] lam=0.0: sigma_untw(tau) == sigma_tw(1): 6.22e-15
+  [PASS] lam=0.8: sigma_untw(tau) == sigma_tw(1): 4.88e-15
+  [PASS] lam=1.25: sigma_untw(tau) == sigma_tw(1): 3.55e-15
+  block pairing k_tw -> -k_untw; in-block phase-alignment residual = 2.09e-14
+  [DIAGNOSTIC] connected components of the H(0.8)-adjacency graph per momentum block (kt, dim, n_components):
+    (0,7,2), (1,6,1), (2,6,1), (3,6,1), (4,6,1), (5,6,1), (6,6,1), (7,6,1), (8,6,1)
+  [DIAGNOSTIC] 1 block(s) have >1 connected component: H(0.8) does NOT connect all H(1.25)-eigenstates within that momentum block, so U carries an UNRESOLVED relative phase between those components (invisible to any H-only gate, since H is block-diagonal in momentum and has no cross-component matrix elements to test). An observable whose matrix elements
+  [DIAGNOSTIC] connect across those unresolved components will fail the phased test below even though it is isospectral / passes the independent per-block moduli test.
+  [PASS] per-block phase alignment (H(0.8)) consistent: 2.09e-14
+  [PASS] CANONICITY: blockwise U intertwines H(0.0) (unused in construction): 1.72e-13
+  [PASS] U unitary: 3.79e-14
+  [PASS] U intertwines H(1.25): 7.33e-14
+  [PASS] U intertwines H(0.8): 1.30e-13
+  [PASS] U intertwines H(0.0) (full-sector check): 2.79e-13
+
+  === K-completion (antiunitary lattice reflection) at L = 9 ===
+  twisted reflection center calibrated (ANTIUNITARY criterion K H* K^dag = H): D = 0 (residual 3.35e+00)
+  full scan (D:res) = 0:3.4e+00, 1:4.5e+00, 2:4.5e+00, 3:4.5e+00, 4:3.4e+00, 5:3.4e+00, 6:4.5e+00, 7:4.5e+00, 8:4.5e+00, 9:3.4e+00
+  [PASS] K_untw^2 = I: 0.00e+00
+  [PASS] K_tw^2 = I: 0.00e+00
+  [PASS] K_untw H_untw(lam=0.0)* K_untw^dag = H_untw (antiunitary): 2.59e-15
+  [FAIL] K_tw H_tw(lam=0.0)* K_tw^dag = H_tw (antiunitary): 1.08e+01
+  [PASS] K_untw H_untw(lam=0.8)* K_untw^dag = H_untw (antiunitary): 2.59e-15
+  [FAIL] K_tw H_tw(lam=0.8)* K_tw^dag = H_tw (antiunitary): 4.69e+00
+  [PASS] K_untw H_untw(lam=1.25)* K_untw^dag = H_untw (antiunitary): 2.62e-15
+  [FAIL] K_tw H_tw(lam=1.25)* K_tw^dag = H_tw (antiunitary): 3.35e+00
+  [PASS] K_untw|_Vm unitary (Vm is A-invariant): 1.27e-14
+  [FAIL] K_tw|_Q1 unitary (Q1 is A-invariant): 3.60e+00
+  [PASS] K_untw|_Vm antiunitary involution (K K* = I): 1.27e-14
+  [FAIL] K_tw|_Q1 antiunitary involution (K K* = I): 3.60e+00
+  ||U_Honly K_tw U_Honly^T - K_untw||_F (GLOBAL, before K-fix, antiunitary transport U (.) U^T) = <basis-dependent>
+  [NOTE] this is O(1) at EVERY block, not just flagged ones: phase_align's arbitrary per-block phase seed is invisible to H
+  [NOTE] (which only constrains RELATIVE phases) but not to the antiunitary K-transport law (sensitive to the SQUARE of that phase) -- this uniform effect is harmless for eps/c2/j, which are momentum-block-diagonal and never see a block's overall phase; see per-block fix below.
+  per-block fix (only changes RELATIVE phase between H(0.8)-components; ncomp=1 blocks get a harmless uniform per-block phase only):
+    kt= 0: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.54e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 1: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.52e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 2: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.41e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 3: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.14e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 4: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.30e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 5: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.26e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 6: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.03e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 7: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.51e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 8: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.12e-01) -- SKIPPING K-fix for this block, Ub unchanged
+  [PASS] U_K unitary: 3.79e-14
+  [PASS] U_K STILL intertwines H(lam=0.0) after K-completion: 2.79e-13
+  [PASS] U_K STILL intertwines H(lam=0.8) after K-completion: 1.30e-13
+  [PASS] U_K STILL intertwines H(lam=1.25) after K-completion: 7.33e-14
+  ||U_K K_tw U_K^T - K_untw||_F (GLOBAL, AFTER K-completion) = <basis-dependent>
+
+=== L=9 ===  c^2 = 0.0505592079867102  1/c^2 = 19.778790843852949
+  range: W1 1.000000000000001  W2 6.0e-15  W3 4.5e-15
+  partial isometry: ||E^dag E - P_-|| = 1.38e-14   ||E E^dag - Pi_1|| = 1.63e-13
+  lam=0.0: ||H_tw E - E H_u|| = 2.66e-14
+  lam=0.8: ||H_tw E - E H_u|| = 1.54e-14
+  lam=1.25: ||H_tw E - E H_u|| = 1.16e-14
+  covariance T_tw E T_u^-1 = a E: a = 1.000000000000+0.000000000000j  resid 1.35e-14
+  unprojected Y: fraction sourced from W_+ = 0.148154
+    block kt=0: E21_spec K_u = z * E21_cov,  |z|=<basis-dependent> arg/pi=<basis-dependent>  resid=<basis-dependent>
+    block kt=1: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.8e-14
+    block kt=2: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.3e-14
+    block kt=3: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.9e-14
+    block kt=4: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=3.4e-14
+    block kt=5: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.5e-14
+    block kt=6: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.1e-14
+    block kt=7: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=2.3e-14
+    block kt=8: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.7e-14
+  transport eps: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 2.22e-14
+  transport c: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 2.10e-14
+  transport j: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 2.36e-14
+
+=== L = 10: rebuilding Vm, Q1, U (noncentral_tube construction) ===
+  dims: untw (W+, W-) = (34, 89);  tw (1,2,3) = (89, 55, 55)
+  H sparse loop: 0.0s, raw nnz = 1490
+  H sparse loop: 0.0s, raw nnz = 2850
+  H sparse loop: 0.0s, raw nnz = 2850
+  [PASS] lam=0.0: sigma_untw(tau) == sigma_tw(1): 1.42e-14
+  [PASS] lam=0.8: sigma_untw(tau) == sigma_tw(1): 5.77e-15
+  [PASS] lam=1.25: sigma_untw(tau) == sigma_tw(1): 4.00e-15
+  block pairing k_tw -> -k_untw; in-block phase-alignment residual = 4.55e-13
+  [DIAGNOSTIC] connected components of the H(0.8)-adjacency graph per momentum block (kt, dim, n_components):
+    (0,10,2), (1,8,1), (2,9,1), (3,9,1), (4,9,1), (5,9,3), (6,9,1), (7,9,1), (8,9,1), (9,8,1)
+  [DIAGNOSTIC] 2 block(s) have >1 connected component: H(0.8) does NOT connect all H(1.25)-eigenstates within that momentum block, so U carries an UNRESOLVED relative phase between those components (invisible to any H-only gate, since H is block-diagonal in momentum and has no cross-component matrix elements to test). An observable whose matrix elements
+  [DIAGNOSTIC] connect across those unresolved components will fail the phased test below even though it is isospectral / passes the independent per-block moduli test.
+  [PASS] per-block phase alignment (H(0.8)) consistent: 4.55e-13
+  [PASS] CANONICITY: blockwise U intertwines H(0.0) (unused in construction): 2.97e-12
+  [PASS] U unitary: 6.41e-14
+  [PASS] U intertwines H(1.25): 1.34e-13
+  [PASS] U intertwines H(0.8): 1.31e-12
+  [PASS] U intertwines H(0.0) (full-sector check): 3.63e-12
+
+  === K-completion (antiunitary lattice reflection) at L = 10 ===
+  twisted reflection center calibrated (ANTIUNITARY criterion K H* K^dag = H): D = 5 (residual 2.13e-14)
+  full scan (D:res) = 0:4.3e+00, 1:5.7e+00, 2:5.7e+00, 3:5.7e+00, 4:5.1e+00, 5:2.1e-14, 6:5.1e+00, 7:5.7e+00, 8:5.7e+00, 9:5.7e+00, 10:4.3e+00
+  [PASS] K_untw^2 = I: 0.00e+00
+  [PASS] K_tw^2 = I: 0.00e+00
+  [PASS] K_untw H_untw(lam=0.0)* K_untw^dag = H_untw (antiunitary): 2.26e-15
+  [PASS] K_tw H_tw(lam=0.0)* K_tw^dag = H_tw (antiunitary): 4.30e-14
+  [PASS] K_untw H_untw(lam=0.8)* K_untw^dag = H_untw (antiunitary): 2.26e-15
+  [PASS] K_tw H_tw(lam=0.8)* K_tw^dag = H_tw (antiunitary): 2.79e-14
+  [PASS] K_untw H_untw(lam=1.25)* K_untw^dag = H_untw (antiunitary): 2.32e-15
+  [PASS] K_tw H_tw(lam=1.25)* K_tw^dag = H_tw (antiunitary): 2.13e-14
+  [PASS] K_untw|_Vm unitary (Vm is A-invariant): 1.59e-14
+  [PASS] K_tw|_Q1 unitary (Q1 is A-invariant): 1.26e-14
+  [PASS] K_untw|_Vm antiunitary involution (K K* = I): 1.58e-14
+  [PASS] K_tw|_Q1 antiunitary involution (K K* = I): 1.25e-14
+  ||U_Honly K_tw U_Honly^T - K_untw||_F (GLOBAL, before K-fix, antiunitary transport U (.) U^T) = <basis-dependent>
+  [NOTE] this is O(1) at EVERY block, not just flagged ones: phase_align's arbitrary per-block phase seed is invisible to H
+  [NOTE] (which only constrains RELATIVE phases) but not to the antiunitary K-transport law (sensitive to the SQUARE of that phase) -- this uniform effect is harmless for eps/c2/j, which are momentum-block-diagonal and never see a block's overall phase; see per-block fix below.
+  per-block fix (only changes RELATIVE phase between H(0.8)-components; ncomp=1 blocks get a harmless uniform per-block phase only):
+    kt= 0 (SELF-CONJ, dim 10, ncomp_H(0.8)=2): [K]_before=<basis-dependent>  [K]_after=1.741e-13, per-component phases/pi = [<basis-dependent>, <basis-dependent>]
+    kt= 1 (         , dim  8, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=1.094e-13
+    kt= 2 (         , dim  9, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=7.395e-14
+    kt= 3 (         , dim  9, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=3.501e-12
+    kt= 4 (         , dim  9, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=2.219e-13
+    kt= 5 (SELF-CONJ, dim  9, ncomp_H(0.8)=3): [K]_before=<basis-dependent>  [K]_after=2.027e-13, per-component phases/pi = [<basis-dependent>, <basis-dependent>, <basis-dependent>]
+    kt= 6 (         , dim  9, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=1.265e-13
+    kt= 7 (         , dim  9, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=2.371e-12
+    kt= 8 (         , dim  9, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=1.372e-13
+    kt= 9 (         , dim  8, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=1.362e-13
+  [PASS] U_K unitary: 6.36e-14
+  [PASS] U_K STILL intertwines H(lam=0.0) after K-completion: 3.63e-12
+  [PASS] U_K STILL intertwines H(lam=0.8) after K-completion: 1.31e-12
+  [PASS] U_K STILL intertwines H(lam=1.25) after K-completion: 1.33e-13
+  ||U_K K_tw U_K^T - K_untw||_F (GLOBAL, AFTER K-completion) = 4.251e-12
+
+=== L=10 ===  c^2 = 0.0505592079867102  1/c^2 = 19.778790843852942
+  range: W1 1.000000000000001  W2 1.0e-14  W3 9.3e-15
+  partial isometry: ||E^dag E - P_-|| = 1.86e-14   ||E E^dag - Pi_1|| = 7.57e-13
+  lam=0.0: ||H_tw E - E H_u|| = 3.77e-14
+  lam=0.8: ||H_tw E - E H_u|| = 2.16e-14
+  lam=1.25: ||H_tw E - E H_u|| = 1.61e-14
+  covariance T_tw E T_u^-1 = a E: a = 1.000000000000+0.000000000000j  resid 1.71e-14
+  unprojected Y: fraction sourced from W_+ = 0.136248
+    block kt=0: E21_spec K_u = z * E21_cov,  |z|=<basis-dependent> arg/pi=<basis-dependent>  resid=<basis-dependent>
+    block kt=1: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=2.0e-14
+    block kt=2: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.3e-14
+    block kt=3: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=5.8e-13
+    block kt=4: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=4.0e-14
+    block kt=5: E21_spec K_u = z * E21_cov,  |z|=<basis-dependent> arg/pi=<basis-dependent>  resid=<basis-dependent>
+    block kt=6: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=2.2e-14
+    block kt=7: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=4.0e-13
+    block kt=8: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=2.4e-14
+    block kt=9: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=2.5e-14
+  transport eps: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 8.11e-14
+  transport c: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 8.01e-14
+  transport j: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 8.37e-14
+
+=== L = 11: rebuilding Vm, Q1, U (noncentral_tube construction) ===
+  dims: untw (W+, W-) = (55, 144);  tw (1,2,3) = (144, 89, 89)
+  H sparse loop: 0.0s, raw nnz = 2651
+  H sparse loop: 0.0s, raw nnz = 5071
+  H sparse loop: 0.0s, raw nnz = 5071
+  [PASS] lam=0.0: sigma_untw(tau) == sigma_tw(1): 2.49e-14
+  [PASS] lam=0.8: sigma_untw(tau) == sigma_tw(1): 6.22e-15
+  [PASS] lam=1.25: sigma_untw(tau) == sigma_tw(1): 6.22e-15
+  block pairing k_tw -> -k_untw; in-block phase-alignment residual = 3.06e-13
+  [DIAGNOSTIC] connected components of the H(0.8)-adjacency graph per momentum block (kt, dim, n_components):
+    (0,14,2), (1,13,1), (2,13,1), (3,13,1), (4,13,1), (5,13,1), (6,13,1), (7,13,1), (8,13,1), (9,13,1), (10,13,1)
+  [DIAGNOSTIC] 1 block(s) have >1 connected component: H(0.8) does NOT connect all H(1.25)-eigenstates within that momentum block, so U carries an UNRESOLVED relative phase between those components (invisible to any H-only gate, since H is block-diagonal in momentum and has no cross-component matrix elements to test). An observable whose matrix elements
+  [DIAGNOSTIC] connect across those unresolved components will fail the phased test below even though it is isospectral / passes the independent per-block moduli test.
+  [PASS] per-block phase alignment (H(0.8)) consistent: 3.06e-13
+  [PASS] CANONICITY: blockwise U intertwines H(0.0) (unused in construction): 1.46e-12
+  [PASS] U unitary: 1.18e-13
+  [PASS] U intertwines H(1.25): 2.69e-13
+  [PASS] U intertwines H(0.8): 1.06e-12
+  [PASS] U intertwines H(0.0) (full-sector check): 2.82e-12
+
+  === K-completion (antiunitary lattice reflection) at L = 11 ===
+  twisted reflection center calibrated (ANTIUNITARY criterion K H* K^dag = H): D = 0 (residual 5.43e+00)
+  full scan (D:res) = 0:5.4e+00, 1:7.2e+00, 2:7.2e+00, 3:7.2e+00, 4:7.2e+00, 5:5.4e+00, 6:5.4e+00, 7:7.2e+00, 8:7.2e+00, 9:7.2e+00, 10:7.2e+00, 11:5.4e+00
+  [PASS] K_untw^2 = I: 0.00e+00
+  [PASS] K_tw^2 = I: 0.00e+00
+  [PASS] K_untw H_untw(lam=0.0)* K_untw^dag = H_untw (antiunitary): 3.20e-15
+  [FAIL] K_tw H_tw(lam=0.0)* K_tw^dag = H_tw (antiunitary): 1.74e+01
+  [PASS] K_untw H_untw(lam=0.8)* K_untw^dag = H_untw (antiunitary): 3.20e-15
+  [FAIL] K_tw H_tw(lam=0.8)* K_tw^dag = H_tw (antiunitary): 7.60e+00
+  [PASS] K_untw H_untw(lam=1.25)* K_untw^dag = H_untw (antiunitary): 3.27e-15
+  [FAIL] K_tw H_tw(lam=1.25)* K_tw^dag = H_tw (antiunitary): 5.43e+00
+  [PASS] K_untw|_Vm unitary (Vm is A-invariant): 2.65e-14
+  [FAIL] K_tw|_Q1 unitary (Q1 is A-invariant): 5.83e+00
+  [PASS] K_untw|_Vm antiunitary involution (K K* = I): 2.65e-14
+  [FAIL] K_tw|_Q1 antiunitary involution (K K* = I): 5.83e+00
+  ||U_Honly K_tw U_Honly^T - K_untw||_F (GLOBAL, before K-fix, antiunitary transport U (.) U^T) = <basis-dependent>
+  [NOTE] this is O(1) at EVERY block, not just flagged ones: phase_align's arbitrary per-block phase seed is invisible to H
+  [NOTE] (which only constrains RELATIVE phases) but not to the antiunitary K-transport law (sensitive to the SQUARE of that phase) -- this uniform effect is harmless for eps/c2/j, which are momentum-block-diagonal and never see a block's overall phase; see per-block fix below.
+  per-block fix (only changes RELATIVE phase between H(0.8)-components; ncomp=1 blocks get a harmless uniform per-block phase only):
+    kt= 0: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.19e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 1: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.18e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 2: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.01e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 3: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.39e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 4: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.50e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 5: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.29e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 6: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.26e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 7: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.65e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 8: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.13e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt= 9: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.09e-01) -- SKIPPING K-fix for this block, Ub unchanged
+    kt=10: [WARNING] K not index-diagonal in the H(1.25) eigenbasis (off-diag 1.39e-01) -- SKIPPING K-fix for this block, Ub unchanged
+  [PASS] U_K unitary: 1.18e-13
+  [PASS] U_K STILL intertwines H(lam=0.0) after K-completion: 2.82e-12
+  [PASS] U_K STILL intertwines H(lam=0.8) after K-completion: 1.06e-12
+  [PASS] U_K STILL intertwines H(lam=1.25) after K-completion: 2.69e-13
+  ||U_K K_tw U_K^T - K_untw||_F (GLOBAL, AFTER K-completion) = <basis-dependent>
+
+=== L=11 ===  c^2 = 0.0505592079867102  1/c^2 = 19.778790843852953
+  range: W1 1.000000000000002  W2 3.9e-14  W3 2.0e-14
+  partial isometry: ||E^dag E - P_-|| = 2.70e-14   ||E E^dag - Pi_1|| = 1.31e-10
+  lam=0.0: ||H_tw E - E H_u|| = 6.11e-14
+  lam=0.8: ||H_tw E - E H_u|| = 3.34e-14
+  lam=1.25: ||H_tw E - E H_u|| = 2.46e-14
+  covariance T_tw E T_u^-1 = a E: a = 1.000000000000+0.000000000000j  resid 2.85e-14
+  unprojected Y: fraction sourced from W_+ = 0.125058
+    block kt=0: E21_spec K_u = z * E21_cov,  |z|=<basis-dependent> arg/pi=<basis-dependent>  resid=<basis-dependent>
+    block kt=1: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.2e-13
+    block kt=2: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=2.7e-14
+    block kt=3: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.3e-13
+    block kt=4: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.2e-13
+    block kt=5: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=4.7e-14
+    block kt=6: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=7.6e-14
+    block kt=7: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.7e-13
+    block kt=8: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.9e-13
+    block kt=9: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=3.2e-14
+    block kt=10: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=8.8e-14
+  transport eps: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 1.10e-11
+  transport c: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 1.07e-11
+  transport j: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 1.10e-11
+
+=== L = 12: rebuilding Vm, Q1, U (noncentral_tube construction) ===
+  dims: untw (W+, W-) = (89, 233);  tw (1,2,3) = (233, 144, 144)
+  H sparse loop: 0.0s, raw nnz = 4680
+  H sparse loop: 0.0s, raw nnz = 8952
+  H sparse loop: 0.0s, raw nnz = 8952
+  [PASS] lam=0.0: sigma_untw(tau) == sigma_tw(1): 2.31e-14
+  [PASS] lam=0.8: sigma_untw(tau) == sigma_tw(1): 1.15e-14
+  [PASS] lam=1.25: sigma_untw(tau) == sigma_tw(1): 8.88e-15
+  block pairing k_tw -> -k_untw; in-block phase-alignment residual = 1.72e-12
+  [DIAGNOSTIC] connected components of the H(0.8)-adjacency graph per momentum block (kt, dim, n_components):
+    (0,21,2), (1,19,1), (2,19,1), (3,19,1), (4,20,1), (5,19,1), (6,20,2), (7,19,1), (8,20,1), (9,19,1), (10,19,1), (11,19,1)
+  [DIAGNOSTIC] 2 block(s) have >1 connected component: H(0.8) does NOT connect all H(1.25)-eigenstates within that momentum block, so U carries an UNRESOLVED relative phase between those components (invisible to any H-only gate, since H is block-diagonal in momentum and has no cross-component matrix elements to test). An observable whose matrix elements
+  [DIAGNOSTIC] connect across those unresolved components will fail the phased test below even though it is isospectral / passes the independent per-block moduli test.
+  [PASS] per-block phase alignment (H(0.8)) consistent: 1.72e-12
+  [PASS] CANONICITY: blockwise U intertwines H(0.0) (unused in construction): 1.11e-11
+  [PASS] U unitary: 1.81e-13
+  [PASS] U intertwines H(1.25): 4.49e-13
+  [PASS] U intertwines H(0.8): 5.86e-12
+  [PASS] U intertwines H(0.0) (full-sector check): 1.62e-11
+
+  === K-completion (antiunitary lattice reflection) at L = 12 ===
+  twisted reflection center calibrated (ANTIUNITARY criterion K H* K^dag = H): D = 6 (residual 4.59e-14)
+  full scan (D:res) = 0:6.9e+00, 1:9.2e+00, 2:9.2e+00, 3:9.2e+00, 4:9.2e+00, 5:8.2e+00, 6:4.6e-14, 7:8.2e+00, 8:9.2e+00, 9:9.2e+00, 10:9.2e+00, 11:9.2e+00, 12:6.9e+00
+  [PASS] K_untw^2 = I: 0.00e+00
+  [PASS] K_tw^2 = I: 0.00e+00
+  [PASS] K_untw H_untw(lam=0.0)* K_untw^dag = H_untw (antiunitary): 5.62e-15
+  [PASS] K_tw H_tw(lam=0.0)* K_tw^dag = H_tw (antiunitary): 9.26e-14
+  [PASS] K_untw H_untw(lam=0.8)* K_untw^dag = H_untw (antiunitary): 5.62e-15
+  [PASS] K_tw H_tw(lam=0.8)* K_tw^dag = H_tw (antiunitary): 5.87e-14
+  [PASS] K_untw H_untw(lam=1.25)* K_untw^dag = H_untw (antiunitary): 5.55e-15
+  [PASS] K_tw H_tw(lam=1.25)* K_tw^dag = H_tw (antiunitary): 4.59e-14
+  [PASS] K_untw|_Vm unitary (Vm is A-invariant): 3.77e-14
+  [PASS] K_tw|_Q1 unitary (Q1 is A-invariant): 3.07e-14
+  [PASS] K_untw|_Vm antiunitary involution (K K* = I): 3.79e-14
+  [PASS] K_tw|_Q1 antiunitary involution (K K* = I): 3.07e-14
+  ||U_Honly K_tw U_Honly^T - K_untw||_F (GLOBAL, before K-fix, antiunitary transport U (.) U^T) = <basis-dependent>
+  [NOTE] this is O(1) at EVERY block, not just flagged ones: phase_align's arbitrary per-block phase seed is invisible to H
+  [NOTE] (which only constrains RELATIVE phases) but not to the antiunitary K-transport law (sensitive to the SQUARE of that phase) -- this uniform effect is harmless for eps/c2/j, which are momentum-block-diagonal and never see a block's overall phase; see per-block fix below.
+  per-block fix (only changes RELATIVE phase between H(0.8)-components; ncomp=1 blocks get a harmless uniform per-block phase only):
+    kt= 0 (SELF-CONJ, dim 21, ncomp_H(0.8)=2): [K]_before=<basis-dependent>  [K]_after=6.218e-13, per-component phases/pi = [<basis-dependent>, <basis-dependent>]
+    kt= 1 (         , dim 19, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=1.430e-12
+    kt= 2 (         , dim 19, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=4.093e-13
+    kt= 3 (         , dim 19, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=5.719e-13
+    kt= 4 (         , dim 20, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=7.449e-13
+    kt= 5 (         , dim 19, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=1.528e-11
+    kt= 6 (SELF-CONJ, dim 20, ncomp_H(0.8)=2): [K]_before=<basis-dependent>  [K]_after=4.703e-13, per-component phases/pi = [<basis-dependent>, <basis-dependent>]
+    kt= 7 (         , dim 19, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=1.376e-11
+    kt= 8 (         , dim 20, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=6.500e-12
+    kt= 9 (         , dim 19, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=6.107e-13
+    kt=10 (         , dim 19, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=4.025e-13
+    kt=11 (         , dim 19, ncomp_H(0.8)=1): [K]_before=<basis-dependent>  [K]_after=7.264e-13
+  [PASS] U_K unitary: 1.81e-13
+  [PASS] U_K STILL intertwines H(lam=0.0) after K-completion: 1.62e-11
+  [PASS] U_K STILL intertwines H(lam=0.8) after K-completion: 5.86e-12
+  [PASS] U_K STILL intertwines H(lam=1.25) after K-completion: 4.48e-13
+  ||U_K K_tw U_K^T - K_untw||_F (GLOBAL, AFTER K-completion) = 2.168e-11
+
+=== L=12 ===  c^2 = 0.0505592079867101  1/c^2 = 19.778790843852960
+  range: W1 0.999999999999973  W2 9.8e-14  W3 4.6e-14
+  partial isometry: ||E^dag E - P_-|| = 3.72e-14   ||E E^dag - Pi_1|| = 1.75e-10
+  lam=0.0: ||H_tw E - E H_u|| = 8.94e-14
+  lam=0.8: ||H_tw E - E H_u|| = 4.58e-14
+  lam=1.25: ||H_tw E - E H_u|| = 3.46e-14
+  covariance T_tw E T_u^-1 = a E: a = 1.000000000000+0.000000000000j  resid 4.05e-14
+  unprojected Y: fraction sourced from W_+ = 0.115984
+    block kt=0: E21_spec K_u = z * E21_cov,  |z|=<basis-dependent> arg/pi=<basis-dependent>  resid=<basis-dependent>
+    block kt=1: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.7e-13
+    block kt=2: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=5.3e-14
+    block kt=3: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=6.7e-14
+    block kt=4: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=8.6e-14
+    block kt=5: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.8e-12
+    block kt=6: E21_spec K_u = z * E21_cov,  |z|=<basis-dependent> arg/pi=<basis-dependent>  resid=<basis-dependent>
+    block kt=7: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=1.6e-12
+    block kt=8: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=7.3e-13
+    block kt=9: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=7.2e-14
+    block kt=10: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=4.9e-14
+    block kt=11: E21_spec K_u = z * E21_cov,  |z|=1.0000000000 arg/pi=<basis-dependent>  resid=8.5e-14
+  transport eps: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 1.14e-11
+  transport c: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 1.13e-11
+  transport j: E21 O E12 = (+1.0000000000) * Pi_1 O^tw Pi_1,  resid 1.17e-11

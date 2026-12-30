@@ -1,0 +1,20 @@
+L=6 D=29 (F_L+1+2F_L=29) T^L eig counts (1,w,wbar)=[13, 8, 8] expected (13, 8, 8) max dist to {1,w,wbar}=4.4e-15 | ||T^(5L)-1||=1.3e-14, order of T=30 (5L=30)
+      bulk links i=1..L-1: max_i ||[T^L,Pi_i]||=1.5e-15, max_i ||T Pi_i T^-1 - Pi_(i+1)|| (i=1..L-2)=1.1e-15
+      seam links (bare projectors next to the defect): ||[T^L,Pi_0]||=3.7e+00, ||[T^L,Pi_L]||=3.7e+00, ||T Pi_0 T^-1 - Pi_1||=3.7e+00, ||T Pi_(L-1) T^-1 - Pi_L||=3.7e+00
+L=8 D=76 (F_L+1+2F_L=76) T^L eig counts (1,w,wbar)=[34, 21, 21] expected (34, 21, 21) max dist to {1,w,wbar}=2.5e-15 | ||T^(5L)-1||=2.6e-14, order of T=40 (5L=40)
+      bulk links i=1..L-1: max_i ||[T^L,Pi_i]||=2.3e-15, max_i ||T Pi_i T^-1 - Pi_(i+1)|| (i=1..L-2)=1.8e-15
+      seam links (bare projectors next to the defect): ||[T^L,Pi_0]||=6.0e+00, ||[T^L,Pi_L]||=6.0e+00, ||T Pi_0 T^-1 - Pi_1||=6.0e+00, ||T Pi_(L-1) T^-1 - Pi_L||=6.0e+00
+L=10 D=199 (F_L+1+2F_L=199) T^L eig counts (1,w,wbar)=[89, 55, 55] expected (89, 55, 55) max dist to {1,w,wbar}=7.3e-15 | ||T^(5L)-1||=5.1e-14, order of T=50 (5L=50)
+      bulk links i=1..L-1: max_i ||[T^L,Pi_i]||=3.8e-15, max_i ||T Pi_i T^-1 - Pi_(i+1)|| (i=1..L-2)=2.9e-15
+      seam links (bare projectors next to the defect): ||[T^L,Pi_0]||=9.7e+00, ||[T^L,Pi_L]||=9.7e+00, ||T Pi_0 T^-1 - Pi_1||=9.7e+00, ||T Pi_(L-1) T^-1 - Pi_L||=9.7e+00
+L=12 D=521 (F_L+1+2F_L=521) T^L eig counts (1,w,wbar)=[233, 144, 144] expected (233, 144, 144) max dist to {1,w,wbar}=1.3e-14 | ||T^(5L)-1||=9.7e-14, order of T=60 (5L=60)
+      bulk links i=1..L-1: max_i ||[T^L,Pi_i]||=6.2e-15, max_i ||T Pi_i T^-1 - Pi_(i+1)|| (i=1..L-2)=4.6e-15
+      seam links (bare projectors next to the defect): ||[T^L,Pi_0]||=1.6e+01, ||[T^L,Pi_L]||=1.6e+01, ||T Pi_0 T^-1 - Pi_1||=1.6e+01, ||T Pi_(L-1) T^-1 - Pi_L||=1.6e+01
+L=14 D=1364 (F_L+1+2F_L=1364) T^L eig counts (1,w,wbar)=[610, 377, 377] expected (610, 377, 377) max dist to {1,w,wbar}=1.7e-14 | ||T^(5L)-1||=1.8e-13, order of T=70 (5L=70)
+      bulk links i=1..L-1: max_i ||[T^L,Pi_i]||=1.0e-14, max_i ||T Pi_i T^-1 - Pi_(i+1)|| (i=1..L-2)=7.3e-15
+      seam links (bare projectors next to the defect): ||[T^L,Pi_0]||=2.5e+01, ||[T^L,Pi_L]||=2.5e+01, ||T Pi_0 T^-1 - Pi_1||=2.5e+01, ||T Pi_(L-1) T^-1 - Pi_L||=2.5e+01
+Note: the two bare link projectors Pi_0 and Pi_L next to the defect are not the projectors transported by the twisted translation T, so T^L does not commute with them and T Pi_i T^-1 = Pi_(i+1) fails for the steps that touch them (order one values above). The statement of the paper concerns the transported projectors, which check_projector_orbit.py verifies by following the orbit of a bulk projector.
+untwisted L=6: max_i ||[W_tau,Pi_i]||=5.4e-16, W eig distinct: [-0.61803399  1.61803399]
+untwisted L=8: max_i ||[W_tau,Pi_i]||=9.1e-16, W eig distinct: [-0.61803399  1.61803399]
+untwisted L=10: max_i ||[W_tau,Pi_i]||=1.6e-15, W eig distinct: [-0.61803399  1.61803399]
+untwisted L=12: max_i ||[W_tau,Pi_i]||=2.5e-15, W eig distinct: [-0.61803399  1.61803399]

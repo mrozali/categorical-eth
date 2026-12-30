@@ -1,0 +1,47 @@
+
+=== L = 4: dim W_+ = 2, dim W_- = 5 ===
+  A  P_+         : relative error with Q 8.2e-16, with the best 4x4 matrix 5.3e-16
+  A  no projector: relative error with Q 1.4e+00, with the best 4x4 matrix 1.0e+00
+  A  P_-         : relative error with Q 1.7e+00, with the best 4x4 matrix 9.2e-01
+  B  norms on W_+ [0.34164 0.34164 0.34164 0.34164], F_(L-1)/(sqrt5 phi^2) = 0.341641
+  C  |W^2 - 1 - W| = 1e-15, share of the identity term 5.73e-02, times phi^(2L) 2.694
+PASS L=4: the relation holds on W_+ (< 1e-12)
+PASS L=4: it fails without P_+ and on W_-, for every 4x4 matrix (> 0.5)
+PASS L=4: norms of the junctions (< 1e-12)
+PASS L=4: W_tau = sqrt5 P_+ - 1/phi obeys W^2 = 1 + W (< 1e-12)
+
+=== L = 6: dim W_+ = 5, dim W_- = 13 ===
+  A  P_+         : relative error with Q 1.2e-15, with the best 4x4 matrix 1.1e-15
+  A  no projector: relative error with Q 1.4e+00, with the best 4x4 matrix 1.0e+00
+  A  P_-         : relative error with Q 1.7e+00, with the best 4x4 matrix 9.2e-01
+  B  norms on W_+ [0.8541 0.8541 0.8541 0.8541], F_(L-1)/(sqrt5 phi^2) = 0.854102
+  C  |W^2 - 1 - W| = 1e-15, share of the identity term 8.76e-03, times phi^(2L) 2.821
+PASS L=6: the relation holds on W_+ (< 1e-12)
+PASS L=6: it fails without P_+ and on W_-, for every 4x4 matrix (> 0.5)
+PASS L=6: norms of the junctions (< 1e-12)
+PASS L=6: W_tau = sqrt5 P_+ - 1/phi obeys W^2 = 1 + W (< 1e-12)
+
+=== L = 8: dim W_+ = 13, dim W_- = 34 ===
+  A  P_+         : relative error with Q 9.9e-16, with the best 4x4 matrix 2.6e-15
+  A  no projector: relative error with Q 1.4e+00, with the best 4x4 matrix 1.0e+00
+  A  P_-         : relative error with Q 1.7e+00, with the best 4x4 matrix 9.2e-01
+  B  norms on W_+ [2.22066 2.22066 2.22066 2.22066], F_(L-1)/(sqrt5 phi^2) = 2.220665
+  C  |W^2 - 1 - W| = 8e-16, share of the identity term 1.29e-03, times phi^(2L) 2.841
+PASS L=8: the relation holds on W_+ (< 1e-12)
+PASS L=8: it fails without P_+ and on W_-, for every 4x4 matrix (> 0.5)
+PASS L=8: norms of the junctions (< 1e-12)
+PASS L=8: W_tau = sqrt5 P_+ - 1/phi obeys W^2 = 1 + W (< 1e-12)
+
+=== L = 10: dim W_+ = 34, dim W_- = 89 ===
+  A  P_+         : relative error with Q 1.3e-15, with the best 4x4 matrix 1.1e-14
+  A  no projector: relative error with Q 1.4e+00, with the best 4x4 matrix 1.0e+00
+  A  P_-         : relative error with Q 1.7e+00, with the best 4x4 matrix 9.2e-01
+  B  norms on W_+ [5.80789 5.80789 5.80789 5.80789], F_(L-1)/(sqrt5 phi^2) = 5.807893
+  C  |W^2 - 1 - W| = 2e-15, share of the identity term 1.88e-04, times phi^(2L) 2.844
+PASS L=10: the relation holds on W_+ (< 1e-12)
+PASS L=10: it fails without P_+ and on W_-, for every 4x4 matrix (> 0.5)
+PASS L=10: norms of the junctions (< 1e-12)
+PASS L=10: W_tau = sqrt5 P_+ - 1/phi obeys W^2 = 1 + W (< 1e-12)
+PASS the share of the identity term falls as phi^(-2L) (ratio L = 10 to 8 times phi^4 = 1.001)
+
+ALL PASS

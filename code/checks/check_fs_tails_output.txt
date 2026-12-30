@@ -1,0 +1,28 @@
+L=16 lam=1.25 W-: nblocks=8 k=1..8 dims min/med/mean/max=61/99/95/101 nlevels=380 pooled med g=1.3191e+03 | median of block medians=1.2630e+03 mean of block medians=1.4759e+03 | min/max block med=9.763e+02/2.992e+03 | <g>=1.927e+04
+     tail pooled x=g/gbar (merge): 3.216(0.360)  tail pooled y=g/blockmed (kresolved-style): 1.945(0.153)  P(y>20)=0.0263 P(x/med(x)>20)=0.0000 ndeg=0 leak=8.1e-11  g/Db(pooled med/med dim)=13.32
+L=16 lam=1.25 W+: nblocks=8 k=1..8 dims min/med/mean/max=27/36/36/40 nlevels=146 pooled med g=2.5696e+02 | median of block medians=2.5794e+02 mean of block medians=3.7274e+02 | min/max block med=1.534e+02/1.193e+03 | <g>=1.003e+03
+     tail pooled x=g/gbar (merge): 4.408(0.880)  tail pooled y=g/blockmed (kresolved-style): 1.910(0.235)  P(y>20)=0.0411 P(x/med(x)>20)=0.0000 ndeg=0 leak=8.1e-11  g/Db(pooled med/med dim)=7.14
+L=18 lam=1.25: NO FILES
+L=20 lam=1.25: NO FILES
+L=22 lam=1.25 W-: nblocks=11 k=1..11 dims min/med/mean/max=695/1300/1247/1305 nlevels=6858 pooled med g=3.2184e+04 | median of block medians=3.2932e+04 mean of block medians=3.1560e+04 | min/max block med=1.740e+04/3.505e+04 | <g>=1.294e+05
+     tail pooled x=g/gbar (merge): 3.470(0.094)  tail pooled y=g/blockmed (kresolved-style): 2.054(0.040)  P(y>20)=0.0233 P(x/med(x)>20)=0.0003 ndeg=0 leak=6.3e-09  g/Db(pooled med/med dim)=24.76
+L=22 lam=1.25 W+: nblocks=11 k=1..11 dims min/med/mean/max=273/491/477/504 nlevels=2626 pooled med g=1.0615e+04 | median of block medians=1.0975e+04 mean of block medians=1.0808e+04 | min/max block med=5.586e+03/1.468e+04 | <g>=4.524e+04
+     tail pooled x=g/gbar (merge): 3.457(0.151)  tail pooled y=g/blockmed (kresolved-style): 2.083(0.067)  P(y>20)=0.0244 P(x/med(x)>20)=0.0008 ndeg=0 leak=6.3e-09  g/Db(pooled med/med dim)=21.62
+L=24 lam=1.25 W-: nblocks=12 k=1..12 dims min/med/mean/max=1638/3123/3002/3130 nlevels=18010 pooled med g=8.2443e+04 | median of block medians=8.3527e+04 mean of block medians=8.1184e+04 | min/max block med=4.563e+04/8.947e+04 | <g>=4.562e+05
+     tail pooled x=g/gbar (merge): 3.599(0.061)  tail pooled y=g/blockmed (kresolved-style): 2.062(0.025)  P(y>20)=0.0242 P(x/med(x)>20)=0.0000 ndeg=0 leak=2.2e-09  g/Db(pooled med/med dim)=26.40
+L=24 lam=1.25 W+: nblocks=12 k=1..12 dims min/med/mean/max=648/1187/1147/1206 nlevels=6888 pooled med g=3.0890e+04 | median of block medians=3.1804e+04 mean of block medians=3.0559e+04 | min/max block med=1.772e+04/3.724e+04 | <g>=1.089e+05
+     tail pooled x=g/gbar (merge): 3.590(0.099)  tail pooled y=g/blockmed (kresolved-style): 2.114(0.042)  P(y>20)=0.0224 P(x/med(x)>20)=0.0000 ndeg=0 leak=2.2e-09  g/Db(pooled med/med dim)=26.02
+L=16 lam=0.0: NO FILES
+L=18 lam=0.0: NO FILES
+L=20 lam=0.0 W-: nblocks=10 k=1..10 dims min/med/mean/max=55/546/498/550 nlevels=2488 pooled med g=2.6299e-01 | median of block medians=2.6292e-01 mean of block medians=2.4350e-01 | min/max block med=5.977e-02/2.672e-01 | <g>=2.609e-01
+     tail pooled x=g/gbar (merge): 9.511(0.539)  tail pooled y=g/blockmed (kresolved-style): 10.922(0.629)  P(y>20)=0.0000 P(x/med(x)>20)=0.0000 ndeg=0 leak=2.1e-11  g/Db(pooled med/med dim)=0.00
+L=20 lam=0.0 W+: nblocks=10 k=1..10 dims min/med/mean/max=34/205/191/214 nlevels=952 pooled med g=2.5473e-01 | median of block medians=2.5789e-01 mean of block medians=2.3678e-01 | min/max block med=5.716e-02/2.646e-01 | <g>=2.501e-01
+     tail pooled x=g/gbar (merge): 9.951(0.914)  tail pooled y=g/blockmed (kresolved-style): 9.381(0.855)  P(y>20)=0.0000 P(x/med(x)>20)=0.0000 ndeg=0 leak=2.1e-11  g/Db(pooled med/med dim)=0.00
+L=22 lam=0.0 W-: nblocks=11 k=1..11 dims min/med/mean/max=89/1300/1192/1305 nlevels=6554 pooled med g=3.0777e-01 | median of block medians=3.0843e-01 mean of block medians=2.8593e-01 | min/max block med=5.632e-02/3.136e-01 | <g>=3.060e-01
+     tail pooled x=g/gbar (merge): 10.295(0.363)  tail pooled y=g/blockmed (kresolved-style): 11.700(0.418)  P(y>20)=0.0000 P(x/med(x)>20)=0.0000 ndeg=0 leak=4.0e-10  g/Db(pooled med/med dim)=0.00
+L=22 lam=0.0 W+: nblocks=11 k=1..11 dims min/med/mean/max=55/491/457/504 nlevels=2518 pooled med g=2.9800e-01 | median of block medians=2.9906e-01 mean of block medians=2.7827e-01 | min/max block med=6.788e-02/3.111e-01 | <g>=2.956e-01
+     tail pooled x=g/gbar (merge): 9.870(0.559)  tail pooled y=g/blockmed (kresolved-style): 10.818(0.618)  P(y>20)=0.0000 P(x/med(x)>20)=0.0000 ndeg=0 leak=4.0e-10  g/Db(pooled med/med dim)=0.00
+L=24 lam=0.0 W-: nblocks=12 k=1..12 dims min/med/mean/max=144/3123/2876/3130 nlevels=17258 pooled med g=3.5413e-01 | median of block medians=3.5487e-01 mean of block medians=3.3067e-01 | min/max block med=6.409e-02/3.587e-01 | <g>=3.533e-01
+     tail pooled x=g/gbar (merge): 8.768(0.187)  tail pooled y=g/blockmed (kresolved-style): 13.307(0.296)  P(y>20)=0.0000 P(x/med(x)>20)=0.0000 ndeg=0 leak=3.1e-09  g/Db(pooled med/med dim)=0.00
+L=24 lam=0.0 W+: nblocks=12 k=1..12 dims min/med/mean/max=89/1187/1100/1205 nlevels=6604 pooled med g=3.4587e-01 | median of block medians=3.4603e-01 mean of block medians=3.2280e-01 | min/max block med=6.303e-02/3.627e-01 | <g>=3.434e-01
+     tail pooled x=g/gbar (merge): 9.215(0.320)  tail pooled y=g/blockmed (kresolved-style): 11.272(0.400)  P(y>20)=0.0000 P(x/med(x)>20)=0.0000 ndeg=0 leak=3.1e-09  g/Db(pooled med/med dim)=0.00

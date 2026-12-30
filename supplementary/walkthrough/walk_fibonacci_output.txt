@@ -1,0 +1,37 @@
+
+--- periodic chain, L = 8
+dim H_1 = 47 = F_(L-1) + F_(L+1) = 47
+
+--- topological symmetry W_tau and the sectors W_+, W_-
+||W^2 - W - 1|| = 2.3e-15   ||[W, H(1.25)]|| = 2.7e-15
+dim W_+ = 13,  dim W_- = 34
+
+--- twisted chain and the monodromy sectors W_1, W_2, W_3
+dim H_tau = 76,  ||T T^dag - 1|| = 2.9e-15,  ||[H_tw, T]|| = 5.5e-15
+||T^L - (Pi_1 + omega Pi_2 + conj(omega) Pi_3)|| = 1.5e-15
+dims (W_1, W_2, W_3) = (34, 21, 21),  (F_(L+1), F_L, F_L) = (34, 21, 21)
+max_i ||[H_tw, Pi_i]|| = 5.5e-15
+five sectors in two Hilbert spaces, four anyons: W_- and W_1 are the two components of (tau,tau)
+
+--- isospectrality of W_- (periodic chain) and W_1 (twisted chain)
+lambda =  0.0:  max |E(W_-) - E(W_1)| = 8.9e-15
+lambda =  0.8:  max |E(W_-) - E(W_1)| = 4.0e-15
+lambda = 1.25:  max |E(W_-) - E(W_1)| = 1.8e-15
+
+--- the intertwiner E_21 in closed form
+c^2 = 0.050559207986710   closed form (4/sqrt5)(1 - 2 phi^-3/2) = 0.050559207986710
+||E^dag E - P_-|| = 8.3e-15   ||E E^dag - Pi_1|| = 8.4e-15
+covariance ||T E T_u^-1 - E|| = 3.0e-15
+lambda =  0.0:  ||H_tw E - E H_untw|| = 1.3e-14
+lambda =  0.8:  ||H_tw E - E H_untw|| = 8.2e-15
+lambda = 1.25:  ||H_tw E - E H_untw|| = 6.5e-15
+transport of eps: ||E O E^dag - Pi_1 O^tw Pi_1|| / ||O^tw|| = 1.7e-15
+transport of c2 : ||E O E^dag - Pi_1 O^tw Pi_1|| / ||O^tw|| = 1.7e-15
+transport of j  : ||E O E^dag - Pi_1 O^tw Pi_1|| / ||O^tw|| = 1.7e-15
+
+--- monodromy matrix Q and the endpoint caps
+||Q^5 - 1|| = 1.5e-15
+max |charpoly(Q) - (z-1)^2(z^2 + phi z + 1)| = 1.4e-15
+cap (tau,1)  : v^dag Q = theta v^dag with theta = -0.809017+0.587785i,  residual 3.6e-16
+cap (1,tau)  : v^dag Q = theta v^dag with theta = -0.809017-0.587785i,  residual 4.9e-16
+cap (tau,tau): v^dag Q = theta v^dag with theta = +1.000000-0.000000i,  residual 2.2e-16

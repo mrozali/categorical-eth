@@ -1,0 +1,8 @@
+L=26: 12 merged momentum blocks, 324 windows, fraction of W_+ levels 0.2764, bin centre t/t_H = 0.4875
+K merged 0.819 +- 0.011   GOE curve 0.643   two independent GOE spectra 0.827
+PASS merged value 0.82
+PASS GOE curve 0.64 at t_H/2
+PASS two independent GOE spectra 0.83
+PASS merged value within two standard errors of the two-spectrum value
+
+ALL PASS

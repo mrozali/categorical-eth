@@ -1,0 +1,2535 @@
+\documentclass[aps,pra,onecolumn,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{graphicx}
+\graphicspath{{../../paper/figures/}}
+\usepackage{xcolor}
+\usepackage{tikz}
+\newcommand{\rev}[1]{{\color{blue}#1}}
+\usetikzlibrary{decorations.pathreplacing}
+\usepackage{placeins}
+\usepackage{longtable}
+\usepackage{braket}
+\usepackage[hidelinks]{hyperref}
+
+\setcounter{secnumdepth}{3}
+
+\newcommand{\Fib}{\mathrm{Fib}}
+\newcommand{\Wt}{\mathcal{L}^{\tau,\tau}_{\mathbf{1}\leftarrow\mathbf{1}}}
+\newcommand{\phigold}{\varphi}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Tube}{\mathrm{Tube}(\Fib)}
+\newcommand{\Ttw}{T_{\rm tw}}
+\newcommand{\Htw}{H_{\rm tw}}
+\newcommand{\CRT}{\mathsf{CRT}}
+\newcommand{\sT}{\mathsf{T}}
+\newcommand{\sC}{\mathsf{C}}
+\newcommand{\Oeps}{\mathcal{E}}
+\newcommand{\Oc}{\mathcal{C}}
+\newcommand{\Oj}{\mathcal{J}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\etao}{\eta_{\mathrm{odd}}}
+\newcommand{\etae}{\eta_{\mathrm{even}}}
+\newcommand{\etac}{\eta_{\mathrm{CZ}}}
+\newcommand{\etactw}{\tilde\eta_{\mathrm{CZ}}}
+\newcommand{\Htwe}{\tilde H}
+\newcommand{\CZ}{\mathrm{CZ}}
+\newcommand{\Vc}{\mathcal{V}}
+\newcommand{\Mc}{\mathcal{M}}
+\newcommand{\On}{\mathcal{O}}
+\newcommand{\Dfour}{D_4}
+\newcommand{\bi}{\boldsymbol{i}}
+\newcommand{\bs}{\boldsymbol{s}}
+\newcommand{\bt}{\boldsymbol{t}}
+\tikzset{zb/.style={}, xl/.style={}, yl/.style={}, aone/.style={}, bone/.style={}, atwo/.style={},
+  btwo/.style={}, athree/.style={}, bthree/.style={}, zt/.style={}}
+\newcommand{\cgbands}{%
+  \fill[black!6, rounded corners=4pt] (1.5,-1.85) rectangle (2.85,1.85);     %
+  \fill[black!6, rounded corners=4pt] (3.05,-1.85) rectangle (5.25,1.85);    %
+  \fill[black!6, rounded corners=4pt] (5.45,-1.85) rectangle (8.35,1.85);    %
+  \fill[black!6, rounded corners=4pt] (8.55,-1.85) rectangle (10.75,1.85);}  %
+\newcommand{\cgbandlabels}{%
+  \node at (2.175,-2.3) {$\bra{\lambda;\bt}$};
+  \node at (4.15,-2.3) {(1) vertices};
+  \node at (6.9,-2.3) {(2) half-braiding};
+  \node at (9.65,-2.3) {$\ket{\alpha;\nu\,\bi;\mu\,\bs}$};
+  \node[font=\footnotesize] at (2.175,-2.85) {$e_{\bt}^\dagger$};
+  \node[font=\footnotesize] at (4.15,-2.85) {$V^{a_3}_{a_1a_2}\otimes V^{\bar b_3}_{\bar b_1\bar b_2}$};
+  \node[font=\footnotesize] at (6.9,-2.85) {$\mathbf 1_{a_1}\otimes c_{\bar b_1a_2}\otimes\mathbf 1_{\bar b_2}$};
+  \node[font=\footnotesize] at (9.65,-2.85) {$(e_{\bi}\otimes e_{\bs})\circ\alpha$};}
+\newcommand{\cgskeleton}{%
+  \draw[zb] (11.2,0) -- (10.3,0);
+  \draw[xl] (10.3,0) -- (9.3,0.95);
+  \draw[yl] (10.3,0) -- (9.3,-0.95);
+  \draw[aone] (9.3,0.95) -- (8.8,1.45) -- (4.3,1.45) -- (3.8,0.95);
+  \draw[btwo] (9.3,-0.95) -- (8.8,-1.45) -- (4.3,-1.45) -- (3.8,-0.95);
+  \draw[atwo] (9.3,-0.95) -- (8.8,-0.45) -- (7.2,-0.45) .. controls (6.5,-0.45) and (6.5,0.45) ..
+    (5.8,0.45) -- (4.3,0.45) -- (3.8,0.95);
+  \draw[bone, preaction={draw, black!6, line width=4pt, solid}]
+    (7.2,0.45) .. controls (6.5,0.45) and (6.5,-0.45) .. (5.8,-0.45);
+  \draw[bone] (9.3,0.95) -- (8.8,0.45) -- (7.2,0.45);
+  \draw[bone] (5.8,-0.45) -- (4.3,-0.45) -- (3.8,-0.95);
+  \draw[athree] (3.8,0.95) -- (2.2,0);
+  \draw[bthree] (3.8,-0.95) -- (2.2,0);
+  \draw[zt] (2.2,0) -- (1.3,0);
+  \foreach \p in {(10.3,0),(9.3,0.95),(9.3,-0.95),(3.8,0.95),(3.8,-0.95),(2.2,0)} \node[vtx] at \p {};}
+
+\makeatletter\newcommand{\tabin}[1]{\@@input #1 }\makeatother
+
+\makeatletter
+\newcommand{\Lrefdef}[2]{\expandafter\def\csname Lref@#1\endcsname{#2}}
+\newcommand{\Lref}[1]{\@ifundefined{Lref@#1}{\textbf{??}\@latex@warning{Letter label `#1' undefined}}{\@nameuse{Lref@#1}}}
+\makeatother
+\InputIfFileExists{letter_refs}{}{\typeout{letter_refs.tex not found}}
+
+\begin{document}
+
+\title{Categorical eigenstate thermalization: technical note}
+
+\author{Kristan Jensen}
+\affiliation{Department of Physics and Astronomy, University of Victoria, Victoria, BC V8W 3P6, Canada}
+\author{Sridip Pal}
+\affiliation{Institut des Hautes \'Etudes Scientifiques, 91440 Bures-sur-Yvette, France}
+\author{Moshe Rozali}
+\affiliation{Department of Physics and Astronomy, University of British Columbia, Vancouver, BC V6T 1Z1, Canada}
+
+\date{\today}
+
+\begin{abstract}
+This note supplements the Letter \cite{CategoricalETHLetter} and its Supplemental Material on the
+three chains studied there, an $S_3$-symmetric chain, a qubit chain with a type-III anomalous $\Z_2^3$
+symmetry and a non-integrable Fibonacci anyon chain. It does not repeat what the Letter states. It gives
+the constructions and derivations that the Letter summarizes, the full tables and further figures behind
+its numbers, and the analyses it leaves out. The code and data that produce every figure and table are
+in the repository \cite{CategoricalETHNote}.
+\end{abstract}
+
+\maketitle
+
+\section{Framework}
+\label{sec:framework}
+
+This note supplements the Letter \cite{CategoricalETHLetter} and its Supplemental Material and does not
+repeat them. It gives the constructions, derivations and numerical results that the Letter summarizes or
+leaves out, and it refers to the Letter for the framework, the models and the results stated there.
+References to equations, sections, figures and tables of the Letter say so. We restate only the
+decomposition of the Hilbert space, the ansatz and, at the start of each chain, its Hamiltonian.
+
+The tube algebra of the symmetry category $\mathcal C$ acts within and between the twisted Hilbert
+spaces $\mathcal H_x$, and its irreducible representations are labeled by the anyons $\mu$ of the
+Drinfeld center $Z(\mathcal C)$, so that
+\begin{equation}
+  \label{eq:bimodule}
+  \mathcal{H}_{\rm tot} \;=\; \bigoplus_x \mathcal H_x \;=\; \bigoplus_{\mu} V_\mu \otimes \Mc_\mu,
+\end{equation}
+with the tube algebra acting on $V_\mu$ and the Hamiltonian on $\Mc_\mu$ (eq.~(\Lref{eq:bimodule}) of
+the Letter). A sector $W^\mu_y$ is one basis vector of the representation $V_\mu$, lying in the
+twisted Hilbert space $\mathcal H_y$, times the multiplicity space $\Mc_\mu$
+(eq.~(\Lref{eq:wedictionary}) of the Letter). The matrix elements of the component $O^{(\nu)}_x$ of an
+operator of tube charge $\nu$ between energy eigenstates $m\in W^\mu_y$ and $n\in W^{\mu'}_{y'}$ obey
+the categorical ETH ansatz, eq.~(\Lref{eq:wecharged}) of the Letter:
+\begin{equation}
+  \label{eq:wecharged}
+  \braket{W^{\mu'}_{y'}, n \,|\, O^{(\nu)}_x \,|\, W^\mu_y, m}
+   \;=\; C^{\,\nu x}_{\mu y\to\mu' y'}\;O^{\mu}_\nu(\bar E)\,\delta_{\mu\mu'}\,\delta_{mn}
+   \;+\; C^{\,\nu x}_{\mu y\to\mu' y'}\; e^{-\bar S(\bar E)/2}\,f^{\mu\mu'}_\nu(\bar E,\omega)\,
+   R^{\mu\mu'}_{mn}.
+\end{equation}
+Here $C^{\,\nu x}_{\mu y\to\mu' y'}$ is the categorical Clebsch--Gordan coefficient, with isotopy-normalized
+vertices (section~\Lref{sec:wetheorem} of the Letter), $\bar E$ and $\omega$ are the mean and the
+difference of the two energies, $\bar S$ is the mean of the two sector entropies, and the
+$R^{\mu\mu'}_{mn}$ are pseudo-random variables of zero mean and unit variance. The eigenstates of the
+components of one anyon share the label $m$, with $\ket{W^\mu_y,m}=\ket{\mu;y}\otimes\ket m$ in
+eq.~\eqref{eq:bimodule}. For a neutral operator the CG coefficient is $\delta_{\mu\mu'}\delta_{yy'}$, and
+eq.~\eqref{eq:wecharged} is the ETH, eq.~(\Lref{eq:eth}) of the Letter, in each sector, with the same
+matrix elements in all components of one anyon. Locality makes the smooth functions approximately
+independent of the anyon types, $O^{\mu}_\nu\simeq O_\nu$ and $f^{\mu\mu'}_\nu\simeq f_\nu$, which we
+call sector blindness (eq.~(\Lref{eq:blind}) of the Letter). Between different anyons only the
+fluctuation term remains, and in sector-blind form
+\begin{equation}
+  \label{eq:chargedansatz}
+  \braket{W^{\mu'}_{y'}, n \,|\, O^{(\nu)}_x \,|\, W^\mu_y, m}
+   \;= C^{\,\nu x}_{\mu y\to\mu' y'}\; e^{-\bar S(\bar E)/2}\,f_\nu(\bar E,\omega)\,R^{\mu\mu'}_{mn},
+\end{equation}
+so that the strength $\mathcal I=e^{\bar S}\,\overline{|O_{mn}|^2}$ of a channel is
+$|C^{\,\nu x}_{\mu y\to\mu' y'}|^2\,|f_\nu|^2$. The split into $C$ and $f_\nu$ is fixed up to one factor
+for each charge (section~\Lref{sec:wetheorem} of the Letter). As in the Letter, we write the coefficient
+of a channel between two named sectors as, for example, $C^{\,\nu}_{W_-\to W_+}$, and label other
+channel quantities, such as $\mathcal I_{+-}$, by the sector names.
+
+\paragraph{Exact checks of the Wigner--Eckart theorem.} The ansatz rests on the categorical
+Wigner--Eckart theorem, eq.~(\Lref{eq:wepure}) of the Letter, which is stated and proved in
+section~\Lref{sec:wetheorem} of the Letter. We have checked its exact consequences by exact
+diagonalization at small sizes. In the $S_3$ chain at $L=6,7$ the forbidden channels of $\bar Z$ and
+$i\bar A$ vanish and the relations between the components of a multiplet hold, to $4\times10^{-15}$
+(section~\ref{sec:s3:charged}). In the type-III chain at $L=8,10$ the operators $Z_1Z_3$, $\etao Z_1Z_3$,
+$\etactw Z_1Z_3$ and $Z_1$ are $\mathbf 1$, $\sigma_z$, $\sigma_x$ and $\sigma_x$ times a reduced
+operator, $Z_2$ maps $\epsilon=+1$ to $\epsilon=-1$ as $\mathbf 1\otimes O_{\Mc}$, and the reduced
+operator of $Z_1$ is $\etac$, to $7\times10^{-16}$ (section~\ref{sec:typeIII}). In the Fibonacci chain at
+$L=8,10,12$ the sectors $W_-$ and $W_1$ are isospectral and the matrix elements of the three neutral
+observables coincide in them, to $9\times10^{-15}$ (section~\Lref{sec:crosssector} of the Letter).
+
+\subsection{Diagnostics}
+\label{sec:framework:tests}
+
+We use the diagnostics in table~\Lref{tab:checks} of the Letter, with the conventions of its section~\Lref{sec:s3}. We distinguish relations fixed by the tube algebra,
+which are exact at finite size and which we verify to $10^{-11}$ or better unless stated otherwise, from
+the statements of the ETH, which are statistical. We record here the details that the Letter leaves out.
+
+\paragraph{Rare eigenstates.} The outlier scan uses
+$z_n=(O_{nn}-\overline{O}(E_n))/\sigma_{\rm local}(E_n)$, the deviation of a diagonal element from the
+running-mean thermal curve $\overline O$ in units of the running standard deviation
+$\sigma_{\rm local}$, of order $\Sigma_{\rm d}$. Since $z_n$ is dimensionless it can be compared across
+energies, observables and sectors. A measure-zero family of anomalous eigenstates would not show in the
+variance, but it would show in the largest $|z|$, which for $N$ Gaussian draws is close to
+$\sqrt{2\ln N}$.
+
+\paragraph{Off-diagonal elements.} Fixing $\omega$ freezes the smooth envelope $f(\bar E,\omega)$, so the
+histogram of the off-diagonal elements reflects only the random $R_{mn}$. Pooling across $\omega$ would
+superpose Gaussians of unequal width and read as non-Gaussian. Small $\omega$ keeps the window below the
+Thouless scale, where $|f(\omega)|\simeq|f(0)|$, which lets the ratio
+\begin{equation}
+  \label{eq:ratio}
+  \frac{\Sigma^2_{\rm d}}{\Sigma^2_{\rm od}}
+  \;\longrightarrow\; 2 \quad \text{(GOE)}, \qquad 1 \quad \text{(GUE)},
+\end{equation}
+approach its random-matrix value.
+
+\paragraph{Spectral form factor.} The connected and cross-sector form factors are defined in
+eq.~(\Lref{eq:sff}) of the Letter. We unfold each block with a polynomial of degree twelve fitted to its
+level staircase over the central $90\%$ of the levels, place the Gaussian windows of width $w=100$ levels
+with centers $3w$ apart and a cutoff at $4w$, evaluate the form factor at $900$ times up to $3t_H$, and
+average it in $40$ bins of $t/t_H$, with the standard error of a bin over the windows as its error. For a
+spectrum with GOE statistics the form factor is \cite{Mehta}
+\begin{equation}
+  \label{eq:sffgoe}
+  K_{\rm GOE}(t)=
+  \begin{cases}
+    2\tau-\tau\ln(1+2\tau), & \tau\le1,\\[4pt]
+    2-\tau\ln\dfrac{2\tau+1}{2\tau-1}, & \tau>1,
+  \end{cases}
+  \qquad \tau=\frac{t}{t_H},
+\end{equation}
+which rises from zero and approaches the plateau beyond the Heisenberg time. A block that still contains
+two independent sectors of equal size has the form factor $K_{\rm GOE}(2t)$, well above this curve
+before the plateau. Two sectors whose spectra are equal by symmetry have $K_{ab}=K$, and two sectors
+with independent spectra have $K_{ab}=0$ up to the statistical error. For a pair of related sectors we
+match each block with the block that carries the same spectrum, taken from a separate diagonalization,
+and for the other pairs we match the blocks one to one. Figure~\ref{fig:sff} shows the form factors of
+the three chains at their largest sizes. The type-III panels are discussed in
+section~\ref{sec:typeIII:model}, and the others in sections~\Lref{sec:s3:levels} and~\Lref{app:stats} of
+the Letter.
+
+\FloatBarrier
+
+\section{Anomalous symmetry: the $\Z_2^3$ type-III chain}
+\label{sec:typeIII}
+
+The model, its symmetry and the categorical ETH in its twisted sector are presented in
+section~\Lref{sec:typeIII} of the End Matter. This section gives the anomaly, the construction
+and checks of the twisted sector, its spectral form factors, the statistics of the dressed observables in
+all the blocks we diagonalize, the local charged operator $Z_1$, the late-time values of the dressed
+observables, and the two chains obtained by gauging.
+
+\subsection{The model and its symmetry}
+\label{sec:typeIII:model}
+
+The chain has $L$ qubits, $L$ even, with Pauli operators $X_j$, $Z_j$, the three $\Z_2$ symmetries
+\begin{equation}
+  \label{eq:generators}
+  \etao=\prod_{j\ \mathrm{odd}} X_j,\qquad
+  \etae=\prod_{j\ \mathrm{even}} X_j,\qquad
+  \etac=\prod_{j=1}^{L}\CZ_{j,j+1},
+\end{equation}
+with $\CZ_{j,j+1}=\tfrac12(1+Z_j+Z_{j+1}-Z_jZ_{j+1})$, and the Hamiltonian of eq.~(\Lref{eq:HtypeIII}) of
+the Letter,
+\begin{equation}
+  \label{eq:HtypeIII}
+  \begin{split}
+  H=\sum_{j=1}^{L}\Big[\,&h\big(X_j+Z_{j-1}X_jZ_{j+1}\big)+J\,Z_jZ_{j+2}\\
+  &+K\big(X_jX_{j+2}+Z_{j-1}X_jX_{j+2}Z_{j+3}\big)\Big],
+  \end{split}
+\end{equation}
+with $h=J=1$ and $K=\tfrac12$\footnote{At $h=J=K=1$ the twisted chain has an exactly degenerate level
+at $E=-4$ inside single blocks of fixed momentum (we found it at $L=12$), so we avoid this point.}. Each
+term has an even number of $Z$'s on each sublattice, so it commutes with $\etao$ and $\etae$, and the
+terms containing $X$'s come in pairs exchanged by $\etac$, since $\etac X_j\etac=Z_{j-1}X_jZ_{j+1}$.
+
+The symmetry is anomalous. On the ring the operators \eqref{eq:generators} form a linear representation
+of $\Z_2^3$, with no projective phases, but the generator $\etac$ cannot be brought to on-site form by any
+locality-preserving unitary. The obstruction is the class \cite{Else:2014anomalous}
+\begin{equation}
+  \label{eq:omegaIII}
+  \omega_{\rm III}(a,b,c)=(-1)^{a_{\mathrm{odd}}b_{\mathrm{even}}c_{\mathrm{CZ}}},\qquad
+  a,b,c\in\Z_2^3,
+\end{equation}
+where $a_{\mathrm{odd}},a_{\mathrm{even}},a_{\mathrm{CZ}}$ are the components of $a$ along the three generators.
+This is the unique class in $H^3(\Z_2^3,U(1))\cong\Z_2^7$ that involves all three factors. The lattice signature of the anomaly, two anticommuting generators in every twisted sector
+\cite{Lin:2019anomalies,Wang:2014bosonic}, is verified below.
+
+\paragraph{The twisted sector.}
+\label{sec:typeIII:tube}
+The $\etae$-twisted Hamiltonian $\Htwe$, with the defect on the link between sites $L$ and $1$, and its
+symmetries $\etao$, $\etae$ and $\etactw=\etac\,Z_1$ are given in section~\Lref{sec:typeIII:model} of the
+Letter. The boundary condition $X_{j+L}=X_j$, $Z_{j+L}=(-1)^{j+1}Z_j$ is the conjugation by $\etae$. The
+dressing $Z_1$ sits on the site adjacent to the defect on the sublattice that $\etae$ does not flip, and
+it makes $\etactw$ commute with the sign-flipped terms across the defect, for instance $X_1-Z_LX_1Z_2$
+and $X_{L-1}X_1-Z_{L-2}X_{L-1}X_1Z_2$. The three operators generate the block of the tube algebra
+spanned by the lassos that map $\mathcal H_{\etae}$ to itself,
+\begin{equation}
+  \label{eq:tubeE}
+  \mathrm{Tube}_{\etae,\etae}\;\cong\;\mathbb{C}[\Z_2]\otimes\mathrm{Mat}_2(\mathbb{C}),
+\end{equation}
+since $\etae$ is central and $\etao$ and $\etactw$ anticommute. Its two irreps are labeled by the
+eigenvalue $\epsilon=\pm1$ of $\etae$, and each is two-dimensional. For an abelian symmetry no lasso maps
+one twisted sector to another, so both components of each irrep lie in $\mathcal H_{\etae}$.
+
+\paragraph{Spatial symmetries and checks.}
+The twisted translation $\tilde T=X_2T^2$, with $\tilde T^{L/2}=\etae$, is described in the Letter. The
+reflection $j\mapsto2-j$ about site~$1$ also commutes with $\Htwe$ and with the three generators, and it
+maps $k$ to $-k$, so the levels at $k$ and $-k$ are degenerate. Since $\Htwe$ is real, the reflection
+combined with complex conjugation preserves $k$, and every block of fixed momentum is in the GOE class. A
+block of fixed $\epsilon$, $\etao$, $k$ and parity $p$ has dimension close to $2^{L-1}/L$ at generic $k$
+and half that at $k=0$ and $\pi$. We have verified the structure of the twisted sector by exact diagonalization at
+$L=12$ to $22$, in blocks of fixed $\epsilon$, $\etao$, $k$ and, at $k=0$ and $\pi$, parity. The commutators of
+$\Htwe$ with $\etao$, $\etae$, $\etactw$, $\tilde T$ and the reflection, and the anticommutator of
+$\etao$ and $\etactw$, vanish to machine precision. No block has a degenerate level, and the two $\etao$
+blocks at fixed $\epsilon$, $k$ and $p$ are isospectral to $10^{-11}$ or better. At $L\le16$ their
+eigenvectors are related by $\etactw$ to $10^{-12}$. The mean gap ratio
+\cite{AtasBogomolnyGiraudRoux} lies between $0.522$ and $0.537$ in every block at $L=18$ and $20$, and between $0.530$ and $0.531$ at $L=22$, against the
+GOE value $0.5307$.
+
+The spectral form factors of section~\ref{sec:framework:tests} extend this test to all level separations
+(figure~\ref{fig:sff}(b),(e)). At $L=22$ we diagonalize three blocks with $\etao=+1$, the blocks with
+$\epsilon=+1$, $k=0$ and even and odd parity and the block with $\epsilon=-1$, $k=\pi$ and even parity,
+together with the $\etao=-1$ partner of the first. The form factor of each of the three follows the GOE
+curve. The deviations of the bins are consistent with their statistical errors, and the largest is
+$0.05$. The cross-sector form factor of the first block and its $\etao=-1$ partner coincides with the
+form factor of the block, as it must for two spectra that agree level by level. Between the three
+blocks, which differ in $\epsilon$ or in parity, it vanishes within the statistical error. Its average
+over $0.1<t/t_H<0.8$ is at most $2.1\times10^{-3}$ in magnitude, less than one standard error, against
+$0.57$ for the GOE curve. The test detects an unresolved symmetry: merging the two parity blocks at $\epsilon=+1$ and $k=0$ gives
+$K=0.90$ at $t=t_H/2$, the value for two independent GOE spectra, where the GOE curve is at $0.64$.
+
+
+
+\subsection{The categorical ETH in the twisted sector}
+\label{sec:typeIII:eth}
+
+We use the decomposition of the twisted sector at fixed $\epsilon$ into the doublet $\Vc_\epsilon$ and
+the multiplicity space $\Mc_\epsilon$ of eq.~(\Lref{eq:VM}) of the Letter, with $\dim\Mc_\epsilon=2^{L-2}$,
+in the $\etao$ frame, where $\ket{+,n}$ are the eigenstates of $\Htwe$ with $\etao=+1$ and
+$\ket{-,n}=\etactw\ket{+,n}$. Another charge frame is another basis of $\Vc_\epsilon$, for instance the
+$\etactw$ frame, related to the $\etao$ frame by the Hadamard rotation that exchanges $\sigma_x$ and
+$\sigma_z$.
+
+An operator of definite charge under $\etao$ and $\etactw$, and even under $\etae$, is a single Pauli
+matrix on $\Vc_\epsilon$, which determines whether the operator commutes or anticommutes with $\etao$
+and $\etactw$, times a single reduced operator
+$O_{\Mc}$ on $\Mc_\epsilon$. In the $\etao$ frame its non-zero matrix elements are
+\begin{equation}
+  \label{eq:WEtypeIII}
+  \begin{aligned}
+  &\text{neutral:} &\quad& O=1\otimes O_{\Mc}, &\quad& \braket{\pm,n|O|\pm,m}=(O_{\Mc})_{nm},\\
+  &\text{odd under }\etao\text{:} && O=\sigma_x\otimes O_{\Mc}, && \braket{\mp,n|O|\pm,m}=(O_{\Mc})_{nm},\\
+  &\text{odd under }\etactw\text{:} && O=\sigma_z\otimes O_{\Mc}, && \braket{\pm,n|O|\pm,m}=\pm(O_{\Mc})_{nm},\\
+  &\text{odd under both:} && O=\sigma_y\otimes O_{\Mc}, && \braket{\mp,n|O|\pm,m}=\pm i\,(O_{\Mc})_{nm}.
+  \end{aligned}
+\end{equation}
+This is the factorization of eq.~(\Lref{eq:WEtypeIII}) of the Letter written out, with the
+Clebsch--Gordan coefficients $1$, $\pm1$ and $\pm i$. Each Pauli matrix is the image of a conserved charge, $\etao$ for $\sigma_z$ and
+$\etactw$ for $\sigma_x$, so the reduced operator is the operator multiplied by that charge, restricted to
+the $\etao=+1$ block. In another frame, obtained by a unitary $u$ on $\Vc_\epsilon$, the Pauli matrix
+becomes $u^\dagger\sigma_\mu u$. Within one level a charged operator $\sigma_\mu\otimes O_{\Mc}$ is
+therefore $O(E_n)$ times a Pauli matrix along some direction, where $O(\bar E)$ is the smooth diagonal
+function of $O_{\Mc}$. It shows two branches $\pm\cos\theta\,O(E)$ of diagonal elements and an element of
+magnitude $\sin\theta\,|O(E)|$ between the two degenerate states, the partner matrix element, with $\theta$ the angle between that
+direction and the axis of the frame. Since no frame makes both $\sigma_x$ and $\sigma_z$ diagonal, no frame
+puts an operator odd under $\etao$ and one odd under $\etactw$ both in the standard form of the ETH, with a
+single branch and no order-one elements between partners.
+
+\paragraph{Dressed observables.} For the dressed observables $\On_z=\etao\,\On$ and $\On_x=\etactw\,\On$
+of section~\Lref{sec:typeIII:eth} of the Letter, whose common reduced operator is $\On_{\Mc}$, with
+$\On=1\otimes\On_{\Mc}$, we work in the
+block of $\Mc_{+1}$ with $k=0$ and even parity, where the position of $\On$ relative to the defect drops
+out. We estimate the diagonal scatter from neighboring levels,
+$\Sigma_{\rm d}^2=\tfrac12\overline{\big((\On_{\Mc})_{n+1,n+1}-(\On_{\Mc})_{nn}\big)^2}$, which removes the
+smooth part without a smoothing width\footnote{A running mean of fixed width leaves part of the curvature
+of $\On(\bar E)$ in the scatter. With a width of one twentieth of the window this inflates the variance
+ratio of the field term to $2.4$ at $L=20$.}. For $\On=Z_jZ_{j+2}$ with $j$ odd the width falls as
+$(\dim\Mc_\epsilon)^{-0.48}$ over $L=14$ to $22$, and as
+$(\dim\Mc_\epsilon)^{-0.49}$ and $(\dim\Mc_\epsilon)^{-0.50}$ for the field term
+$X_j+Z_{j-1}X_jZ_{j+1}$ and the pair term $X_jX_{j+2}+Z_{j-1}X_jX_{j+2}Z_{j+3}$. At $L=22$ the variance
+ratios of the three are $2.00$, $2.00$ and $2.02$, and the off-diagonal elements have kurtosis
+$3.01$--$3.03$.
+The other two blocks we diagonalize at $L=22$, the odd-parity block of $\Mc_{+1}$ at $k=0$ and the
+even-parity block of $\Mc_{-1}$ at $k=\pi$, give the same picture. Over the three blocks and the three
+observables the variance ratios lie at $1.97$--$2.04$ and the kurtosis at $3.01$--$3.03$. The magnitude
+ratio $\Gamma_O$ of the off-diagonal elements at $|\omega|<0.05$ lies at $1.572$--$1.574$,
+against $\pi/2\simeq1.571$. No eigenstate
+is anomalous in the sense of the strong ETH. The largest $|z|$ of the rare-eigenstate scan
+(section~\ref{sec:framework:tests}) exceeds the Gaussian envelope $\sqrt{2\ln N}=4.49$ by at most
+$0.5$, and does so in two of the nine combinations of block and observable. The two doublets
+$\epsilon=\pm1$ have different topological spins, so they carry different anyons, and their thermal
+curves test sector blindness (eq.~(\Lref{eq:blind}) of the Letter). The running means of the three observables
+in the even-parity blocks of $\Mc_{+1}$ and $\Mc_{-1}$ differ by at most $1.3\times10^{-3}$ at $L=22$,
+down from $4\times10^{-2}$ at $L=14$ and $7\times10^{-3}$ at $L=18$, while the curves themselves vary by
+$0.12$--$0.30$ across the window.
+Figure~\Lref{fig:frameswap} of the Letter shows the $\epsilon=+1$ doublet at $L=22$ in both frames, with the single smooth
+function behind all of its panels. In the $\etao$ frame alone, $\On_x$ is a sector-changing operator with
+an isolated spectral weight at $\omega=0$ and an autocorrelation function that does not decay
+(figure~\ref{fig:naive}(a),(b)).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{tIIIc_naive_frame.pdf}
+\caption{The $\etae$-twisted sector seen from the $(\etae,\etao)$ charge frame, $\epsilon=+1$, $k=0$
+and even parity, central half of the spectrum. (a)~Binned weight of the matrix elements between the $\etao=-1$ and $\etao=+1$
+sectors against $\omega$, for the string-dressed $\On_x$ and for the local charged $Z_1$, with the mean
+weight of the exactly degenerate partner pairs at $\omega=0$ as large markers and the individual
+$\On_x$ partner weights as faint dots. The partner weight of $\On_x$ is the squared diagonal reduced matrix element
+$(\On_{\Mc})_{nn}^2$, $440$ times its off-diagonal weight at small $\omega$ for $L=22$, while that of $Z_1$ is twice its
+off-diagonal weight, the GOE ratio for the diagonal of the reduced operator $\etac$ of
+\eqref{eq:reducedZ}. (b)~Infinite-temperature autocorrelation functions of the two operators,
+window-averaged, with their late-time plateaus dashed. The plateau of $\On_x$ equals that of the neutral
+$\On$, since $\On_x=\sigma_x\otimes\On_{\Mc}$. (c)~The plateaus against the block dimension $D$ at
+$L=12$ to $22$, with the $1/D$ slope dashed, which the $Z_1$ plateau follows.}
+\label{fig:naive}
+\end{figure*}
+
+\paragraph{Local charged operators.} For the local charged operator $Z_1$, odd under $\etao$, the reduced
+operator comes from $\etac$, the product of $\CZ$ gates over the whole chain without the dressing $Z_1$,
+since $Z_1=\etactw\,\etac$ (section~\Lref{sec:typeIII:eth} of the Letter),
+\begin{equation}
+  \label{eq:reducedZ}
+  \big((Z_1)_{\Mc}\big)_{nm}=\braket{-,n\,|\,Z_1\,|\,+,m}
+  =\braket{+,n\,|\,\etactw Z_1\,|\,+,m}=\braket{+,n\,|\,\etac\,|\,+,m},
+\end{equation}
+whose diagonal averages to $2^{1-L/2}=(\dim\Mc_\epsilon)^{-1/2}$ over a charge block, since $\etac$ is diagonal in the $Z$ basis
+with trace $\Tr\,\mathcal T^L=2^{1+L/2}$, $\mathcal T=\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$. Over the block with $k=0$ and even parity the
+average is close to twice this value, $1.99\times2^{1-L/2}$ at $L=22$, since every configuration fixed
+by the reflection has $\etac=1$. At every energy the running mean of the diagonal falls with $L$ as fast
+as its scatter. In the central half of the spectrum of that block the largest of twenty equal-count bin
+means is $0.028$, $0.0080$, $0.0035$ and $0.0016$ at $L=16$, $18$, $20$ and $22$, and the standard
+deviation of the diagonal is $0.025$, $0.014$, $0.0069$ and $0.0035$, so from $L=18$ on the mean stays
+at about half the scatter. The smooth part is therefore exponentially small, as sector blindness requires
+of a local charged operator (eq.~(\Lref{eq:blind}) of the Letter). The doublet leaves only a factor
+of two at $\omega=0$ in its cross-sector weight, the GOE ratio of diagonal to off-diagonal variance, and
+its autocorrelation decays with a plateau proportional to the inverse block dimension (figure~\ref{fig:naive}(a),(c)).
+
+\paragraph{Late-time values.} The Discussion of the Letter and its section~\Lref{sec:s3:dressed} relate the dressed observables to the
+reported violations of the ETH \cite{Fukushima,Onoda,Fukushima:2024projective}. Fukushima and Hamazaki
+derive one branch of diagonal elements per charge sector for a symmetry string times a local operator
+\cite{Fukushima}, assuming that every eigenstate has definite charges, so that the ETH holds within each
+sector and a charged operator relaxes to zero. Neither conclusion holds in the twisted sector. In the
+$\etao$ frame $\On_x$ has no diagonal elements, yet it relaxes to
+$\Tr(\rho_{\Vc}\sigma_x)\,\On(\beta)\neq0$ (figure~\ref{fig:naive}(b)), the late-time value derived in
+\cite{Onoda} for projective representations. Here $\rho_{\Vc}$ is the $2\times2$ density matrix on the
+doublet fixed by the initial state, as in thermal states with non-commuting charges
+\cite{YungerHalpern:2015noncommuting,Murthy,Majidy,Noh}, which an abelian symmetry supplies here through
+its anomaly.
+
+\paragraph{Relation to the projective-representation ETH.} The doublets realize the setting of
+Ref.~\cite{Onoda} with $N=2$, through the dictionary $U_1=\etao$, $U_2=\etactw$,
+$\ket{E_i}\!\rangle=\ket{+,n}$ and $U_2\ket{E_i}\!\rangle=\ket{-,n}$, which reproduces their relation
+$U_2U_1=-U_1U_2$ and our convention $\ket{-,n}=\etactw\ket{+,n}$. For an operator of charges
+$(q_1,q_2)$ the dressed operator $O\,U_2^{q_1}U_1^{-q_2}$ to which they apply the ETH is our reduced
+operator up to a phase, a Clebsch--Gordan coefficient: it is $1\otimes O_{\Mc}$ for the charges $(1,0)$
+and $(0,1)$ and $-i\otimes O_{\Mc}$ for $(1,1)$. Their ETH for projective representations is therefore the
+ETH for the reduced operator, eq.~(\Lref{eq:ethtypeIII}) of the Letter, their long-time average is the
+late-time value above, and their Type~II example is the pair $\On_z$, $\On_x$.
+
+
+
+\subsection{The doublet in three dual chains}
+\label{sec:typeIII:dual}
+
+Section~\Lref{sec:typeIII:D4} of the Letter follows the $\epsilon=+1$ doublet into the two chains
+obtained by gauging. Here we give these chains explicitly, with their symmetries and the dictionaries
+between their sectors, and we check them by exact diagonalization. The class \eqref{eq:omegaIII} is
+trivial on the subgroups generated by one or two of the three generators, so these can be
+gauged\footnote{Of the seven $\Z_2$ subgroups only the diagonal one, generated by $\etao\etae\etac$, is
+anomalous \cite{Seifnashri:2024cluster}.}. The symmetry categories so obtained share the Drinfeld center
+$Z(\mathrm{Vec}^{\omega}_{\Z_2^3})\cong Z(\mathrm{Vec}_{\Dfour})$, with $22$ anyons, $8$ abelian and $14$
+of quantum dimension two \cite{deWildPropitius:1995,Goff:2006twisted}. Gauging one flip gives
+$\mathrm{Vec}_{\Dfour}$ and gauging both gives $\mathrm{Rep}(\Dfour)$ \cite{Li:2024noninvertible}.
+
+\paragraph{One flip: the $\Dfour$ chain.} Gauging $\etao$ is the Kramers--Wannier transformation on the
+odd sublattice. The qubits on the odd sites are replaced by qubits on the links between them, which we
+place at the even sites, with Pauli operators $\hat X_e$, $\hat Z_e$:
+\begin{equation}
+  \label{eq:dualKW}
+  Z_{e-1}Z_{e+1}\;\to\;\hat X_e,\qquad X_{e+1}\;\to\;\hat Z_e\hat Z_{e+2},
+\end{equation}
+with the operators on the even sites unchanged. The chain then has $L/2$ sites with four states each,
+and eq.~\eqref{eq:HtypeIII} becomes
+\begin{equation}
+  \label{eq:dualHD4}
+  \begin{split}
+  H_{\Dfour}=\sum_{e\,\mathrm{even}}\Big[\,&h\big(X_e+\hat X_eX_e\big)
+  +h\big(\hat Z_e\hat Z_{e+2}+Z_eZ_{e+2}\,\hat Z_e\hat Z_{e+2}\big)+J\big(Z_eZ_{e+2}+\hat X_e\big)\\
+  &+K\big(X_eX_{e+2}+\hat X_e\hat X_{e+2}\,X_eX_{e+2}\big)
+  +K\big(\hat Z_e\hat Z_{e+4}+Z_eZ_{e+4}\,\hat Z_e\hat Z_{e+4}\big)\Big].
+  \end{split}
+\end{equation}
+Its symmetry is generated by the on-site operators
+\begin{equation}
+  \label{eq:dualD4gen}
+  a_e=X_e,\qquad z_e=\hat X_e,\qquad c_e=\tfrac12\big(1+\hat X_e\big)+\tfrac12\big(1-\hat X_e\big)Z_e ,
+\end{equation}
+whose global products are the image of $\etae$, the dual symmetry and the image of $\etac$. The last
+follows from $\etac=\prod_{e\,\mathrm{even}}Z_e^{(1-Z_{e-1}Z_{e+1})/2}$. The three square to one, $z$ is
+central and $c\,a\,c^{-1}=a\,z$, so they generate $\Dfour$, and the non-on-site $\etac$ has become
+on-site. The anomaly has become the relation between the images of $\etae$ and $\etac$, as in the
+general statement of \cite{Tachikawa:2017gauging}. Gauging exchanges the charge and the twist of the
+gauged symmetry, and a type-III chain twisted by $\etao^{t_{\rm odd}}\etae^{t_{\rm even}}\etac^{t_{\rm CZ}}$
+maps to the $\Dfour$ chain with
+\begin{equation}
+  \label{eq:dualD4dict}
+  \text{twist}=a^{t_{\rm even}}\,c^{\,t_{\rm CZ}}\,z^{(1-\etao)/2},\qquad z=(-1)^{t_{\rm odd}},
+\end{equation}
+where $\etao$ on the right is the charge of the state. Twelve of the fourteen doublets have their two
+states in two chains with conjugate twists, which the global operator of a conjugating element maps onto
+each other, as for $(c,\chi)$ and $(t,\pm)$ in the $S_3$ chain. The two doublets of the $\etao$-twisted
+chain have $z=-1$ and form the representation $E$ of $\Dfour$ in one Hilbert space, as $(e,\mathbf 2)$
+does in the $S_3$ chain. In the chain twisted by the anomalous diagonal element $\etao\etae\etac$ the
+eigenvalues of $ac$ are $\pm i$, so its two doublets are complex conjugates of each other, and every
+level of that chain is fourfold degenerate.
+
+\paragraph{Both flips: the $\mathrm{Rep}(\Dfour)$ chain.} Gauging both flips with discrete torsion is the
+Kennedy--Tasaki transformation \cite{Seifnashri:2024cluster,Li:2024noninvertible},
+\begin{equation}
+  \label{eq:dualKT}
+  X_j\;\to\;X_j,\qquad Z_{j-1}Z_{j+1}\;\to\;Z_{j-1}X_jZ_{j+1}.
+\end{equation}
+The gauging without torsion, the Kramers--Wannier transformation on both sublattices, differs from it by
+conjugation with the cluster entangler $\prod_j\CZ_{j,j+1}$ in the old and in the new variables. In our
+chain the entangler is the symmetry $\etac$, so the two gaugings give unitarily equivalent chains.
+Eq.~\eqref{eq:HtypeIII} becomes
+\begin{equation}
+  \label{eq:dualHRep}
+  H_{\mathrm{Rep}(\Dfour)}=\sum_{j=1}^{L}\Big[h\big(X_j+Z_{j-1}Z_{j+1}\big)+J\,Z_{j-1}X_jZ_{j+1}
+  +K\big(X_jX_{j+2}+Z_{j-1}Z_{j+3}\big)\Big],
+\end{equation}
+two transverse-field Ising chains at their self-dual point, one on each sublattice, coupled by the
+cluster term, with further-neighbor terms within each sublattice. Besides the two flips $\eta^{\rm o}$
+and $\eta^{\rm e}$, the chain is invariant under the simultaneous Kramers--Wannier duality of the two
+Ising chains. It is implemented by the non-invertible operator $\mathsf D=T\,\mathsf D^{\rm e}\mathsf D^{\rm o}$
+of \cite{Seifnashri:2024cluster}, with $T$ the translation by one site and $\mathsf D^{\rm e,o}$ the
+Kramers--Wannier operators of the two sublattices:
+\begin{equation}
+  \label{eq:dualDalg}
+  \mathsf D X_j=Z_{j-1}Z_{j+1}\mathsf D,\qquad
+  \mathsf D^2=1+\eta^{\rm e}+\eta^{\rm o}+\eta^{\rm e}\eta^{\rm o},\qquad
+  \eta^{\rm e}\mathsf D=\eta^{\rm o}\mathsf D=\mathsf D .
+\end{equation}
+These operators generate $\mathrm{Rep}(\Dfour)$, and the Kennedy--Tasaki transformation maps $\mathsf D$
+to $\etac$ \cite{Seifnashri:2024cluster}. Since the transformation keeps $X_j$, the charges under the two
+flips are unchanged, and each twist is shifted by the charge under the other flip:
+\begin{equation}
+  \label{eq:dualKTdict}
+  \tilde t_{\rm even}=t_{\rm even}+\tfrac12\big(1-\etao\big),\qquad
+  \tilde t_{\rm odd}=t_{\rm odd}+\tfrac12\big(1-\etae\big)\qquad(\mathrm{mod}\ 2),
+\end{equation}
+with $\tilde t$ the twists of the $\mathrm{Rep}(\Dfour)$ chain. The six doublets of the three sectors
+twisted without $\etac$ are spread over the six pairs of distinct invertible twists. The eight doublets of
+the sectors twisted by $\etac$ map to the chain twisted by $\mathsf D$, which we have not constructed.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{llll}
+\hline\hline
+chain & $\ket{+,n}$ & $\ket{-,n}$ & map between them\\
+\hline
+type III & $\etae$-twisted, $\etao=+1$ & same chain, $\etao=-1$ & $\etactw$\\
+$\Dfour$ & twisted by $a$, $z=a=+1$ & twisted by $az$, $z=a=+1$ & $U(c)=\prod_ec_e$\\
+$\mathrm{Rep}(\Dfour)$ & twisted by $\eta^{\rm e}$, $\eta^{\rm o}=\eta^{\rm e}=+1$ &
+periodic, $\eta^{\rm o}=-1$, $\eta^{\rm e}=+1$ & image of $\etactw$, built from $\mathsf D$\\
+\hline\hline
+\end{tabular}
+\caption{The $\epsilon=+1$ doublet of the $\etae$-twisted sector in the type-III chain and in the two
+chains obtained by gauging one flip ($\Dfour$) or both flips ($\mathrm{Rep}(\Dfour)$).}
+\label{tab:dualdoublet}
+\end{table}
+
+\paragraph{The doublet.} Table~\ref{tab:dualdoublet} follows the $\epsilon=+1$ doublet of
+section~\ref{sec:typeIII:eth} through the two maps. In the $\Dfour$ chain the twists $a$ and $az$ are
+conjugate, and $U(c)$ maps one twisted chain onto the other. The degeneracy has become an isospectrality
+of two twisted chains, as in the $S_3$ chain. In the $\mathrm{Rep}(\Dfour)$ chain one state lies in the
+chain twisted by $\eta^{\rm e}$ and the other in the periodic chain, and the image of $\etactw$, built
+from $\mathsf D$, maps between them, as an intertwiner built from the $\tau$ line relates the components
+of $(\tau,\tau)$ in the Fibonacci chain. Unlike there, the twist is invertible and the two Hilbert spaces
+have the same dimension. In each gauged chain a state has definite values of all the charges of its
+Hilbert space, so resolving the charges within each chain is complete and shows no apparent violation of
+the ETH. The two branches of $\On_z$ become the values of one neutral operator in two isospectral chains,
+and the partner matrix elements of $\On_x$ become the elements of an operator that maps one chain to the other.
+What charge resolution misses is the identification of the two chains by the tube algebra. The gauging
+maps act on the local symmetric operators as isomorphisms, so a
+neutral local operator has the same reduced operator in the three chains, and the ETH of
+section~\ref{sec:typeIII:eth} holds in each.
+
+\paragraph{Checks.} We have verified these statements by exact diagonalization at $L=8$ and $10$ (script
+\texttt{check\_dual\_chains.py} of the repository), with couplings that differ on the two sublattices.
+This respects the three maps and removes the translation by one site, which exchanges the two flips and
+would add coincidences between sectors. The global operators of $a$, $z$ and $c$ commute with
+$H_{\Dfour}$ and obey the relations of $\Dfour$. For each of the eight twists of the type-III chain the
+spectrum is the union of the spectra of the two $\Dfour$ chains given by eq.~\eqref{eq:dualD4dict}, whose
+resolved form holds sector by sector for the four twists without $\etac$. The chains twisted by an
+element that contains $\etac$ are built by conjugating the terms of $H$ with the symmetry operator
+restricted to a half line. The dictionary \eqref{eq:dualKTdict} holds sector by sector. The $22$ sectors
+of the $\Dfour$ chain show the predicted isospectralities and the fourfold degeneracy, and
+$U(c)\,H^{(a)}_{\Dfour}\,U(c)^{-1}=H^{(az)}_{\Dfour}$. The gauging without torsion gives
+eq.~\eqref{eq:dualHRep} conjugated by the entangler, and $\mathsf D$ commutes with
+$H_{\mathrm{Rep}(\Dfour)}$ and obeys eq.~\eqref{eq:dualDalg}. The spectra agree within the tolerance
+$10^{-9}$ of the comparison, and the operator identities hold to $7\times10^{-16}$. The image of
+$\etactw$ in the $\mathrm{Rep}(\Dfour)$ chain and the chain twisted by $\mathsf D$ were not checked.
+
+\FloatBarrier
+
+\section{Group symmetry: an $S_3$ chain}
+\label{sec:s3}
+
+Section~\Lref{sec:s3} of the Letter presents the chain, its sectors and level statistics, three
+invariant observables, the dressed observables and the charged operators of the untwisted space. This
+section gives the construction of the sectors and its checks, the tables for $L=8$--$12$ behind the
+numbers quoted there, the rare eigenstates, the control windows of the off-diagonal statistics, and the
+disorder operators that create the twisted sectors.
+
+\subsection{The model}
+\label{sec:s3:model}
+
+The chain of $L$ qutrits with colors $s_i\in\{0,1,2\}$ has, for a twist $x\in\{e,\sT,\sC\}$, the
+Hamiltonian of eq.~(\Lref{eq:s3H}) of the Letter,
+\begin{equation}
+  \label{eq:s3H}
+  H_x \;=\; \sum_{i=0}^{L-1}\Big(\delta_{s_i,s_{i+1}} \;+\; \delta_{s_i,s_{i+2}}
+  \;+\; \sum_{a\neq b}\ket{a}_i\bra{b}_i\Big),
+  \qquad s_L=x(s_0),\quad s_{L+1}=x(s_1),
+\end{equation}
+where $\sT$ exchanges the colors $1$ and $2$, $\sC$ permutes the three colors cyclically, and $U(g)$
+permutes the colors of all sites at once, with $U(g)H_xU(g)^\dagger=H_{gxg^{-1}}$. With $X_i$ the cyclic
+shift of the color of site $i$, the two nearest-neighbor terms are, up to normalization and a constant,
+the generators
+\begin{equation}
+  \label{eq:s3TL}
+  e_{2i}=\sqrt3\,\delta_{s_i,s_{i+1}},\qquad e_{2i+1}=\tfrac{1}{\sqrt3}\big(1+X_i+X_i^{T}\big),
+  \qquad e_j^2=\sqrt3\,e_j,\quad e_je_{j\pm1}e_j=e_j,
+\end{equation}
+of the Temperley--Lieb algebra with loop weight $\sqrt3$, with $e_je_l=e_le_j$ for $|j-l|\ge2$. The
+next-nearest-neighbor term $\delta_{s_i,s_{i+2}}$ is not a combination of them, and it makes every
+sector chaotic (section~\Lref{sec:s3:model} of the Letter). A three-site term
+$\delta_{s_i,s_{i+1}}\delta_{s_{i+1},s_{i+2}}$ would not do this, since it is a product of two commuting
+generators. The twisted translation
+\begin{equation}
+  \label{eq:s3Tx}
+  T_x\ket{s_0s_1\dots s_{L-1}}=\ket{s_1\dots s_{L-1}\,x(s_0)},\qquad [T_x,H_x]=0,\qquad T_x^L=U(x),
+\end{equation}
+commutes with $U(g)$ for every $g$ in the centralizer of $x$, and the topological spin of a sector
+appears as the fractional part of its momenta, $-1$ for $(t,-)$ and $\xi$ for $(c,\xi)$, with
+$\xi=e^{2\pi i/3}$.
+
+
+\subsection{Symmetry sectors}
+\label{sec:s3:sectors}
+
+The anyons of $D(S_3)$, the blocks and their dimensions are given in section~\Lref{sec:s3:sectors} of
+the Letter. Every sector is specified by its twist $x$, a group $K$ of symmetry unitaries that commute
+with $H_x$, and a one-dimensional character $\chi$ of $K$:
+\begin{itemize}
+  \item $(e,\mathbf 1)$ and $(e,\mathrm{sgn})$: $K=S_3$, $\chi$ trivial or sign, twist $e$,
+  \item one component of $(e,\mathbf 2)$: $K=\{e,\sC,\sC^2\}$, $\chi(\sC)=\xi$, twist $e$,
+  \item $(t,\pm)$: $K=\{e,\sT\}$, $\chi(\sT)=\pm1$, twist $\sT$,
+  \item $(c,1)$, $(c,\xi)$, $(c,\xi^2)$: $K=\{e,\sC,\sC^2\}$, $\chi(\sC)=1,\xi,\xi^2$,
+  twist $\sC$.
+\end{itemize}
+Since the one-dimensional representations have $U(\sC)=1$, the eigenspace $U(\sC)=\xi$ of $\mathcal H_e$ is
+exactly one component of $(e,\mathbf 2)$, a copy of its multiplicity space, and the intertwiner $U(\sT)$
+maps it onto the other.
+The twisted translation $T_x$ of eq.~\eqref{eq:s3Tx} commutes with $K$, and together they generate an
+abelian group, with $T_x^L=U(x)$ for the twisted spaces. A block of momentum $k$ is spanned by the
+orbit vectors
+\begin{equation}
+  \sum_{n=0}^{L-1}\sum_{g\in K}e^{-ikn}\,\overline{\chi(g)}\;T_x^{\,n}\,U(g)\,\ket{s_0\dots s_{L-1}} ,
+\end{equation}
+for $x=e$, and of the analogous sums over the powers of $T_x$ alone for the twisted spaces, where the
+powers $T_x^{L},\dots$ already contain $U(x)$ and the momenta obey $e^{ikL}=\chi(x)$. One normalized
+nonzero orbit vector per orbit gives an orthonormal basis. At $k=-k$ a unitary of the form $U(g)\mathcal
+R$, with $\mathcal R$ the reflection, maps the block to itself and commutes with $H_x$: $\mathcal R$ for
+the untwisted sectors and $(t,\pm)$, and $U(\sT)\mathcal R$ for $(c,1)$. We find it numerically for
+every block and split the block into its two eigenspaces. The sector $(c,\xi)$ has no such unitary, and
+the complex conjugate of the block $(c,\xi,k)$ is the block $(c,\xi^2,-k)$. Table~\ref{tab:s3dims}
+gives the dimensions. The blocks exhaust the three Hilbert spaces, with
+$\dim(e,\mathbf 1)+\dim(e,\mathrm{sgn})+2\dim(e,\mathbf 2)=3^L$ in $\mathcal H_e$ and $3^L$ in each
+twisted space.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lcccc}
+\hline\hline
+sector & dimension & $L=12$ & blocks at $L=12$ & largest block \\
+\hline
+$(e,\mathbf 1)$ & $(3^L+3)/6$ & 88574 & 9 & 7420 \\
+$(e,\mathrm{sgn})$ & $(3^L-3)/6$ & 88573 & 9 & 7408 \\
+$(e,\mathbf 2)$, one component & $3^{L-1}$ & 177147 & 9 & 14784 \\
+$(t,+)$ & $(3^L+1)/2$ & 265721 & 9 & 22150 \\
+$(t,-)$ & $(3^L-1)/2$ & 265720 & 6 & 22150 \\
+$(c,1)$ & $3^{L-1}$ & 177147 & 9 & 14784 \\
+$(c,\xi)$, $(c,\xi^2)$ & $3^{L-1}$ & 177147 & 12 & 14784 \\
+\hline\hline
+\end{tabular}
+\caption{Sector dimensions of the $S_3$ chain, and the number and largest size of the momentum and
+parity blocks at $L=12$. The momenta $k$ and $-k$ give complex-conjugate blocks, so for every sector
+except $(c,\xi)$ only $0\le k\le\pi$ is independent. The full table for $L=8$--$12$ is in the
+repository.}
+\label{tab:s3dims}
+\end{table}
+
+\paragraph{Antiunitary symmetries.} The antiunitary symmetries that put every block in the GOE class
+are listed in section~\Lref{sec:s3:sectors} of the Letter. In $\mathcal H_{\sC}$, for instance, the
+reflection $\mathcal R$ maps $\mathcal H_{\sC}$ to $\mathcal H_{\sC^2}$ and $U(\sT)$ maps it back, while
+each of $\Theta$ and $U(\sT)\mathcal R$ sends $U(\sC)=\xi$ to $\xi^2$ and $k$ to $-k$, so their product
+preserves both. In a chain without spatial symmetry the reflection is absent and $(c,\xi)$ would be in the GUE class.
+
+\paragraph{Checks of the construction.} The relations of table~\ref{tab:s3checks} hold at finite size
+within the tolerance convention of section~\ref{sec:framework:tests}. No block contains an exact
+degeneracy, which would signal an unresolved symmetry: at $L=8$--$11$ no gap in any block is below
+$10^{-9}$, and the smallest at $L=11$ is $3.6\times10^{-6}$.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lc}
+\hline\hline
+quantity & value \\
+\hline
+$[H_x,T_x]$, $T_x^L-U(x)$, $[H_x,U(g)]$ for $g$ in the centralizer, $L=5$--$7$ & $0$ exactly \\
+union of the block spectra minus the spectrum of $H_x$, $L=6,7$ & $1.5\times10^{-13}$ \\
+$-k$ blocks against conjugate $k$ blocks, and $(c,\xi^2,-k)$ against $(c,\xi,k)$, $L=6,7$ & $5\times10^{-14}$ \\
+component of $(e,\mathbf 2)$ with $U(\sC)=\xi$ against the real component with $U(\sT)=+1$, $L=6$ & $3\times10^{-14}$ \\
+leakage of $O_{\rm bond}$, $O_{\rm field}$ and $O_{\rm three}$ out of a block & $10^{-15}$ \\
+\hline\hline
+\end{tabular}
+\caption{Numerical checks of the sector construction. The spectra are compared as multisets.}
+\label{tab:s3checks}
+\end{table}
+
+\subsection{Level statistics}
+\label{sec:s3:levels}
+
+Table~\ref{tab:s3r} gives the mean gap ratio $\braket{r}$ of every sector for $L=8$--$12$, averaged over
+the central $80\%$ of every block and pooled over the blocks of a sector with their multiplicities. At
+$L=8$ and $9$, where the blocks have a few hundred levels, the values scatter by about $0.01$ around the
+GOE value $0.5307$, and at $L=12$ every sector lies within $0.003$ of it. The distributions at $L=12$ and
+the form factors are in figure~\Lref{fig:sffs3} of the Letter, and in
+figure~\ref{fig:sff}(a),(d). The four pairs of distinct sectors whose cross-sector form factor vanishes
+are $(e,\mathbf 1)\times(e,\mathrm{sgn})$, $(e,\mathbf 2)\times(c,1)$, $(t,+)\times(t,-)$ and
+$(c,1)\times(c,\xi)$.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lccccc}
+\hline\hline
+sector & $L=8$ & $L=9$ & $L=10$ & $L=11$ & $L=12$ \\
+\hline
+\tabin{s3c_tables/tab_r.tex}
+\hline\hline
+\end{tabular}
+\caption{Mean gap ratio $\braket{r}$ of every sector, over the central $80\%$ of each block, with the
+standard error in parentheses.}
+\label{tab:s3r}
+\end{table}
+
+\subsection{Diagonal matrix elements}
+\label{sec:s3:diag}
+
+We use the observables $O_{\rm bond}$, $O_{\rm field}$ and $O_{\rm three}$ of eq.~(\Lref{eq:s3obs}) of
+the Letter. $O_{\rm three}$ has infinite-temperature mean $1/9$, and like the observable $\Oc$ of the
+Fibonacci chain (section~\ref{sec:obs}) it is not a term of $H_x$. The entropy $S$ is that of the full sector, all momenta summed, and we take it from the Gaussian density of states at the center of the window. The
+entropy of a single block, $S-\ln L$, would raise the fitted exponents by about $10\%$
+(section~\ref{sec:s3:offdiag}).
+
+\paragraph{Thermalization of the diagonal elements.} Figure~\ref{fig:s3diag} shows $O_{nn}$ for the
+three observables at $L=12$ in the component $U(\sC)=\xi$ of $(e,\mathbf 2)$, with the running means of all seven sectors.
+The running means coincide to a few times $10^{-3}$ in the bulk of the spectrum, sector blindness for the
+diagonal function. They carry a small modulation in energy, the same in every sector. The central averages for every size and sector are in table~\ref{tab:s3diag}.
+
+The detrended fluctuation $\Sigma_{\rm d}$ of section~\Lref{sec:s3:sectors} of the Letter measures the scatter around the
+thermal curve, and the ETH predicts $\Sigma_{\rm d}\propto e^{-S/2}$. Table~\ref{tab:s3sigmad} gives the
+slope of $-\ln\Sigma_{\rm d}$ against $S$ and the factor by which $\Sigma_{\rm d}$ shrinks per added
+site, for which $e^{-S/2}$ predicts $3^{-1/2}=0.577$. Over $L=10$--$12$ they take the values quoted in the Letter for every observable and sector. Over
+$L=8$--$12$ the slopes are lower, $0.36$--$0.47$, because at $L=8$ and $9$ the blocks are small and $\Sigma_{\rm d}$
+lies below the asymptotic curve.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{s3c_diag.pdf}
+\caption{Diagonal elements of the three observables at $L=12$ against the energy density, for the component
+$U(\sC)=\xi$ of $(e,\mathbf 2)$ (grey dots), with the running means of the seven sectors (lines). The bottom panel
+shows the deviations of the running means of $O_{\rm bond}$ from their average over sectors.}
+\label{fig:s3diag}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{ll|cc|cc|cc}
+\hline\hline
+ & & \multicolumn{2}{c|}{$O_{\rm bond}$} & \multicolumn{2}{c|}{$O_{\rm field}$} & \multicolumn{2}{c}{$O_{\rm three}$} \\
+$L$ & sector & mean & $10^3\Sigma_{\rm d}$ & mean & $10^3\Sigma_{\rm d}$ & mean & $10^3\Sigma_{\rm d}$ \\
+\hline
+\tabin{s3c_tables/tab_diag.tex}
+\hline\hline
+\end{tabular}
+\caption{Central averages of the diagonal elements (central $20\%$ of each block) and their detrended
+fluctuation $\Sigma_{\rm d}$.}
+\label{tab:s3diag}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{ll|cc|cc}
+\hline\hline
+ & & \multicolumn{2}{c|}{$-d\ln\Sigma_{\rm d}/dS$} & \multicolumn{2}{c}{shrink factor per site} \\
+observable & sector & $L=8$--$12$ & $L=10$--$12$ & $L=8$--$12$ & $L=10$--$12$ \\
+\hline
+\tabin{s3c_tables/tab_sigmad.tex}
+\hline\hline
+\end{tabular}
+\caption{Scaling of the diagonal fluctuations. The ETH predicts a slope $1/2$ and a shrink factor
+$3^{-1/2}=0.577$. $S$ is the entropy of the full sector.}
+\label{tab:s3sigmad}
+\end{table}
+
+\paragraph{Rare eigenstates.}
+\label{sec:s3:rare}
+The strong-ETH outlier scan of section~\ref{sec:framework:tests} compares the largest $|z|$, the
+deviation of a diagonal element from the running mean in units of the running standard deviation, with
+the Gaussian envelope $\sqrt{2\ln N}$ for the $N$ pooled eigenstates. Table~\ref{tab:s3rare} gives it
+for every size and sector, with the largest departure of a diagonal element of $O_{\rm bond}$ from the
+running mean, which section~\Lref{sec:s3:matrix} of the Letter summarizes. The eigenstates that set the
+largest $|z|$ are usually outliers in all three observables at once.
+
+The same eigenstates carry the heavier tails of the off-diagonal elements (section~\ref{sec:s3:offdiag}).
+The typical size of the off-diagonal elements of one eigenstate, the mean of $|O_{n,n\pm d}|^2$ over
+$d\le20$, varies from state to state more than sampling allows. Its coefficient of variation for
+$O_{\rm field}$ falls from $1.1$--$1.3$ at $L=9$ to $0.56$--$0.59$ at $L=11$ and $0.63$--$0.65$ at $L=12$,
+against about $0.22$ for Gaussian elements, and it correlates with the deviation of the diagonal element
+of the same eigenstate, with a correlation coefficient of $0.3$--$0.5$ at $L=12$. A mixture of Gaussians
+of different widths has a magnitude ratio above $\pi/2$, and this eigenstate-to-eigenstate variation is
+what keeps $\Gamma$ above $\pi/2$ at the sizes we reach.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{ll|cc|ccc|c|c}
+\hline\hline
+ & & & & \multicolumn{3}{c|}{$\max|z|$} & & \\
+$L$ & sector & $N$ & $\sqrt{2\ln N}$ & $O_{\rm bond}$ & $O_{\rm field}$ & $O_{\rm three}$ &
+$\max|\delta O_{\rm bond}|$ & CV \\
+\hline
+\tabin{s3c_tables/tab_rare.tex}
+\hline\hline
+\end{tabular}
+\caption{Strong-ETH outlier scan. $N$ is the number of pooled eigenstates (central $50\%$ of every block
+with at least $153$ states), $z$ is measured against a running mean and running standard deviation over
+$51$ states, $\max|\delta O_{\rm bond}|$ is the largest departure of a diagonal element of $O_{\rm bond}$
+from the running mean, and CV is the coefficient of variation of the per-eigenstate mean square of the
+off-diagonal elements of $O_{\rm field}$ (about $0.22$ for Gaussian elements).}
+\label{tab:s3rare}
+\end{table}
+
+\subsection{Off-diagonal matrix elements}
+\label{sec:s3:offdiag}
+
+At fixed frequency the ETH gives
+\begin{equation}
+  \label{eq:s3rms}
+  \mathrm{RMS}(O_{mn})\;=\;e^{-S/2}\,|f_O(\bar E,\omega)|,
+\end{equation}
+and we fit $\ln\mathrm{RMS}=\mathrm{const}-p\,S$ at fixed $|\omega|$ over the pairs in the central $50\%$
+of each block (section~\Lref{sec:s3:matrix} of the Letter).
+
+\paragraph{Exponents.} The spectral function of figure~\ref{fig:s3spectral} is flat below
+$|\omega|\approx0.03$ and falls above. We take the primary window $0.086\le|\omega|<0.232$, which has at
+least $1.4\times10^3$ pairs per sector even at $L=8$, and two control windows, $0.032\le|\omega|<0.086$
+and $0.38\le|\omega|<1.03$. Table~\ref{tab:s3exponent} gives the exponents. In the primary window they take the values quoted in the Letter. The control windows give $0.47$--$0.50$ and $0.49$--$0.51$ over $L=10$--$12$, so the
+exponent does not depend on the frequency. With the entropy of a single block instead of the full sector
+the primary exponents over $L=8$--$12$ rise to $0.50$--$0.59$, since that entropy grows more slowly with
+$L$. The compensated quantity $e^{S/2}\,\mathrm{RMS}$ of figure~\Lref{fig:s3compensated} of the Letter is
+about $0.20$ for $O_{\rm bond}$, $0.25$ for $O_{\rm field}$
+and $0.16$ for $O_{\rm three}$.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{ll|cc|cc|cc}
+\hline\hline
+ & & \multicolumn{2}{c|}{primary} & \multicolumn{2}{c|}{low} & \multicolumn{2}{c}{high} \\
+observable & sector & $L=8$--$12$ & $L=10$--$12$ & $L=8$--$12$ & $L=10$--$12$ & $L=8$--$12$ & $L=10$--$12$ \\
+\hline
+\tabin{s3c_tables/tab_exponent.tex}
+\hline\hline
+\end{tabular}
+\caption{Entropy exponent $p$ of eq.~\eqref{eq:s3rms} in the primary window $0.086\le|\omega|<0.232$ and
+the control windows $0.032\le|\omega|<0.086$ (low) and $0.38\le|\omega|<1.03$ (high), with $S$ the
+entropy of the full sector. The ETH predicts $p=1/2$.}
+\label{tab:s3exponent}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{s3c_spectral.pdf}
+\caption{Spectral function $e^{S}\,\overline{|O_{mn}|^2}$ against $|\omega|$ in the component
+$U(\sC)=\xi$ of $(e,\mathbf 2)$ for $L=8$--$12$, central $50\%$ of each block. The curves collapse from $L=10$ on, down to
+the smallest frequencies resolved at each size. The grey band is the primary window.}
+\label{fig:s3spectral}
+\end{figure}
+
+\paragraph{Gaussianity.} Table~\ref{tab:s3gamma} gives $\Gamma$ and the ratio \eqref{eq:ratio} in the narrow windows of
+section~\Lref{sec:s3:matrix} of the Letter, with each block normalized by its own root mean square before
+pooling. At $L=12$ the variance ratio lies at $1.94$--$2.07$, around the GOE value. The
+magnitude ratio lies at $1.62$--$1.67$ for $O_{\rm bond}$ and $1.64$--$1.72$ for $O_{\rm three}$, and for
+$O_{\rm field}$ at $1.65$--$1.68$ in five sectors and $1.75$--$1.77$ in $(e,\mathbf 1)$ and
+$(e,\mathrm{sgn})$, $3$--$13\%$ above $\pi/2$. At $L\le10$ both quantities are far larger, because the
+blocks have at most three thousand states and $\overline{|O_{mn}|^2}$ still depends on the distance
+$|m-n|$ within six spacings, by factors of $1.2$--$3.3$ at $L=10$, so the window mixes different widths.
+At $L=12$ this dependence is gone, and the remaining excess of $\Gamma$ over $\pi/2$ comes from the
+eigenstate-to-eigenstate variation of the matrix-element scale described in
+section~\ref{sec:s3:rare}.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{ll|ccc|ccc}
+\hline\hline
+ & & \multicolumn{3}{c|}{$\Gamma$} & \multicolumn{3}{c}{$\Sigma^2_{\rm d}/\Sigma^2_{\rm od}$} \\
+$L$ & sector & $O_{\rm bond}$ & $O_{\rm field}$ & $O_{\rm three}$ & $O_{\rm bond}$ & $O_{\rm field}$ & $O_{\rm three}$ \\
+\hline
+\tabin{s3c_tables/tab_gamma_neutral.tex}
+\hline\hline
+\end{tabular}
+\caption{Magnitude ratio $\Gamma$ (GOE: $\pi/2=1.5708$) and variance ratio (GOE: $2$) in narrow
+windows, with bootstrap errors.}
+\label{tab:s3gamma}
+\end{table}
+
+\subsection{Charged operators}
+\label{sec:s3:charged}
+
+We use the operators $\bar Z$, $\bar Z^\dagger$ of charge $(e,\mathbf 2)$ and $i\bar A$ of charge
+$(e,\mathrm{sgn})$ of section~\Lref{sec:s3:charged} of the Letter, and write $(e,\mathbf 2')$ for the
+component of $(e,\mathbf 2)$ with $U(\sC)=\xi^2$. Then $\bar Z$ maps $(e,\mathbf 2)$ to $(e,\mathbf 1)$ and
+$(e,\mathrm{sgn})$, these to $(e,\mathbf 2')$, and $(e,\mathbf 2')$ to $(e,\mathbf 2)$, and $i\bar A$
+connects $(e,\mathbf 1)$ with $(e,\mathrm{sgn})$ and maps each component of $(e,\mathbf 2)$ to itself. The
+operators that create the twisted sectors follow in section~\ref{sec:s3:disorder}.
+
+\paragraph{Selection rules and Wigner--Eckart relations.} All forbidden channels vanish to $10^{-15}$, also between blocks of different
+reflection parity. The Wigner--Eckart relations hold to $10^{-15}$: the channel
+$(e,\mathbf 1)\to(e,\mathbf 2')$ of $\bar Z$ is the adjoint of $(e,\mathbf 2)\to(e,\mathbf 1)$,
+$(e,\mathrm{sgn})\to(e,\mathbf 2')$ is minus the adjoint of $(e,\mathbf 2)\to(e,\mathrm{sgn})$, the matrix of
+$\bar Z$ from $(e,\mathbf 2')$ to $(e,\mathbf 2)$ is Hermitian, and $i\bar A$ on $(e,\mathbf 2')$ is minus
+$i\bar A$ on $(e,\mathbf 2)$. A completeness check closes the bookkeeping: at $L=6$ the Frobenius norms of
+all channels, summed over all blocks, reproduce $\|O\|_F^2$ of every operator to $4\times10^{-16}$.
+
+\paragraph{Normalization.} The exact infinite-temperature weights $\kappa_{a\to b}$ of
+eq.~(\Lref{eq:s3kappa}) of the Letter, with $|\mathrm{CG}|^2/d_b=1/2$ for the three channels of $\bar Z$
+and $1$ and $1/2$ for the two channels of $i\bar A$, are in table~\ref{tab:s3charged}. Here and in tables~\ref{tab:s3charged} and~\ref{tab:s3disorder} $\kappa$ divides by the
+number of pairs of states in the momentum blocks that the operator connects,
+$\sum_\sigma d_{a\sigma}d_{b\sigma'}$ with $\sigma'$ the block into which the operator maps $\sigma$, and
+not by the product of the two sector dimensions as in the Letter. The three values
+for $\bar Z$ differ by $1.4\%$ at $L=8$, $1.2\times10^{-3}$ at $L=9$, $2.9\times10^{-4}$ at $L=10$,
+$1.6\times10^{-4}$ at $L=11$ and $8\times10^{-4}$ at $L=12$, and the ratio of the two channels of $i\bar A$
+differs from $2$ by $1.0\%$, $4\times10^{-3}$, $1.2\times10^{-3}$, $2\times10^{-4}$ and $5\times10^{-4}$.
+In the normalization of the Letter the deviations are smaller, from $6.4\times10^{-3}$ at $L=8$ to
+$1.2\times10^{-4}$ at $L=12$ for $\bar Z$ and below $10^{-6}$ for $i\bar A$, and follow in closed form
+from character projection.
+
+\paragraph{Sector blindness.} With $Q_{a\to b}(\omega)=\overline{|O_{mn}|^2}(\omega)/\kappa_{a\to b}$, which sector blindness
+predicts to be one function of $\omega$ for all channels of one operator (section~\Lref{sec:s3:charged}
+of the Letter), table~\ref{tab:s3charged} gives $\kappa$ and the ratio of $Q$ to a reference
+channel at four frequencies. At $L=12$ the channels $(e,\mathbf 2)\to(e,\mathbf 1)$ and
+$(e,\mathbf 2)\to(e,\mathrm{sgn})$ of $\bar Z$ agree to $1.5\%$ at these frequencies and to $3\%$ at every frequency, and the two channels
+of $i\bar A$ to $4\%$. The channel from $(e,\mathbf 2')$ to $(e,\mathbf 2)$ converges more slowly
+(figure~\ref{fig:s3chargedomega}). Relative to $(e,\mathbf 2)\to(e,\mathbf 1)$ it carries more weight
+below $\omega\approx0.1$ and less near $\omega\approx0.3$, by factors of $1.12$ and $0.93$ at $L=12$, down
+from $1.34$ and $0.87$ at $L=10$ and from about $1.5$ and $0.7$ at $L=9$, and it agrees above
+$\omega\approx0.5$. The integrated weight is therefore redistributed rather than changed, and the
+redistribution shrinks steadily with $L$. The
+magnitude ratios of all charged channels, in the broad window of table~\ref{tab:s3charged}, lie at
+$1.61$--$1.63$ at $L=12$, as for the neutral observables in that window.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lll|c|c|cccc}
+\hline\hline
+ & & & & & \multicolumn{4}{c}{$Q/Q_{\rm ref}$ at $\omega\approx$} \\
+$L$ & operator & channel & $\kappa$ & $\Gamma$ & $0.01$ & $0.05$ & $0.2$ & $1$ \\
+\hline
+\tabin{s3c_tables/tab_charged.tex}
+\hline\hline
+\end{tabular}
+\caption{Charged operators in the untwisted space. $\kappa$ is the exact infinite-temperature mean
+square of the channel, $\Gamma$ the magnitude ratio over the central $50\%$ of each block at
+$|\omega|$ below six level spacings, and $Q/Q_{\rm ref}$ the ratio of $\overline{|O_{mn}|^2}/\kappa$ to
+that of the reference channel, $(e,\mathbf 2)\to(e,\mathbf 1)$ for $\bar Z$ and
+$(e,\mathbf 2)\to(e,\mathbf 2)$ for $i\bar A$, at equal $\omega$ (-- where a bin has fewer than $200$
+pairs). Channels equal to a listed one by the Wigner--Eckart relations are omitted, and $O_{\rm bond}$ in
+$(e,\mathbf 2)$, which equals the dressed $D_{\sT}$, is given for comparison.}
+\label{tab:s3charged}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{s3c_charged_omega.pdf}
+\caption{Ratio of $\overline{|O_{mn}|^2}/\kappa$ in the channel $(e,\mathbf 2')\to(e,\mathbf 2)$ of $\bar Z$
+to that in $(e,\mathbf 2)\to(e,\mathbf 1)$, against $\omega$, for $L=9$--$12$. The grey band is the
+range of the other channel ratios at $L=12$.}
+\label{fig:s3chargedomega}
+\end{figure}
+
+\paragraph{The diagonal term.} Table~\ref{tab:s3chargeddiag} gives the mean and the root mean square of
+the diagonal elements in the channels from $(e,\mathbf 2)$ to itself, whose values at $L=12$
+section~\Lref{sec:s3:charged} of the Letter quotes. The sign of the mean changes with $L$, and the ratio
+of the root mean square to that of the off-diagonal elements approaches the GOE value $\sqrt2$ from $2.1$
+and $1.9$ at $L=8$.
+
+\paragraph{The dressed observable.} The last three columns of table~\ref{tab:s3chargeddiag} test the
+dressed observable $D_{\sT}=U(\sT)\,O_{\rm bond}$ of section~\Lref{sec:s3:dressed} of the Letter. We work
+in the frame of $U(\sC)$, with the eigenstates $\ket{\xi,n}$ of the component of $(e,\mathbf 2)$ with
+$U(\sC)=\xi$ and their partners $\ket{\xi^2,n}=U(\sT)\ket{\xi,n}$ in $(e,\mathbf 2')$. The factorization of
+eq.~(\Lref{eq:s3dressed}) holds to $10^{-15}$: $\braket{\xi^2,m|D_{\sT}|\xi,n}=\braket{\xi,m|O_{\rm bond}|\xi,n}$,
+and $D_{\sT}$ has no elements within one component. The partner matrix elements average $0.329$--$0.330$ at
+every size, the thermal value of $O_{\rm bond}$. The elements between the two components at $|\omega|$
+below six level spacings are the off-diagonal elements of $O_{\Mc}$, and their root mean square falls
+from $0.014$ at $L=8$ to $0.0041$ at $L=12$. The ratio of the two grows from $23$ to $80$, by a factor
+that reaches $1.6$ per site at the largest sizes, close to $e^{\Delta S/2}=\sqrt3$, with $\Delta S=\ln3$
+the entropy added per site.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{c|ccc|ccc|ccc}
+\hline\hline
+ & \multicolumn{3}{c|}{$i\bar A$ in $(e,\mathbf 2)$} & \multicolumn{3}{c|}{$\bar Z$, partner matrix elements} &
+ \multicolumn{3}{c}{dressed $D_{\sT}$, partner matrix elements} \\
+$L$ & mean & rms & rms/rms$_{\rm od}$ & mean & rms & rms/rms$_{\rm od}$ & mean & rms$_{\rm od}$ & mean/rms$_{\rm od}$ \\
+\hline
+\tabin{s3c_tables/tab_chargeddiag.tex}
+\hline\hline
+\end{tabular}
+\caption{Diagonal terms of the charged operators and the partner matrix elements of the dressed observable,
+over the central $50\%$ of each block. rms$_{\rm od}$ is the root mean square of the off-diagonal
+elements of the same channel at $|\omega|$ below six level spacings.}
+\label{tab:s3chargeddiag}
+\end{table}
+
+\subsection{Disorder operators}
+\label{sec:s3:disorder}
+
+The operators that create a twisted sector map $\mathcal H_e$ to $\mathcal H_x$. All three Hamiltonians
+act on one space, so the identity is such a map, and so is any local operator. A twist inserted at one
+bond does not conserve momentum, since $T_e$ and $T_x$ differ, so we sum over the bond with a phase, as
+for the defect-creation operator of the Fibonacci chain (section~\ref{sec:boundary}):
+\begin{equation}
+  \label{eq:s3disorder}
+  \Delta_x[o](q)\;=\;\frac1L\sum_{n=0}^{L-1}e^{iqn}\,T_x^{\,n}\,o\,T_e^{-n},
+  \qquad o\in\{1,\ A_0,\ Z_0^\dagger\}.
+\end{equation}
+The shifted sum gives $T_x\Delta\,T_e^{-1}=e^{-iq}\Delta$ up to the term $e^{iqL}U(x)\,o$, so $\Delta$ is covariant on a
+target sector on which $U(x)$ acts as $\theta_b$ exactly when $e^{iqL}\theta_b=1$. We take
+$q_b=-\arg(\theta_b)/L$, which is $0$ for $(t,+)$ and $(c,1)$, $-\pi/L$ for $(t,-)$, and $\mp2\pi/3L$ for
+$(c,\xi)$ and $(c,\xi^2)$. Then $\Delta$ maps the momentum $k$ of $\mathcal H_e$ to $k'=k-q_b$ of $\mathcal H_x$
+and nothing else. The four operators are $I_{\sT}=\Delta_{\sT}[1]$ and $I_{\sC}=\Delta_{\sC}[1]$, which commute with
+the centralizer and carry the pure-flux anyons $(t,+)$ and $(c,1)$, and $I_{\sT}A=\Delta_{\sT}[A_0]$ and
+$I_{\sC}Z^\dagger=\Delta_{\sC}[Z_0^\dagger]$, which carry $(t,-)$ and $(c,\xi)$. The fusion of a pure charge with
+a flux multiplies the character of the flux by the restriction of the charge to the centralizer, which
+fixes the channels:
+\begin{equation}
+  \begin{aligned}
+  I_{\sT}&:\ (e,\mathbf 1)\to(t,+),\ (e,\mathrm{sgn})\to(t,-),\ (e,\mathbf 2)\to(t,\pm), &\quad
+  I_{\sT}A&:\ (e,\mathbf 1)\to(t,-),\ (e,\mathrm{sgn})\to(t,+),\ (e,\mathbf 2)\to(t,\pm),\\
+  I_{\sC}&:\ (e,\mathbf 1),(e,\mathrm{sgn})\to(c,1),\ (e,\mathbf 2)\to(c,\xi), &\quad
+  I_{\sC}Z^\dagger&:\ (e,\mathbf 1),(e,\mathrm{sgn})\to(c,\xi),\ (e,\mathbf 2)\to(c,\xi^2),
+  \end{aligned}
+\end{equation}
+with $(e,\mathbf 2')$ mapped as $(e,\mathbf 2)$ with $\xi$ and $\xi^2$ exchanged. We verify the covariance
+to $10^{-16}$ and the momentum transfer to $10^{-14}$, the forbidden channels vanish to $10^{-15}$, the
+channel norms summed over all blocks reproduce $\|P_b\Delta\|_F^2$ to $10^{-15}$, and at $L=6$ and $7$ a dense
+diagonalization without any symmetry resolution reproduces the channel statistics to $2\times10^{-14}$.
+
+\paragraph{Sector blindness and momentum transfer.} Table~\ref{tab:s3disorder} gives $\kappa$, $\Gamma$
+and $Q$ for $L=8$--$11$. At $L=11$ the ratios of $Q$ between the channels of one operator lie within $7\%$ of one at every
+frequency for $I_{\sT}$, and within $3\%$ for $I_{\sC}$ and $I_{\sC}Z^\dagger$. The channels of $I_{\sT}A$ into $(t,+)$ and into $(t,-)$ differ by more,
+$1.20$, $1.21$, $1.17$, $0.89$ and $0.995$ at $\omega\approx0.004$, $0.02$, $0.09$, $0.5$ and $1.7$ at
+$L=11$, the same for every source. This difference is the dependence of the spectral function on the
+momentum transfer, $0$ into $(t,+)$ and $\pi/L$ into $(t,-)$, not on the sector. Computing the channels
+of $I_{\sT}A$ into $(t,+)$ also at the next allowed transfer, $2\pi/L$, shows that the weight below
+$\omega\approx0.1$ falls monotonically with $|q|$: relative to $q=0$ it is $0.80$ at $q=\pi/L$,
+into $(t,-)$, and $0.62$--$0.64$ at $q=2\pi/L$, into $(t,+)$, at $L=10$, with the weight moving to
+$\omega\approx0.5$--$1$. The channel into $(t,-)$ thus lies between the two channels into $(t,+)$, and
+the difference shrinks as $\pi/L$ decreases. For $I_{\sT}$ the same momentum offset has no visible effect.
+
+\begin{longtable}{lll|c|c|c}
+\caption{Disorder operators: $\kappa$, the magnitude ratio $\Gamma$ (central $50\%$, $|\omega|$ below six
+spacings), and $Q$ relative to the first channel listed for each operator. Channels from
+$(e,\mathbf 2')$ equal those from $(e,\mathbf 2)$ and are omitted.}
+\label{tab:s3disorder}\\
+\hline\hline
+$L$ & operator & channel & $\kappa$ & $\Gamma$ & $Q$ \\
+\hline
+\endfirsthead
+\hline\hline
+$L$ & operator & channel & $\kappa$ & $\Gamma$ & $Q$ \\
+\hline
+\endhead
+\hline\hline
+\endfoot
+\tabin{s3c_tables/tab_disorder.tex}
+\end{longtable}
+
+\paragraph{Normalization.} With the strengths $\mathcal I_{a\to b}=e^{\bar S}\,\overline{|O_{mn}|^2}$ of
+eq.~\eqref{eq:chargedansatz}, sector blindness fixes the ratios between the channels of one operator. For
+two channels into the same target the strength ratio is the ratio of the squared Clebsch--Gordan
+coefficients times $e^{(S_a-S_{a'})/2}$. A state of $(e,\mathbf 1)$ or $(e,\mathrm{sgn})$ goes entirely into
+one target, and a state of $(e,\mathbf 2)$ half into each, so the ratio is $1/\sqrt2$ for a source
+$(e,\mathbf 2)$ against $(e,\mathbf 1)$, $\sqrt2$ for $(e,\mathrm{sgn})$ against $(e,\mathbf 2)$, and one for
+$(e,\mathrm{sgn})$ against $(e,\mathbf 1)$. The measured ratios at $L=8$--$11$ are $0.73$--$0.81$ for
+$I_{\sT}$ and $0.70$--$0.73$ for $I_{\sT}A$ in the first case, $1.29$--$1.43$ for $I_{\sT}$ and
+$1.28$--$1.44$ for $I_{\sT}A$ in the second, and $0.98$--$1.05$ for $I_{\sC}$ in the third. The squared
+coefficients at fixed charge are therefore consistent with
+\begin{equation}
+  \label{eq:isotopy}
+  \big|C^{\,\nu}_{W_a\to W_b}\big|^2\;\propto\;\big|\mathrm{CG}_{a\to b}\big|^2\left(\frac{d_a}{d_b}\right)^{1/2},
+\end{equation}
+the $S_3$ Clebsch--Gordan coefficient times the factor of an isotopy-normalized vertex
+\cite{Kitaev:2006anyons}, where $d_a$ is the quantum dimension of the anyon of $W_a$, equal to $1$, $2$,
+$3$ and $2$ for $(e,\mathbf 1)$ and $(e,\mathrm{sgn})$, $(e,\mathbf 2)$, $(t,\pm)$ and $(c,\chi)$. The
+exact infinite-temperature values $\kappa$ of table~\ref{tab:s3disorder} test the same normalization
+without any energy window, through eq.~(\Lref{eq:s3kappa}) of the Letter. For the three pairs above they stand in the
+ratios $0.500$, $2.00$ and $1.00$ at $L=9$--$11$, as predicted. The channels of $I_{\sT}$ into $(t,-)$
+lie below their partners into $(t,+)$, by $10\%$ at $L=8$ and $6\%$ at $L=11$, a finite-size effect of the
+momentum transfer $\pi/L$.
+
+\paragraph{Symmetry class.} The magnitude ratios at $L=11$ lie at $1.59$--$1.64$ for $I_{\sT}$ and
+$I_{\sC}$, close to $\pi/2$, at $1.28$--$1.32$ for $I_{\sT}A$, close to the complex value $4/\pi=1.273$,
+and at $1.47$--$1.48$ for $I_{\sC}Z^\dagger$, between the two. The class of a sector-changing channel is set
+by the antiunitary symmetries that map it to itself, which the dressings $A_0$ and $Z_0^\dagger$ change. We have not resolved the
+phases of the matrix elements of $I_{\sC}Z^\dagger$, whose intermediate value suggests an operator whose components
+have different fixed phases, as in section~\ref{sec:hoyt}.
+
+The disorder operators thus follow the fusion rules of $D(S_3)$ exactly, are sector-blind at fixed
+momentum transfer, and have strengths consistent with isotopy-normalized vertices.
+
+
+\FloatBarrier
+\section{Non-invertible symmetry: the Fibonacci chain}
+\label{sec:model}
+
+Section~\Lref{sec:model} of the Letter defines the Fibonacci chain, the symmetry operator $\Wt$, the
+twisted chain with its monodromy, and the five sectors of table~\Lref{tab:sectors} of the Letter, and we
+use its notation. This section gives the drawings of these constructions and the steps that the Letter
+leaves out. The intertwiner between $W_-$ and $W_1$ is constructed in section~\ref{app:intertwiner}, and
+the monodromy matrix of the endpoint charges in section~\ref{app:cmatrix}.
+
+\subsection{The untwisted sector}
+The states are the admissible labelings of the $L$ links of the periodic fusion path of
+figure~\ref{fig:fusionpath}, with no two adjacent vacuum labels, and the Hamiltonian is
+\begin{equation}
+  \label{eq:H}
+  H(\lambda) \;=\; -\sum_{i=1}^{L} \Pi^{(1)}_i
+  \;+\; \frac{\lambda}{2} \sum_{i=1}^{L}
+  \left( \Pi^{(1)}_i \Pi^{(1)}_{i+1} + \Pi^{(1)}_{i+1} \Pi^{(1)}_i \right),
+\end{equation}
+where the projector onto the identity fusion channel of the anyons $i$ and $i+1$,
+\begin{equation}
+  \label{eq:eF}
+  \big(\Pi^{(1)}_i \big)_{x'_i,\, x_i}
+  \;=\;
+  \big[F^{x_{i-1}\tau\tau}_{x_{i+1}}\big]_{x_i\,\mathbf 1}
+  \big[F^{x_{i-1}\tau\tau}_{x_{i+1}}\big]_{x'_i\,\mathbf 1},
+\end{equation}
+diagonal in every other link, is the sequence of three moves drawn in figure~\ref{fig:fusionpath}. We
+work at $\lambda=1.25$, with the integrable golden chain $\lambda=0$ as contrast, and at even $L$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.72, thick, baseline]
+  \node[left] at (-0.9,0) {$\cdots$};
+  \draw (-0.6,0) -- (5.6,0);
+  \node[right] at (5.9,0) {$\cdots$};
+  \foreach \i in {0,...,5} { \draw (\i,0) -- (\i,0.85); \node[above] at (\i,0.85) {$\tau$}; }
+  \node[below] at (0.5,-0.05) {$x_{i-1}$};
+  \node[below] at (1.5,-0.05) {$x_{i}$};
+  \node[below] at (2.5,-0.05) {$x_{i+1}$};
+  \node[below] at (4.0,-0.1) {$\cdots$};
+\end{tikzpicture}
+\hspace{0.06\textwidth}
+\begin{tikzpicture}[scale=0.72, thick, baseline]
+  \draw (0,0) -- (2,0);
+  \draw (0.7,0) -- (0.7,0.85) node[above] {$\tau$};
+  \draw (1.3,0) -- (1.3,0.85) node[above] {$\tau$};
+  \node[below] at (0.3,-0.05) {$a$};
+  \node[below] at (1.0,-0.05) {$x$};
+  \node[below] at (1.7,-0.05) {$b$};
+  \draw[->] (2.4,0.4) -- (3.3,0.4) node[midway, above] {$F$};
+  \draw (3.7,0) -- (5.7,0);
+  \draw (4.7,0) -- (4.7,0.35);
+  \draw (4.7,0.35) -- (4.35,0.85) node[above] {$\tau$};
+  \draw (4.7,0.35) -- (5.05,0.85) node[above] {$\tau$};
+  \node[right] at (4.7,0.16) {$c$};
+  \node[below] at (4.2,-0.05) {$a$};
+  \node[below] at (5.2,-0.05) {$b$};
+  \draw[->] (6.2,0.4) -- (8.0,0.4) node[midway, above] {$c = \mathbf 1,\; F^{-1}$};
+  \draw (8.5,0) -- (10.5,0);
+  \draw (9.2,0) -- (9.2,0.85) node[above] {$\tau$};
+  \draw (9.8,0) -- (9.8,0.85) node[above] {$\tau$};
+  \node[below] at (8.8,-0.05) {$a$};
+  \node[below] at (9.5,-0.05) {$x'$};
+  \node[below] at (10.2,-0.05) {$b$};
+\end{tikzpicture}
+\caption{\emph{Left}: the fusion path, a  ring of $L$ Fibonacci anyons $x_i \in \{\mathbf 1, \tau\}$
+fused sequentially (from left to right)  with the vertical $\tau$ legs along a periodic chain. Admissibility
+forbids adjacent vacuum labels, and the $\{x_i\}$ are the
+computational basis. \emph{Right}: the projector $\Pi^{(1)}_i$ as three moves, drawn for the
+window $(a, x, b) = (x_{i-1}, x_i, x_{i+1})$ of eq.~\eqref{eq:eF}, an $F$-move to the pair-fusion basis, projection onto the identity
+channel $c = \mathbf 1$, and the inverse $F$-move to get back into the computational basis.}
+\label{fig:fusionpath}
+\end{figure}
+
+The lasso $\Wt$, the $\tau$ line wrapped around the spatial circle, is the matrix product operator of
+eq.~(\Lref{eq:Wexplicit}) of the Letter, the parallel transport of a probe $\tau$ anyon around the ring,
+one step of which is drawn in figure~\ref{fig:wilsonlines}. After one turn the two ends of the probe meet
+at the initial link and fuse into the vacuum channel, which in the matrix product operator is the
+periodic identification of its indices. The vacuum closure is the unique one that leaves no residual
+charge line, so the operator stays in the untwisted chain. Unlike the unitary charges of a group
+symmetry, $\Wt$ is Hermitian and not unitary, an observable of the algebra of symmetry lines.
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[scale=0.78, thick, baseline]
+  \node[left] at (-0.8,0) {$\cdots$};
+  \draw (-0.5,0) -- (5.3,0);
+  \node[right] at (5.5,0) {$\cdots$};
+  \foreach \i in {0,1.6,3.2,4.8} { \draw (\i,0) -- (\i,0.8); \node[above] at (\i,0.8) {$\tau$}; }
+  \draw[densely dashed] (2.4,0) -- (2.4,-0.75);
+  \fill (2.4,0) circle (0.055);
+  \node[below] at (2.4,-0.75) {$\tau$};
+  \node[below] at (0.8,-0.03) {$y_{i-1}$};
+  \node[below] at (1.95,-0.03) {$y_{i}$};
+  \node[below] at (2.9,-0.03) {$x_{i}$};
+  \node[below] at (4.0,-0.03) {$x_{i+1}$};
+\end{tikzpicture}
+\raisebox{2.2ex}{\;$\xrightarrow{\;F\;}$\;}
+\begin{tikzpicture}[scale=0.78, thick, baseline]
+  \node[left] at (-0.8,0) {$\cdots$};
+  \draw (-0.5,0) -- (5.3,0);
+  \node[right] at (5.5,0) {$\cdots$};
+  \foreach \i in {0,1.6,3.2,4.8} { \draw (\i,0) -- (\i,0.8); \node[above] at (\i,0.8) {$\tau$}; }
+  \draw[densely dashed] (4.0,0) -- (4.0,-0.75);
+  \fill (4.0,0) circle (0.055);
+  \node[below] at (4.0,-0.75) {$\tau$};
+  \node[below] at (0.8,-0.03) {$y_{i-1}$};
+  \node[below] at (2.4,-0.03) {$y_{i}$};
+  \node[below] at (3.5,-0.03) {$y_{i+1}$};
+  \node[below] at (4.6,-0.03) {$x_{i+1}$};
+\end{tikzpicture}%
+}
+\caption{One parallel transport step used in the construction of the symmetry operator $\Wt$. A probe $\tau$ anyon is fused
+into the fusion path as depicted, splitting the link $i$. A single $F$-move carries the
+fusion point past one anyon, iterating $L$ times carries the probe once around the ring and
+returns the chain to itself, leaving the accumulated product of $F$-weights,
+eq.~(\Lref{eq:Wexplicit}) of the Letter.}
+\label{fig:wilsonlines}
+\end{figure}
+
+
+\subsection{The twisted sector}
+The twisted chain carries the defect $\tau$ line fused into the chain at the seam, which gives $L+1$
+links, and its Hamiltonian is the orbit sum
+\begin{equation}
+  \label{eq:Htw}
+  \Htw(\lambda) \;=\; \sum_{n=0}^{L-1} \Ttw^{\,n}\, h_0\, \Ttw^{-n},
+  \qquad
+  h_0 = -\Pi^{(1)}_1 + \tfrac{\lambda}{2}
+  \big(\Pi^{(1)}_1 \Pi^{(1)}_2 + \Pi^{(1)}_2 \Pi^{(1)}_1\big),
+\end{equation}
+under the twisted translation $\Ttw=\check R_0\,T_{\rm cyc}$ of section~\Lref{sec:model} of the Letter,
+whose braid step is drawn in figure~\ref{fig:monodromystep}. The cyclic shift drags the seam along with
+the physical anyons, and the braid carries it back, so $\Ttw$ translates the chain by one site with the
+seam held fixed, an anyonic analog of a magnetic translation. The monodromy $\Ttw^L$ of
+eq.~(\Lref{eq:monexplicit}) of the Letter splits the twisted chain into the sectors $W_1$, $W_2$ and $W_3$,
+eq.~(\Lref{eq:monodromy}) of the Letter. Its eigenprojectors are the minimal central idempotents of the
+$\tau$-twisted block of the tube algebra, which are unique, so any construction, in particular that of
+\cite{FerragattaVanRees}, gives the same three sectors.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.78, thick, baseline]
+  \draw[->] (-2.4,0.05) -- (-2.4,1.45);
+  \node[left] at (-2.4,0.75) {$\check R_0$};
+  \node at (-1.6,0.75) {$\cdots$};
+  \node at (7.3,0.75) {$\cdots$};
+  \draw[very thick, blue!70!black] (4.0,0) -- (2.4,1.5);
+  \node[below, font=\small, blue!70!black] at (4.0,-0.45) {defect};
+  \foreach \x in {0,1.6,4.8,6.4} { \draw (\x,0) -- (\x,1.5); }
+  \draw[white, line width=4.5pt] (3.2,0) -- (3.2,1.5);
+  \draw (3.2,0) -- (3.2,1.5);
+  \node[above] at (6.4,1.52) {$\tau$};
+  \node[below, font=\small] at (0.8,-0.02) {$x_{i-1}$};
+  \node[below, font=\small] at (2.4,-0.02) {$x_{i}$};
+  \node[below, font=\small] at (3.6,-0.02) {$x_{i+1}$};
+  \node[below, font=\small] at (4.55,-0.02) {$x_{i+2}$};
+  \node[above, font=\small] at (0.8,1.52) {$x_{i-1}$};
+  \node[above, font=\small] at (2.0,1.52) {$x'_{i}$};
+  \node[above, font=\small] at (2.8,1.52) {$x'_{i+1}$};
+  \node[above, font=\small] at (4.0,1.52) {$x'_{i+2}$};
+\end{tikzpicture}
+\caption{The braid step of one twisted translation
+$\Ttw = {\check R_0}\,T_{\rm cyc}$. After the cyclic shift $T_{\rm cyc}$, the marked defect
+$\tau$-line (blue) is dragged with respect to the link bases. The braid $\check R_0$ carries the defect back one site, restoring the
+seam location.  Links away from the crossing are unchanged, while the links at the
+crossing rearrange (primes) by the $R$-matrix which is non-diagonal in the computational basis, the $F$-conjugated $R$-matrix $\check R$ of eq.~(\Lref{eq:monexplicit}) of the Letter.}
+\label{fig:monodromystep}
+\end{figure}
+
+
+
+
+\FloatBarrier
+
+\section{Chaos in every sector}
+\label{sec:chaos}
+
+\subsection{Symmetry-resolved spectral statistics}
+\label{app:stats}
+
+The level statistics and the form factors of the five sectors are discussed in
+section~\Lref{app:stats} of the Letter, together with the resolution of momentum and parity and the
+antiunitary symmetry $\mathcal R\Theta$ that fixes the GOE class. Figure~\ref{fig:sectorstats} shows the
+distributions of the gap ratio at the largest sizes and the approach of its mean to the GOE value, and
+figure~\ref{fig:sff}(c),(f) the form factors at $L=26$. The eigenvector diagnostics follow in
+section~\ref{app:eigvec}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{eth_fig_sectorstats_sm}
+\caption{Spectral statistics of the tube-algebra blocks at
+$\lambda=1.25$. \emph{Left}: distribution of the adjacent-gap ratio $r$,
+pooled over momentum blocks at the largest computed sizes ($L=30$
+untwisted, $L=26$--$28$ twisted) against the GOE surmise
+and Poisson. \emph{Right}: the average $\braket{r}$ for each class versus system size $1/L$ (bars are
+standard errors).}
+\label{fig:sectorstats}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{eth_fig_sff3_sm}
+\caption{Connected spectral form factors of the $S_3$ chain at $L=12$ (left), the type-III chain at
+$L=22$ (center) and the Fibonacci chain at $L=26$, $\lambda=1.25$ (right), in bins of $t/t_H$, against
+the GOE curve of eq.~\eqref{eq:sffgoe} (dashed). Top: every resolved sector. For the type-III chain these
+are blocks of the $\etae$-twisted chain with $\etao=+1$ and fixed $\epsilon$, momentum and parity.
+Bottom: pairs of sectors, eq.~(\Lref{eq:sff}) of the Letter. The pairs related by the tube algebra or by complex
+conjugation follow the GOE curve. The other pairs vanish within the statistical error, shown as a band
+of two standard errors.}
+\label{fig:sff}
+\end{figure}
+
+
+\subsection{Eigenvector analysis}
+\label{app:eigvec}
+
+\subsubsection{Fidelity susceptibility} We now turn to eigenvector statistics. The fidelity susceptibility probes how the eigenvectors change with a perturbation $V$. We use two perturbations: an independent random Hamiltonian added to each symmetry sector, and the integrability-breaking interaction of our physical Hamiltonian. Both are symmetric perturbations and we find similar results for both.
+
+The fidelity susceptibility of eigenstate
+$n$ is the diagonal quantum geometric tensor \cite{Kolodrubetz}
+\begin{equation}
+  \label{eq:fs}
+  g_n \;=\; \sum_{m\neq n}\frac{|\braket{m|V|n}|^2}{(E_m-E_n)^2}.
+\end{equation}
+This observable requires symmetry resolution, otherwise the isospectral doublet blocks would contribute
+zero denominators with non-vanishing numerators. We therefore discuss the tube-algebra-resolved fidelity susceptibility.
+
+
+The distribution of $g_n$ is known for the Gaussian ensembles \cite{Sierant} so we can use the symmetry resolved results to affirm the identification of the GOE ensemble we obtain from the spectrum.  Additionally, the 
+scaling with the Hilbert-space dimension separates chaotic from integrable
+dynamics \cite{Pandey,SelsPolkovnikov}, which we check by comparing the integrable ($\lambda =0$) and chaotic ($\lambda =1.25$) points of the anyon chain.
+Using the exact diagonalization results, we evaluate \eqref{eq:fs} for every level in the central half of every momentum block,
+$L=16$--$24$ (all sectors through $L=20$, the untwisted sectors to $L=24$).   Table~\ref{tab:fs} collects results for the
+$W_-$ sector. 
+
+The shape of the
+distribution is universal. Rescaled by its median in each block,  we find that the
+variable $x=g/\bar g$ follows the closed-form GOE law of \cite{Sierant},
+$p(x)\propto x^{-2}(1+1/x)e^{-1/2x}$. The tail of this distribution characterizes the ensemble: the measured tail exponent (GOE predicts $x^{-2}$ whereas GUE gives $x^{-5/2}$) and far-tail weight both agree with expectations from the GOE distribution. The physical
+perturbation is, for this purpose, as good as a random one: replacing
+it by a random real-symmetric matrix on the same spectra
+reproduces the same tail. This is independent evidence for the GOE ensemble, now from eigenvector statistics.
+
+
+We can also use the fidelity susceptibility as a comparison between the integrable and chaotic chains. The ETH for the matrix elements of the perturbation, applied down to the smallest gaps, gives
+$g\propto D_b$ up to a prefactor that varies slowly with $L$ \cite{Pandey,SelsPolkovnikov}.
+Indeed, we find that at the chaotic point the typical susceptibility grows exponentially with $L$,
+with $g/D_b$ rising only from $14$ to $27$ while $D_b$ grows thirtyfold (table~\ref{tab:fs}). This is the case for both perturbations and all symmetry sectors. We use the median to find the exponential scaling for the chaotic case. When using a regularized mean as in \cite{Pandey,SelsPolkovnikov} (needed as the mean diverges) with the cutoff set at one local level spacing, the
+regularized mean tracks the median on our blocks, a factor $2.6$--$3.0$ below it.
+
+
+The integrable distribution is narrow with no tail, because the integrable eigenstates couple through the perturbation only at finite $\omega$ and no small denominator is populated. 
+ At the integrable point
+$\lambda=0$, with the same blocks and the same perturbation, we find that the
+susceptibility collapses to $g=O(1)$ and grows only \emph{linearly} in $L$,
+consistent with the polynomial-versus-exponential
+dichotomy of \cite{Pandey,SelsPolkovnikov}\footnote{At $\lambda=0$ the blocks at the two self-conjugate
+momenta contain exact degeneracies which the tube
+algebra does not resolve, due to the additional symmetry of the integrable point: at $L=16$ there are
+$74$ degenerate pairs in $W_1$, the same $74$ in the isospectral $W_-$, and $24$ in $W_+$. These blocks
+do not enter the statistics. No such degeneracy occurs at $\lambda=1.25$.}. The fidelity susceptibility therefore separates the two points by a factor exponential in $L$.
+
+
+
+
+Finally, the intertwining of the two sectors extends to the eigenvectors. The values of $g_n$ of the untwisted $W_-$ block and
+of the twisted $W_1$ block agree level by level at $10^{-9}$--$10^{-10}$ for
+every matched momentum pair, at both the chaotic and the integrable point. Probed by the wavefunction geometry, the two components are identical.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{c c | c c | c c c}
+\hline
+\shortstack{system\\ size $L$} & \shortstack{block\\ dimension} &
+\shortstack{median $g$\\ integrable} & \shortstack{median $g$\\ chaotic} &
+\shortstack{tail exponent\\ physical $V$} & \shortstack{tail exponent\\ random $V$} &
+\shortstack{$P(x>20)$\\ physical $V$}\\
+\hline
+16 & 100  & 0.19 & $1.4\times10^3$ & --- & --- & ---\\
+18 & 232  & 0.22 & $4.1\times10^3$ & --- & --- & ---\\
+20 & 547  & 0.26 & $1.2\times10^4$ & $2.05(7)$ & $2.08(7)$ & $0.031$\\
+22 & 1302 & 0.31 & $3.3\times10^4$ & $2.06(4)$ & $2.05(4)$ & $0.023$\\
+24 & 3125 & 0.35 & $8.4\times10^4$ & $2.05(3)$ & $2.07(3)$ & $0.024$\\
+\hline
+GOE & & & & $2$ & $2$ & $0.0228$\\
+\hline
+\end{tabular}
+\caption{Fidelity susceptibility in the $W_-$ sector. The columns give the system size, the typical dimension $D_b$ of a momentum block of $W_-$, the
+median of $g$ at the integrable point $\lambda=0$ (linear in $L$) and at the chaotic point
+$\lambda=1.25$ (exponential in $L$, with $g/D_b$ rising from $14$ to $27$), the tail exponent of the distribution of $x=g/\bar g$ at the chaotic
+point for the physical and random perturbations, and the far-tail weight $P(x>20)$. Both medians use
+the physical perturbation, since at the chaotic point the mean is dominated by the smallest gap, and
+$\bar g$ is the block median. The last row is the closed-form GOE law of \cite{Sierant}. Tail
+statistics are given for $L\ge20$, where each block has enough levels. All columns use the momentum
+blocks $k=1,\dots,L/2-1$, each once, and the central half of each block. Tail exponents come from the
+Hill estimator on the largest $10\%$ of $x$, and the random-perturbation exponent varies between
+independent draws by about its quoted error.}
+\label{tab:fs}
+\end{table}
+
+\subsubsection{Eigenvector statistics and the onset of chaos} We perform two further
+eigenvector diagnostics. The first is the
+Porter--Thomas test: for a GOE eigenvector the components $c_i$ in a fixed
+basis of dimension $D_b$ are Gaussian of variance $1/D_b$, so that the
+participation ratio ${\rm PR}=1/\sum_i|c_i|^4$ (the inverse of the standard
+inverse participation ratio of localization studies) is $D_b/3$ on average. The scaled
+components $x=D_b|c_i|^2$ follow the $\chi^2_1$ (Porter--Thomas) law, whose
+kurtosis $\langle x^2\rangle/\langle x\rangle^2$ equals $3$, and the ${\rm PR}$ of individual
+eigenvectors fluctuates about $D_b/3$ only by a relative amount of order
+$D_b^{-1/2}$. 
+
+Table~\ref{tab:sweep} reports these statistics in the local link
+basis (the fusion-path configurations of section~\ref{sec:model}) for the $W_-$ sector as the integrability-breaking
+coupling is turned on. At the chaotic point the eigenvectors are close to
+Porter--Thomas form, with the deviations expected of a local Hamiltonian in a
+local basis. In contrast, at the integrable point the eigenvectors are more structured, the distribution of PR is much broader with heavier tails, indicating a population of strongly localized eigenstates, a signature of integrable eigenstates. The crossover
+between the two distributions is smooth in $\lambda$. 
+
+These signatures are basis-dependent,
+and, not surprisingly, they are washed out in the symmetry-resolved basis. In
+the parity-resolved basis of each $(\pm k,W_\pm)$ pair in which $H$ is
+real-symmetric, the components are Porter--Thomas to the same precision at
+every $\lambda$, the integrable point included (${\rm PR}/D_b=0.335$--$0.337$,
+kurtosis $3.00$), because the conserved quantities of the golden chain are not
+diagonal in the momentum--$\Wt$ basis and the change of basis that isolates
+the random-matrix statistics scrambles the integrable eigenstates into
+Gaussian form. 
+
+The basis-independent fidelity susceptibility is a sensitive probe of chaos. We already saw that its growth with the system size distinguishes the integrable and chaotic points. For a fixed size we can discuss the dependence on the perturbation strength.
+ Sweeping $\lambda$ from the
+integrable point (table~\ref{tab:sweep}), the median fidelity susceptibility rises monotonically by four orders
+of magnitude and is already moving at $\lambda=0.02$, long before any spectral
+indicator responds. This parametric sensitivity makes the susceptibility
+the most responsive chaos probe \cite{Pandey}. The gap ratio, by contrast, leaves its Poisson value only for $\lambda\gtrsim0.3$ and reaches the GOE value near $\lambda\simeq1$. 
+
+
+
+\begin{table}[t]
+\centering
+\begin{tabular}{c | c c | c c c}
+\hline
+$\lambda$ & $\langle r\rangle$ & median $g$ & ${\rm PR}/D_b$ & \shortstack{relative width\\ of ${\rm PR}$} & kurtosis\\
+\hline
+0     & 0.379 & 0.22 & 0.222 & 0.30 & 5.1\\
+0.02  & 0.379 & 0.25 & 0.223 & 0.30 & 5.1\\
+0.1   & 0.383 & 0.42 & 0.225 & 0.29 & 5.0\\
+0.35  & 0.393 & 6.0  & 0.241 & 0.22 & 4.4\\
+0.8   & 0.485 & 750  & 0.243 & 0.17 & 4.3\\
+1.25  & 0.530 & 4030 & 0.254 & 0.14 & 4.0\\
+\hline
+GOE   & 0.531 & & 0.333 & & 3\\
+Poisson & 0.386 & & & & \\
+\hline
+\end{tabular}
+\caption{Onset of chaos in the $W_-$ sector at $L=18$ ($D_b=232$) as the integrability-breaking coupling is turned on: the gap ratio, the median fidelity
+susceptibility of $\partial_\lambda H$, the participation ratio of the eigenvector components in the
+link basis (mean over the central half of the spectrum), the relative width of its distribution
+across eigenvectors (standard deviation over mean), and the kurtosis
+$\langle x^2\rangle/\langle x\rangle^2$ of the scaled components. The eigenvector statistics cross over
+smoothly from structured to near Porter--Thomas, the gap ratio crosses over for
+$\lambda\gtrsim0.3$, and the susceptibility already responds at $\lambda=0.02$.}
+\label{tab:sweep}
+\end{table}
+
+
+
+
+\FloatBarrier
+
+\section{Neutral operators in the Fibonacci chain}
+\label{sec:operators}
+\label{sec:superselection}
+
+Section~\Lref{sec:operators} of the Letter defines the neutral observables $\Oeps$, $\Oc$ and $\Oj$,
+eqs.~(\Lref{eq:obs}) and~(\Lref{eq:obstw}) of the Letter, and summarizes their diagnostics in
+table~\Lref{tab:summary} of the Letter. This section gives the figures behind that summary, the
+integrable point, the rare eigenstates, two non-local neutral observables, the slow current and a
+real-time check.
+
+\subsection{The observables}
+\label{sec:obs}
+
+The observables are zero-momentum Fourier components of local densities, the standard choice when
+momentum is resolved \cite{MondainiRigol,LeBlond}. Site-local operators connect momentum blocks and test a
+different statement \cite{LeBlondRigol}, which we leave to future work.
+
+\paragraph{Non-local neutral observables.} We are interested in comparing the local projectors to two other neutral observables, non-local in different ways (following \cite{CSB}). Both depend on a length $\ell$. For simplicity we discuss such non-local operators for the untwisted sector only.
+
+The first non-local operator is the interval fusion-charge projector
+$\Pi^{(1)}_{[\ell]}$, which projects an interval of $\ell$ consecutive links onto total fusion charge $\mathbf 1$ (such as the half-chain observable of \cite{CSB}). This is neutral for every $\ell < L$. As 
+$\ell \to L$ the interval becomes the whole chain and the operator becomes the projector onto the vacuum sector $W_+$. Therefore this family of operators interpolates between a local neutral operator and
+the topological charge itself.
+
+The second non-local operator is the transported pair projector $\mathcal{P}_{[\ell]}$, related to the distant braid $B_{i,i+\ell}$ of \cite{CSB}. This operator projects two distant anyons, separated by an interval of length $\ell$, onto the identity. The anyon at
+one end of the interval (say on the left) is carried to the other by a sequence of $\ell-1$ elementary
+braids $U = \check R^{-1}_{i+\ell-2}\cdots\check R^{-1}_{i+1}\,\check R^{-1}_{i}$. These are the same braidings of eq.~(\Lref{eq:monexplicit}) of the Letter, here with the opposite
+chirality (complex conjugation $\Theta$ exchanges the two choices, and so does the reflection $\mathcal R$,
+footnote~\Lref{fn:chirality} of the Letter),
+applied in the order that carries the left anyon rightward,
+braiding it past the $\ell-1$ intervening anyons. Then the
+now-adjacent pair is projected onto the identity channel. This projector is neutral for every $\ell < L$ and spreads over the interval as $\ell$ grows, but it remains a two-anyon projector which does not resolve the total charge of the interval. We will comment on consequences of this distinction below. As with the local observables, both non-local operators are used at zero momentum. 
+
+
+\subsection{Diagonal ETH}
+\label{sec:results}
+
+ We apply the diagonal diagnostics of section~\ref{sec:framework:tests}.
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{eth_fig_diag_sm}
+\caption{Diagonal ETH --  Detrended fluctuation
+$\Sigma_{\rm d}^2$ against energy density, in the
+untwisted $W_-$ blocks (pooled over momenta, with chaotic panels at $L = 14,20,30$ and the integrable panel at $L = 14,18,24$).
+(a,b)~At $\lambda=1.25$ (chaotic) the fluctuations of $\Oeps$ and $\Oc$
+both shrink with system size, collapsing to a narrow band by $L=30$.
+(c)~At the integrable point $\lambda=0$ the $\Oc$ fluctuations stay broad:
+even at its largest size $L=24$ the width is several times that of the
+chaotic band and visibly structured,
+the eigenstates splitting into branches. The panels share
+the vertical scale for a direct comparison. Figure~\ref{fig:fluct} makes this comparison quantitative. }
+\label{fig:diag}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{eth_fig_fluct_sm}
+\caption{Fluctuation scaling of the detrended $\Sigma_{\rm d}$ against block
+dimension $D_b$, which depends on system size. (a)~For the chaotic chain ($\lambda=1.25$) $\Oc$ in every
+sector (untwisted $W_\pm$ and twisted $W_1,W_2$) the log-log plot reveals a linear relationship fitted to  $\Sigma_{\rm d}\simeq 0.3\,D_b^{-1/2}$ (dashed line, fitted exponent $-0.48$) with a sector-independent prefactor ($\Oeps$ and $\Oj$ behave identically). Plotted on the same graph are the integrable ($\lambda=0$) points explained in the text.  
+(b)~The sup-norm complement, a strong-ETH test the variance misses: the
+largest detrended deviation $\max|z|$, pooled over every block, sector, and
+observable, versus the pooled sample size $N$, against the Gaussian
+extreme-value envelope $\sqrt{2\ln N}$. The chaotic points stay close to the
+envelope, below it up to $L=22$ and above it by at most $1.3$ at $L=24$--$30$,
+while the largest absolute deviation from the thermal curve decreases with $L$
+(see the text), consistent with strong ETH in the sup-norm.}
+\label{fig:fluct}
+\end{figure}
+
+Figure~\ref{fig:diag} shows the diagonal matrix elements for both our integrable and non-integrable chains. We see a clear difference between the integrable and chaotic chains. In every
+chaotic block the $O_{nn}$ collapse onto a smooth $O(\bar E)$ whose support shrinks steadily with $L$. In the integrable case the support stays wide with increasing system size, and it visibly divides into branches.
+A more  quantitative version of the scaling of the 
+fluctuations with system size is given in  figure~\ref{fig:fluct}. The detrended fluctuation
+$\Sigma_{\rm d}$, computed for each sector (untwisted $W_\pm$, twisted
+$W_1,W_2$) at each size $L$ by pooling its momentum blocks, collapses for all
+these sectors and all three observables onto
+$\Sigma_{\rm d} \simeq 0.3\, D_b^{-1/2}$. This fits the $e^{-S_a/2}$ scaling of
+the ETH, with a common prefactor. 
+
+
+The integrable case behaves very differently, which also depends  on the local operator.  Since $\Oeps = -H/L$ for the integrable chain, its diagonal elements are exactly $-E_n/L$. The detrended difference is then the level spacing, and we find $\Sigma_{\rm d}\propto D_b^{-1.04}$, below the chaotic lines. The current $\Oj$, by contrast, is an independent conserved current, and its diagonal elements keep an $O(1)$ spread that does not decay with $L$. Finally, the non-conserved operator $\Oc$ falls in between, with a
+far shallower exponent than the chaotic $D_b^{-1/2}$, numerically 
+$\Sigma_{\rm d}\propto D_b^{-0.14}$ (consistent with weak ETH in integrable
+systems \cite{Alba,LeBlond}).
+
+
+\paragraph{Rare eigenstates.}
+ 
+
+
+Figure~\ref{fig:fluct}(b) shows the largest $|z|$ across every block, sector, and observable, as a
+function of the number $N\sim\phigold^{L}$ of pooled eigenstates. For our chaotic chain at $\lambda=1.25$ the sup-norm (largest $|z|$) stays close to the Gaussian envelope. It lies below the envelope up to $L=22$, and above it by at most $1.3$ at $L=24$--$30$, in 7 of the 42 combinations of size, sector and observable. In absolute terms the worst deviation shrinks with $L$: the largest departure of any diagonal element from the thermal curve falls from $0.11$--$0.16$ at $L=16$ to $0.013$--$0.021$ at $L=28$--$30$, in every sector and for every observable, consistent with the strong ETH in the sup-norm. This is within a factor of two of the size $0.3\sqrt{2\ln N}\,D_b^{-1/2}$ expected from $\Sigma_{\rm d}\simeq0.3\,D_b^{-1/2}$ of figure~\ref{fig:fluct}(a), and it decreases as $e^{-S/2}$ up to the logarithm.
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.62\textwidth]{eth_fig_sectors_sm}
+\caption{Diagonal ETH curves across sectors. Binned diagonal matrix
+elements for the operator  $\Oc$ versus energy density at $L=26$,
+$\lambda=1.25$, for the untwisted $W_-$ sector and the three twisted
+sectors $W_1,W_2,W_3$ (grey: the underlying scatter of $W_-$). All four curves coincide, so every tube sector realizes the same ETH curve
+$\Oc(\bar E)$. The coincidence is exact for the pairs tied by the
+intertwiners (twisted $W_1=$ untwisted $W_-$, and twisted
+$W_3=\overline{W_2}$), and holds to the statistical scale between the
+inequivalent sectors.}
+\label{fig:sectors}
+\end{figure}
+
+\paragraph{Sector blindness.}
+The distinction between sectors, the value of the topological charge, cannot be measured by any local operator. Therefore, up to a normalization set by the density of states in each sector, the dynamical ETH functions should not depend on the sector. This is demonstrated in figure~\ref{fig:sectors}: the three inequivalent twisted sectors trace the same smooth curve on average, while the intertwined sectors have identical data.
+
+There is one exception. For the current $\Oj$ the splitting between $W_+$ and $W_-$ decays only
+slowly. Measured as the mean over momenta and central energy bins of the difference of the binned
+diagonal means of the two sectors, it decays as $\varphi^{-aL}$ with $a=0.49(2)$ over $L=16$--$30$,
+about as fast as the statistical noise of the estimator. It therefore remains statistically significant
+at the sizes we reach, by a factor that grows from about $2$ at $L=22$ to about $6$ at $L=30$, while for
+$\Oeps$ and $\Oc$ the same estimator is at its noise floor. We attribute it to the vicinity of the integrable
+point. The operator $\Oj$ is the energy current of the golden chain at $\lambda=0$, and we expect it
+to be the slowest mode to relax at $\lambda=1.25$, and therefore the slowest to lose its dependence
+on the sector.
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.64\textwidth]{eth_fig_wrapping_sm}
+\caption{Sector splitting of the ETH curve for non-local operators.
+ETH-curve splitting $\Delta_\ell$ between $W_+$ and $W_-$ for the two
+extended operators, against the complementary arc length $L-\ell$. Filled: the interval charge
+$\Pi^{(1)}_{[\ell]}$, the two sizes collapse onto a single function
+of $L-\ell$ falling exponentially, with endpoint
+$\Delta_{L-1} = 1/\varphi^{3}$ to within $10^{-3}$ (star). The decay is resolved for $L-\ell\lesssim3$, above the level of the eigenstate-to-eigenstate fluctuations. Open: the transported
+pair operators $\mathcal{P}_{[\ell]}$ have no statistically significant splitting.}
+\label{fig:wrapping}
+\end{figure}
+
+In contrast, non-local operators should be more sensitive to the global charge. We check this for the two neutral non-local operators we defined in section~\ref{sec:obs}, the interval
+fusion-charge projector $\Pi^{(1)}_{[\ell]}$ and the transported pair
+$\mathcal{P}_{[\ell]}$. In figure~\ref{fig:wrapping} we plot the splitting between the diagonal expectation values in the untwisted sectors $W_\pm$ for the two types of non-local operators, as function of the complementary interval $L-\ell$.  We see that for $\mathcal{P}_{[\ell]}$ there is no splitting at all (these operators always fuse two anyons, albeit ones that are far apart). For $\Pi^{(1)}_{[\ell]}$, which fuses $\ell$ consecutive anyons, there is splitting for long enough operators, which decays until it becomes statistically insignificant. That is, only sufficiently long $\ell$ shows significant splitting, and that splitting decays exponentially with the complementary length $L-\ell$. The endpoint, the largest splitting, equals $1/\varphi^{3}$ to within $10^{-3}$. We expect both facts to follow from the categorical structure of the two operators.
+
+
+\subsection{Off-diagonal ETH and the symmetry class}
+
+We apply the off-diagonal diagnostics of section~\ref{sec:framework:tests}. 
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{eth_fig_offdiag_sm}
+\caption{Off-diagonal ETH for $\Oc$, superimposed with the integrable ($\lambda=0$) results for contrast. Left:
+$\Gamma_{\Oc}(\omega)$ for every sector is approximately $\pi/2$ (the GOE value) over a wide frequency range
+(inset: $\lambda=0$ reaches $\Gamma \sim 5$--$10$). Right: the variance ratio
+$\Sigma^2_{\rm d}/\Sigma^2_{\rm od}$ approaches the GOE value $2$
+in every sector (log scale). At $\lambda=0$ the ratio grows with $L$ instead.}
+\label{fig:offdiag}
+\end{figure}
+
+Figure~\ref{fig:offdiag} shows the off-diagonal diagnostics for $\Oc$. The other two observables behave identically (table~\Lref{tab:summary} of the Letter).  On the left panel we see that the off-diagonal elements are Gaussian: $\Gamma_{\Oc}(\omega)$
+sits at $\pi/2$ (within a few percent, drifting toward it with $L$) over
+the two decades of $\omega$ we resolve, in every sector. At $\lambda=0$,
+$\Gamma_{\Oc}$ instead grows to $5$--$10$. 
+On the right panel we see that the variance ratio
+$\Sigma^2_{\rm d}/\Sigma^2_{\rm od}$ approaches $2$ in every
+sector and converges at the largest size. At the integrable point
+$\lambda = 0$ the ratio grows with system size.
+
+
+
+\subsection{The spectral function}
+
+The spectral function of $\Oc$, its collapse across $L$ and its sector blindness are shown in
+figure~\Lref{fig:f2} of the Letter, and the exact cross-sector identities in
+section~\Lref{sec:crosssector} of the Letter.
+
+\paragraph{Dynamics as an independent check.}
+
+The spectral functions extracted from exact diagonalization pass an independent validation. Infinite-temperature autocorrelators
+$C_O(t) = \Tr\,[O(t)\,O]/\Tr\,\mathbf{1}$ of all three observables were
+computed by typicality (with four random vectors, to reduce noise) with Chebyshev time
+evolution at $L = 26$ and $28$. The time evolution was checked against the exact one at smaller system sizes, where the typicality estimate reproduces the exact trace within its $1$--$2\%$ statistical noise. At the larger sizes this noise is far smaller still, scaling as $1/\sqrt{D}$. Since the infinite-temperature trace is dominated by the entropy peak at the band center, these correlators probe the same spectral functions we extract from the central microcanonical window.
+
+
+Compared with the Fourier transform
+of the pooled $L=22$ matrix-element data, the normalized $\hat C(t)$
+agrees to $3$--$6\%$ over $t \in [20, 200]$ at both sizes. The
+late-time window probes the small-$\omega$ region where
+windowed matrix-element statistics are weakest. 
+Real-time dynamics at much larger Hilbert-space dimensions thus confirms the matrix-element results of this section.
+
+
+
+\FloatBarrier
+
+\section{Charged operators in the Fibonacci chain}
+\label{sec:string}
+
+Section~\Lref{sec:string} of the Letter constructs the open $\tau$ strings and the defect-creation
+operator and tests the ansatz on them. This section gives the drawings and the steps of these
+constructions, the derivation of the phases of the matrix elements behind the Hoyt law, and further details of the
+measurements.
+
+\subsection{The open $\tau$-string family}
+\label{strings}
+
+The open string on an interval $I$ of $\ell$ consecutive links is the transport of
+eq.~(\Lref{eq:partial-transporter}) of the Letter, the probe $\tau$ that builds $\Wt$ run only over $I$
+and left open at both ends (figure~\ref{fig:stringtransport}), a map between the interval fusion trees
+$\mathcal H_I(c,d)$ of eq.~(\Lref{eq:interval}) of the Letter. The ring decomposes into cut-charge
+sectors,
+\begin{equation}
+  \label{eq:cutcharge}
+  \mathcal H_{\mathbf 1} \;\cong\; \bigoplus_{c,d}\,
+  \mathcal H_I(c,d)\otimes\mathcal H_{\bar I}(d,c),
+\end{equation}
+glued at the two boundary links, and the open string is an intertwiner between distinct sectors of
+eq.~\eqref{eq:cutcharge}, assembled from fusion vertices and covariant under the categorical action. The
+transport leaves a probe $\tau$ line at each end of the interval. To return to $\mathcal H_I$ the
+endpoint charges fuse with the probes, as drawn in figure~\ref{fig:junctions}, and the resulting fusion
+tree in $\mathcal H_I(c',d')$ is glued to the identity on $\mathcal H_{\bar I}(d',c')$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.85, thick, baseline]
+  \node[left] at (-0.8,0) {$\cdots$};
+  \draw (-0.5,0) -- (6.9,0);
+  \node[right] at (7.1,0) {$\cdots$};
+  \foreach \i in {0,1,...,6} { \draw (\i,0) -- (\i,0.7); \node[above] at (\i,0.7) {$\tau$}; }
+  \draw[densely dashed] (1.5,0) -- (1.5,-0.9);
+  \draw[densely dashed] (4.5,0) -- (4.5,-0.9);
+  \fill (1.5,0) circle (0.06); \fill (4.5,0) circle (0.06);
+  \node[below] at (1.5,-0.9) {$\tau$};
+  \node[below] at (4.5,-0.9) {$\tau$};
+  \node[font=\small] at (3,-1.55) {probe $\tau$ transported across $I$};
+  \node[below left,font=\small] at (1.5,0) {$a$};
+  \node[below right,font=\small] at (4.5,0) {$a{+}\ell{-}1$};
+\end{tikzpicture}
+\caption{The open $\tau$-string as parallel transport of a probe $\tau$ over a
+finite interval, the finite-arc analog of figure~\ref{fig:wilsonlines}. The
+same $F$-move transport that carries a probe $\tau$ once around the ring to
+build $\Wt$ is here run only over $I = \{a,\dots,a{+}\ell{-}1\}$ and left
+open at both ends. The interior is transparent (the $F$-moves commute
+with the bulk projectors). The tube algebra charges are carried by the endpoints.}
+\label{fig:stringtransport}
+\end{figure}
+
+
+Admissibility in the total fusion tree determines all the possible ways to glue an interval to its complementary interval at each endpoint. We call all such possibilities ``basic junctions'', and focus on the right endpoint depicted in figure~\ref{fig:junctions}.
+First fusion with $\tau$ cannot map $d=\mathbf 1 \rightarrow d'=\mathbf 1$, leaving $\mathbf 1\to\tau$, $\tau\to\mathbf 1$,
+$\tau\to\tau$ as the only possibilities. The endpoint also feels the neighboring link $x_{a+l}$ which lies in the
+complementary interval. Admissibility (either in the original chain or in the chain with the fused probe) pins this link to $\tau$ whenever $d= \mathbf 1 \rightarrow d'=\tau$ or $d= \tau \rightarrow  d'= \mathbf 1$. This leaves $d=d'=\tau$. In this case the fusion rule $\tau\otimes\tau=\mathbf 1\oplus\tau$ has two channels. These channels are recorded in the value of the neighboring link $x_{a_\ell}\in\{\mathbf 1,\tau\}$. 
+
+The
+basic junctions therefore span $1+1+2=4$ possibilities.
+The general operator then is an arbitrary linear combination of these basic junctions at the two ends: a 16-dimensional family of string operators parametrized by a coefficient tensor $\Xi\in\mathbb C^4\otimes\mathbb C^4$ over the junction pairs. The factorized choices $\Xi=v_{\rm L}\otimes v_{\rm R}$, with a 4-dimensional left dressing $v_{\rm L}$ at the link $x_a$ and a right dressing $v_{\rm R}$ at link $a{+}\ell{-}1$, are the rank-one subfamily used below to build strings of definite endpoint charge.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.3, thick,
+    vtx/.style={circle,fill,inner sep=1.2pt},
+    every node/.style={font=\small}]
+  \node[left] at (-0.25,0) {$\cdots$};
+  \draw (0,0) -- (5.0,0);
+  \node[right] at (5.15,0) {$\cdots$};
+  \foreach \s in {0.6, 1.8, 4.0} {
+     \draw (\s,0) -- (\s,0.7);  \node[above] at (\s,0.7) {$\tau$};  \node[vtx] at (\s,0) {}; }
+  \node[vtx] (e) at (2.9,0) {};
+  \draw[densely dashed] (e) -- (2.9,-0.9) node[below] {$\tau$};
+  \node[gray,font=\footnotesize] at (3.55,-0.8) {(probe)};
+  \node[below] at (2.35,-0.05) {$d$};
+  \node[below] at (3.45,-0.05) {$d'$};
+  \node[below] at (4.6,-0.05) {$x_{a+\ell}$};
+  \node[gray,font=\footnotesize] at (4.6,-0.5) {(next neighbor)};
+\end{tikzpicture}
+\caption{Right end of the fusion path, a zoom of figure~\ref{fig:stringtransport}.
+The transported probe $\tau$ is fused with the end-point charge $d$ to create a new charge $d'$ which is then glued to the complementary interval whose first link is $x_{a+\ell}$. The admissible choices for that junction are described in the text. A general operator is a linear combination of these basic junctions.}
+\label{fig:junctions}
+\end{figure}
+
+
+\paragraph{The string in the twisted sector.} The spin-graded twisted string $O_s(\ell)$ of
+eq.~(\Lref{eq:twstring}) of the Letter is Hermitian only at $s=0$, and the other grades come in adjoint
+pairs, which the statistics, built from squared moduli, do not distinguish. The residue $s\bmod5$ is the
+topological spin, while $s$ itself is the full translation grade. The spin fixes the anyon type of a
+twisted string more effectively than its endpoint dressings, which we leave implicit.
+
+\paragraph{Endpoint charge.} The defect-creation operator, the monodromy matrix $Q$ that fixes the
+anyon type of an endpoint, the endpoint content and the caps are given in section~\Lref{strings} of the
+Letter, and the construction of $Q$ in section~\ref{app:cmatrix}.
+
+
+\subsection{Sector-changing ETH}
+\label{sec:sectorchanging}
+
+
+
+Section~\Lref{sec:sectorchanging} of the Letter gives the results for the untwisted and the twisted
+strings, with the ansatz in the form of eq.~(\Lref{eq:ethcharged}) of the Letter.
+Figure~\ref{fig:string} shows the untwisted string of charge $(\tau,\tau)$ at $L=28$ and $\ell=6$. The
+cross-sector magnitudes follow the half-normal distribution of the GOE and exclude the Rayleigh
+distribution of the GUE, and the charged spectral function is proportional to the two neutral ones of
+the same string. Like a local operator, the string cannot resolve the topological charge.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{eth_fig_string_sm}
+\caption{The open $\tau$-string at $L=28$, $\ell=6$. (a) The
+cross-sector ($W_+ \leftrightarrow W_-$) magnitude distribution against the
+half-normal (GOE) and Rayleigh (GUE) curves. The charged matrix elements are
+real-Gaussian, $\Gamma_{+-}\simeq\pi/2$. (b) The spectral function versus $\omega$ for the charged and the two neutral channels of the same string operator,
+we see that the spectral functions are approximately proportional to each other.
+}
+\label{fig:string}
+\end{figure}
+
+
+\subsection{Defect-creating operators}
+\label{sec:boundary}
+
+Section~\Lref{sec:boundary} of the Letter discusses the spin grading of the defect-creation operator,
+the statistics of its matrix elements of definite type and the absence of a smooth diagonal term in the
+doublet channel $W_-\to W_1$. Pooling the momentum blocks without first normalizing the matrix elements in each block raises the magnitude ratio to
+$\Gamma\approx1.8$, as for Gaussians whose width depends on the momentum. The mean square of the elements in a
+pair of blocks is a form factor for creating the defect. It depends only on the momentum transfer $p$ between the
+two chains, with a spread at fixed $p$ that falls from $5\%$ at $L=14$ to $2\%$ at $L=18$. In the doublet channel it is
+symmetric under $p\to-p$ for an operator of charge $(\tau,\tau)$ and not for the equal-weight operator.
+
+The smooth diagonal term of the doublet channel is a statement about the pairs of states that the intertwiner
+matches, which have $\omega=0$ and the same momentum in the two chains, $p=0$. For the operator $A$ of
+charge $(\tau,\tau)$ defined in section~\ref{sec:hoyt}, these pairs carry $2.0(2)$ and $2.1(1)$ times the
+off-diagonal power at $L=16$ and $18$, when we take the off-diagonal elements with $|\omega|$ below three level
+spacings. This agrees with the GOE ratio $2$. The ratio grows to $2.3$ for a window of six level spacings, since the
+spectral function decreases with $\omega$. In the bases matched by the neutral operators the average of the diagonal elements
+over a block vanishes within the statistical error, so we find no smooth part.
+
+\subsubsection{\texorpdfstring{Partially polarized matrix elements: the Hoyt law}{Partially polarized matrix elements: the Hoyt law}}
+\label{sec:hoyt}
+
+In the channel $W_-\to W_1$ the linear combination of two defect-creation operators studied in
+section~\Lref{sec:hoyt} of the Letter has a smaller magnitude ratio than either operator separately.
+In this section we show that the matrix elements of an operator of
+definite tube charge have one common phase in each momentum block. They are therefore real once we remove this
+phase, and their magnitudes follow the GOE. The phases differ between charges. The linear combination above
+contains all three charges, so its matrix elements are in general complex.
+
+\paragraph{Dressings of definite charge.} We write $\mathcal D(\zeta)=\sum_\alpha\zeta_\alpha\mathcal D_\alpha$
+for the operator with dressing $\zeta$, with the junctions $(x_{L-1},y_0,x_0)$ in the order
+$(\mathbf 1,\tau,\tau)$, $(\tau,\tau,\mathbf 1)$, $(\tau,\tau,\tau)$, $(\tau,\mathbf 1,\tau)$. The definition of
+$Q$ in section~\ref{app:cmatrix} gives $\Ttw^{L}\,\mathcal D(\zeta)\,P_+=\mathcal D(Q\zeta)\,P_+$, so
+$\mathcal D(\zeta)$ has definite charge if $\zeta$ is a right eigenvector of $Q$. The caps $v$ of
+section~\Lref{strings} of the Letter are left eigenvectors, $v^\dagger Q=\theta\,v^\dagger$. They measure how
+much of each charge a dressing contains, through the amplitude $v^\dagger\zeta$. The two kinds of eigenvectors
+differ because the junctions $\mathcal D_\alpha$ have different norms. In the basis of normalized junctions of
+section~\ref{app:cmatrix} the monodromy matrix $\hat Q$ is unitary and its left and right eigenvectors
+coincide, so the dressing of definite charge that belongs to a cap $v$ is
+\begin{equation}
+  \label{eq:capdressing}
+  z_\alpha\;=\;\frac{v_\alpha}{d_{x^\alpha_0}\,d_{x^\alpha_{L-1}}}.
+\end{equation}
+The denominator is $\phigold$ for the first two junctions and $\phigold^2$ for the last two. A cap used directly
+as a dressing is therefore not an operator of definite charge. Up to normalization, the dressings of the two
+chiral charges are
+\begin{equation}
+  z_{(\tau,\mathbf 1)}=\bigl(\phigold^{1/2},\ \phigold^{1/2},\ -\phigold^{-1/2},\ 1\bigr),
+  \qquad
+  z_{(\mathbf 1,\tau)}=\bigl(\phigold^{1/2}R_{\mathbf 1}^{2},\ \phigold^{1/2}R_{\mathbf 1},\
+  -\phigold^{-1/2}R_{\mathbf 1},\ 1\bigr).
+\end{equation}
+The charge $(\tau,\tau)$ has a two-dimensional space of dressings. A convenient basis is
+\begin{equation}
+  \label{eq:abdressings}
+  a=\bigl(0,\,1,\,1,\,0\bigr),
+  \qquad
+  b=\bigl(R_\tau,\ 0,\ [F]_{\tau\tau},\ [F]_{\mathbf 1\tau}\bar R_\tau\bigr),
+\end{equation}
+and we write $A=\mathcal D(a)$ and $B=\mathcal D(b)$. The operator $A$ inserts the link $y_0=\tau$ next to
+$x_{L-1}=\tau$, whatever the value of $x_0$.
+
+\paragraph{The antiunitary symmetry.} Both chains have a reflection, which we denote by
+$\mathcal R_{\rm untw}$ and $\mathcal R_{\rm tw}$. We take $\mathcal R_{\rm untw}$ to be the reflection around
+the point where the defect is created, and $\mathcal R_{\rm tw}$ to be the reflection of the twisted chain
+displaced by one link, since the seam braiding $\check R_0$ shifts the natural center. As before we denote by
+$\Theta$ the complex conjugation in the link basis. The antiunitary combinations
+$\mathcal R_{\rm untw}\Theta$ and $\mathcal R_{\rm tw}\Theta$ commute with the respective Hamiltonians and
+preserve the momentum, and they act on the defect-creation operators as
+\begin{equation}
+  \label{eq:thetacov}
+  (\mathcal R_{\rm tw}\Theta)\,\mathcal D(\zeta)\,(\mathcal R_{\rm untw}\Theta)^{-1}
+  \;=\;\mathcal D(G\bar\zeta),
+  \qquad
+  G=\begin{pmatrix}
+     0 & R_\tau & 0 & 0\\
+     R_\tau & 0 & 0 & 0\\
+     0 & 0 & [F]_{\tau\tau} & [F]_{\mathbf 1\tau}\bar R_\tau\\
+     0 & 0 & [F]_{\mathbf 1\tau}\bar R_\tau & [F]_{\mathbf{11}}\bar R_{\mathbf 1}
+    \end{pmatrix},
+\end{equation}
+with $G\bar G=\mathbf 1$. Since $G\,\bar Q\,G^{-1}=Q^{-1}$, this action preserves the tube charge. On the
+dressings of definite charge it gives
+\begin{equation}
+  \label{eq:Gaction}
+  G\,\bar z_{(\tau,\mathbf 1)}=R_\tau\,z_{(\tau,\mathbf 1)},
+  \qquad
+  G\,\bar z_{(\mathbf 1,\tau)}=-z_{(\mathbf 1,\tau)},
+  \qquad
+  G\,\bar a=b,\qquad G\,\bar b=a .
+\end{equation}
+Each chiral operator is mapped to itself up to a phase, and the two operators of charge $(\tau,\tau)$ are
+exchanged.
+
+\paragraph{One reduced operator for each charge.} The two operators of charge $(\tau,\tau)$ are not
+independent. They are related by a translation by one site,
+\begin{equation}
+  \label{eq:abtranslation}
+  \Ttw\,A\,T^{-1}\;=\;B,
+\end{equation}
+where $T$ and $\Ttw$ translate the two chains in the same direction. We find that this identity holds to
+machine precision at $L=8$--$14$. Between blocks with momentum transfer $p$, defined by
+$\Ttw\,\mathcal D\,T^{-1}=e^{ip}\,\mathcal D$, it gives $B=e^{ip}A$. The two operators are thus proportional
+in each block, and every charge contributes a single reduced operator, although $(\tau,\tau)$ appears twice in
+the endpoint content of eq.~(\Lref{eq:endpointcontent}) of the Letter. The statement in the Letter follows from this relation. Since
+$v_1^\dagger a=v_1^\dagger b$ and $v_2^\dagger a=-v_2^\dagger b$ for the two caps
+$v_{1,2}=v^{(\tau,\tau)}_{1,2}$, the dressings dual to them are proportional to $a+b$ and $a-b$. The matrix
+elements of the second divided by those of the first are
+\begin{equation}
+  \label{eq:tanratio}
+  \frac{v_1^\dagger a}{v_2^\dagger a}\;\frac{1-e^{ip}}{1+e^{ip}}
+  \;=\;0.920\;e^{i\pi/10}\,\tan\frac p2 .
+\end{equation}
+
+\paragraph{The phases.} We can choose the phases of the energy eigenvectors in each momentum block so that
+$\mathcal R_{\rm untw}\Theta$ and $\mathcal R_{\rm tw}\Theta$ leave them invariant. Then
+eq.~\eqref{eq:thetacov} becomes
+$\overline{\braket{m|\mathcal D(\zeta)|n}}=\braket{m|\mathcal D(G\bar\zeta)|n}$, and
+eqs.~\eqref{eq:Gaction} and \eqref{eq:abtranslation} fix the phase of every matrix element up to a sign:
+\begin{equation}
+  \label{eq:reality}
+  \braket{m|A|n}\in e^{-ip/2}\,\mathbb R,
+  \qquad
+  \braket{m|\mathcal D(z_{(\tau,\mathbf 1)})|n}\in e^{3\pi i/10}\,\mathbb R,
+  \qquad
+  \braket{m|\mathcal D(z_{(\mathbf 1,\tau)})|n}\in i\,\mathbb R .
+\end{equation}
+An operator of definite charge therefore has one common phase in each block. It drops out of the magnitudes,
+which follow the GOE with $\Gamma=\pi/2$. The individual phases depend on the normalization of the dressings,
+and their differences for given dressings do not depend on the phases of the eigenvectors. We have verified the
+differences for all pairs of momentum blocks at $L=6$--$14$, except those with $k=0$ or $\pi$ in the periodic
+chain, to a relative accuracy of $4\times10^{-13}$. An
+operator that contains several charges is in general complex, and no choice of phases for the eigenvectors makes
+it real. Resolving the tube charge of the operator is thus sufficient to restore the GOE.
+
+\paragraph{The Hoyt magnitude law.}
+Consider a complex Gaussian random variable $Z=X+iY$ with $X,Y$ Gaussian,
+with zero mean and $\sigma_1^2\ge\sigma_2^2$ the eigenvalues of the
+covariance matrix. For unequal eigenvalues $Z$ is called \emph{partially
+polarized}, and its magnitude $r=|Z|$ follows the Hoyt distribution
+\begin{equation}
+  \label{eq:hoyt}
+  p(r)\;=\;\frac{r}{\sigma_1\sigma_2}\,
+  \exp\!\Big[-\frac{r^2}{4}\Big(\frac1{\sigma_1^2}+\frac1{\sigma_2^2}\Big)\Big]\,
+  I_0\!\Big[\frac{r^2}{4}\Big(\frac1{\sigma_2^2}-\frac1{\sigma_1^2}\Big)\Big],
+  \qquad q=\frac{\sigma_2}{\sigma_1}\in[0,1].
+\end{equation}
+At $q=0$ the variable is a real Gaussian up to an overall phase, and at $q=1$ it is an isotropic complex
+Gaussian. Its magnitude ratio $\Gamma=\overline{r^2}/\overline{r}^{\,2}$ is the function $\Gamma(q)$ of
+eq.~(\Lref{eq:gammahoyt}) of the Letter, which interpolates between the half-normal value $\pi/2$ at $q=0$
+and the Rayleigh value $4/\pi$ at $q=1$.
+
+\paragraph{Numerics.} The operator of the Letter is $\mathcal D(\zeta)$ with $\zeta=c_1v_1+c_2v_2$, where
+$v_{1,2}$ are the two $(\tau,\tau)$ caps normalized to one and $(|c_1|,|c_2|)\simeq(0.53,\,1.42)$ are the
+weights that they have when we expand the equal-weight dressing $(1,1,1,1)$ in the four caps. Each of the two
+caps on its own is mapped to itself by \eqref{eq:thetacov} up to a phase. The GOE prediction for each is
+therefore $\Gamma=\pi/2$, but the phases of their matrix elements differ by $\pi/10$. The combination is not an operator of charge $(\tau,\tau)$, since the caps are not
+right eigenvectors of $Q$. In the channel $W_-\to W_1$, summed over all momentum blocks at $L=14$, the charges
+$(\tau,\mathbf 1)$ and $(\mathbf 1,\tau)$ contribute $6\%$ and $4\%$ of its squared matrix elements. For the
+equal-weight operator the shares of $(\tau,\tau)$, $(\tau,\mathbf 1)$ and $(\mathbf 1,\tau)$ are $32\%$, $41\%$
+and $27\%$.
+
+We measure $\Gamma$ directly from the magnitudes of the matrix elements between blocks of opposite
+momenta, $k$ in $W_-$ and $-k$ in $W_1$. We omit $k=0,\pi$, keep the middle half of each spectrum and
+exclude pairs with $|\omega|\leq 10^{-8}$. In each pair of blocks we order the final states by energy and divide
+them into five nearly equal groups. We also divide the range of $|\omega|$ into seven intervals, each
+containing approximately the same number of matrix elements. Of the resulting $5\times7$ bins we keep
+those with more than 60 entries. For each operator we divide the matrix elements in each bin by their
+root mean square. Combining the normalized magnitudes with equal weight per entry, we find for
+$\mathcal D(c_1v_1+c_2v_2)$
+\begin{equation}
+  \label{eq:gammadoublet}
+  \Gamma=1.5015,\quad 1.5027,\quad 1.4898
+  \qquad (L=16,18,20,\ \text{respectively}).
+\end{equation}
+For the two caps taken separately, the same procedure gives $\Gamma$ between $1.588$ and $1.601$.
+At $L=18$ and $20$, increasing the number of bins to $10\times14$ lowers $\Gamma$ for the combination
+to $1.490$ and $1.484$, respectively. The difference from the mean of the two single-cap values
+remains close to $0.10$.
+
+To compare with the Hoyt law, we evaluate $\Gamma(q)$ in
+eq.~(\Lref{eq:gammahoyt}) of the Letter separately for each pair of blocks. In the phase convention of
+eq.~\eqref{eq:reality}, we obtain $q$ from the covariance of the real and imaginary parts of the
+off-diagonal matrix elements in the middle half of the two spectra. For opposite momenta at $L=20$,
+$q$ varies with momentum transfer from $0.07$ to $0.57$. The unweighted mean of the block predictions
+is $1.474$. For equal momenta ($p=0$) it is $1.318$. Averaging $\Gamma(q)$ over all pairs of blocks gives $1.459$, $1.459$
+and $1.458$ at $L=14$, $16$ and $18$, respectively. For the equal-weight operator the average is
+$1.32$ at the same sizes. The operator $A$ has $q=0$ in every block, to rounding error.
+
+\subsection{Further checks of the categorical ETH ansatz}
+\label{sec:we}
+Section~\Lref{sec:we} of the Letter tests the Clebsch--Gordan structure of the charged operators: the
+ratio of the two strings of charge $(\tau,\tau)$ and its golden-ratio value, the chirality ratio of the
+equal-weight defect-creation operator, and the diagonal term, with figure~\Lref{fig:ratio} of the Letter.
+We work out the diagrams of the Fibonacci chain with the procedure of section~\Lref{sec:wetheorem} of the
+Letter and add some details of the measurements.
+
+\paragraph{The diagrams.} Section~\Lref{sec:wetheorem} of the Letter computes a CG coefficient as the
+closed diagram $e_{\bt}^\dagger\circ C\circ(e_{\bi}\otimes e_{\bs})\circ\alpha$ of
+eq.~(\Lref{eq:weCGdiagram}) of the Letter, in which the vertices of $C$ split the target into the lines of
+the two anyons and its half-braiding matches them with the lines of the uncoupled state
+(figure~\Lref{fig:cggeneral} of the Letter). For a multiplicity-free $\mathcal C$ the diagram reduces to a finite sum.
+Take the junction and the components to be unitary vertices, write $[F^{abc}_d]_{ef}$ for the change of
+basis from the splitting tree $((ab)_e\,c)_d$ to $(a\,(bc)_f)_d$, and $R^{ab}_c$ for the phase that the
+crossing of the lines $a$ and $b$ of a vertex $(ab)_c$ produces. These are the symbols of $\mathcal C$, with
+$\bar b$ read as the line $b$. Two $F$-moves bring $\bar b_1$ and $a_2$ to a common vertex $u$, where the
+half-braiding of step~(2) in section~\Lref{sec:wetheorem} of the Letter acts as $R^{\bar b_1a_2}_u$, and two more $F$-moves reach the tree
+$((a_1a_2)_{a_3}(\bar b_1\bar b_2)_{\bar b_3})_z$ of the target,
+\begin{equation}
+  \label{eq:CGFR}
+  \langle\lambda\,\bt\,|\,\nu\,\bi;\,\mu\,\bs\rangle_\alpha
+  =\Big(\frac{d_\nu d_\mu}{d_\lambda}\Big)^{1/4}\sum_{w,u}
+  [F^{a_1\bar b_1y}_z]_{xw}\,[F^{\bar b_1a_2\bar b_2}_w]^*_{uy}\,R^{\bar b_1a_2}_u\,
+  [F^{a_2\bar b_1\bar b_2}_w]_{u\bar b_3}\,[F^{a_1a_2\bar b_3}_z]^*_{a_3w} ,
+\end{equation}
+where the prefactor converts the unitary vertices of $C$ into isotopy-normalized ones. The opposite
+orientation of the crossing replaces $R^{\bar b_1a_2}_u$ by $(R^{a_2\bar b_1}_u)^*$. This is the analog of
+the $9j$ symbol that recouples four angular momenta.
+
+In the Fibonacci chain the unit-norm components are
+$\mathbf 1$ for $(\mathbf 1,\mathbf 1)$ in $\mathcal H_{\mathbf 1}$, $\mathbf 1_\tau$ for $(\tau,\mathbf 1)$
+and $(\mathbf 1,\tau)$ in $\mathcal H_\tau$, and the normalized cup $\cup/\sqrt\phigold$ for $(\tau,\tau)$ in
+$\mathcal H_{\mathbf 1}$, since a closed loop has the value $d_\tau=\phigold$. Both strings have the charge
+$\nu=(\tau,\tau)$ and act with its component in $\mathcal H_{\mathbf 1}$, so $x=\mathbf 1$, the junction is
+trivial and $z=y$. The two channels give the diagrams of figure~\ref{fig:cgfib}.
+\begin{itemize}
+\item $W_+\to W_-$, with $\mu=(\mathbf 1,\mathbf 1)$, $\lambda=(\tau,\tau)$ and $z=y=\mathbf 1$. The lines of
+the source are trivial, so the crossing and the vertices are trivial, and the diagram closes the cup of
+the charge with the cap of the target into a loop,
+\begin{equation}
+  \label{eq:cgloop}
+  C^{(\tau,\tau)}_{W_+\to W_-}=\frac{\cap}{\sqrt\phigold}\circ\frac{\cup}{\sqrt\phigold}
+  =\frac{d_\tau}{\phigold}=1 .
+\end{equation}
+\item $W_2\to W_3$, with $\mu=(\tau,\mathbf 1)$, $\lambda=(\mathbf 1,\tau)$ and $z=y=\tau$. The leg
+$\bar b_1=\bar\tau$ of the cup crosses the source line $a_2=\tau$, the vertex $V^{\mathbf 1}_{\tau\tau}$ is a
+cap that joins the leg $a_1$ to the source line, and the leg $\bar b_1$ continues as the line
+$\bar b_3=\bar\tau$ of the target, whose component is $\mathbf 1_\tau$. The result is a single line with
+one curl, which contributes the topological spin of $\tau$,
+\begin{equation}
+  \label{eq:cgcurl}
+  C^{(\tau,\tau)}_{W_2\to W_3}\,\mathbf 1_\tau
+  =\frac{1}{\sqrt\phigold}\,(\cap\otimes\mathbf 1_{\bar\tau})\circ(\mathbf 1_\tau\otimes c^{\pm1}_{\bar\tau\tau})
+  \circ(\cup\otimes\mathbf 1_\tau)=\frac{e^{\pm4\pi i/5}}{\sqrt\phigold}\,\mathbf 1_\tau .
+\end{equation}
+The orientation of the crossing sets the sign of the phase. In eq.~\eqref{eq:CGFR} the
+line $\bar b_2$ is trivial, so $u=w$, and with $R^{\tau\tau}_{\mathbf 1}=e^{-4\pi i/5}$ and
+$R^{\tau\tau}_\tau=e^{3\pi i/5}$ the sum is
+$\sum_w|[F^{\tau\tau\tau}_\tau]_{\mathbf 1w}|^2R^{\tau\tau}_w
+=\phigold^{-2}e^{-4\pi i/5}+\phigold^{-1}e^{3\pi i/5}=e^{4\pi i/5}/\phigold$, which with the prefactor
+$\sqrt\phigold$ is eq.~\eqref{eq:cgcurl}.
+\end{itemize}
+The ratio of the squared moduli is $\phigold$, which the lattice ratio of section~\Lref{sec:we} of the
+Letter approaches, $1.6193$ at $L=20$. With orthonormal coupled states the second coefficient would be divided by
+$(d_\nu d_\mu/d_\lambda)^{1/4}=\sqrt\phigold$ and the first left unchanged, and the ratio would be
+$\phigold^2$. In the same way $|C^{(\tau,\tau)}_{W_-\to W_-}|=|C^{(\tau,\tau)}_{W_-\to W_+}|=1$.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[thick, line cap=round, scale=0.92,
+  lab/.style={font=\small}, val/.style={font=\normalsize}, vtx/.style={circle, fill, inner sep=1.1pt},
+  idline/.style={densely dashed, thin}]
+  \begin{scope}[shift={(0,0)},
+    zb/.style={idline}, xl/.style={idline}, yl/.style={idline}, aone/.style={}, bone/.style={},
+    atwo/.style={idline}, btwo/.style={idline}, athree/.style={}, bthree/.style={}, zt/.style={idline}]
+    \cgbands
+    \cgskeleton
+    \node[lab, anchor=west] at (1.5,2.2) {(a) $W_+\to W_-$};
+    \node[lab, above] at (4.75,1.45) {$\tau$};
+    \node[lab, above] at (7.95,0.45) {$\bar\tau$};   \node[lab, below] at (4.75,-0.45) {$\bar\tau$};
+    \node[lab, above] at (2.7,0.36) {$\tau$};        \node[lab, below] at (2.7,-0.36) {$\bar\tau$};
+    \node[lab, above right] at (9.3,1.0) {$\cup/\sqrt\phigold$};
+    \node[lab, above left] at (2.15,0.05) {$\cap/\sqrt\phigold$};
+    \node[val, anchor=west] at (11.4,0) {$=\dfrac{d_\tau}{\phigold}=1$};
+  \end{scope}
+  \begin{scope}[shift={(0,-4.7)},
+    zb/.style={}, xl/.style={idline}, yl/.style={}, aone/.style={}, bone/.style={},
+    atwo/.style={}, btwo/.style={idline}, athree/.style={idline}, bthree/.style={}, zt/.style={}]
+    \cgbands
+    \cgskeleton
+    \node[lab, anchor=west] at (1.5,2.2) {(b) $W_2\to W_3$};
+    \node[lab, above] at (10.95,0) {$\tau$};         \node[lab, below] at (1.65,0) {$\tau$};
+    \node[lab, below right] at (9.8,-0.47) {$\tau$};
+    \node[lab, above] at (4.75,1.45) {$\tau$};
+    \node[lab, above] at (7.95,0.45) {$\bar\tau$};   \node[lab, below] at (7.95,-0.45) {$\tau$};
+    \node[lab, above] at (4.75,0.45) {$\tau$};       \node[lab, below] at (4.75,-0.45) {$\bar\tau$};
+    \node[lab, below] at (2.7,-0.36) {$\bar\tau$};
+    \node[lab, above right] at (9.3,1.0) {$\cup/\sqrt\phigold$};
+    \node[lab, above left] at (3.8,1.0) {$\cap$};
+    \node[val, anchor=west] at (11.4,0) {$=\dfrac{e^{\pm4\pi i/5}}{\sqrt\phigold}\,\mathbf 1_\tau$};
+    \cgbandlabels
+  \end{scope}
+\end{tikzpicture}
+\caption{The CG coefficients of the two $(\tau,\tau)$ strings, drawn in the four blocks of
+figure~\Lref{fig:cggeneral} of the Letter: the bra, the vertices, the half-braiding and the ket. Solid
+lines carry $\tau$, with a bar on the lines of $\overline\Fib$, and dashed lines are trivial. Unlabeled
+vertices are identities. The charge $\nu=(\tau,\tau)$ acts with its component in $\mathcal H_{\mathbf 1}$,
+so its line $x$ is trivial and its component $e_{\bi}$ is the normalized cup. (a)~$W_+\to W_-$, with
+$\mu=(\mathbf 1,\mathbf 1)$ and $\lambda=(\tau,\tau)$. The solid lines close into a loop of value $d_\tau$,
+and the cup and the cap each carry a factor $1/\sqrt\phigold$, eq.~\eqref{eq:cgloop}. (b)~$W_2\to W_3$, with
+$\mu=(\tau,\mathbf 1)$ and $\lambda=(\mathbf 1,\tau)$. The vertex $V^{\mathbf 1}_{\tau\tau}$ is a cap, and the
+solid line runs from $z=\tau$ to $z=\tau$ with one curl, the topological spin of $\tau$,
+eq.~\eqref{eq:cgcurl}.}
+\label{fig:cgfib}
+\end{figure}
+
+\paragraph{The diagonal term.} To isolate the charged part of the open string $O(\ell)$ we compare
+$W_-$ and $W_1$, the two components of $(\tau,\tau)$. We take the same $\ell$ links away from the seam
+in both chains, with equal weights at each end, and write $\langle O\rangle_a=\Tr_{W_a}O/D_a$.
+The intertwiner identifies the matrix elements of the neutral part in the two sectors. If the
+$(\tau,\tau)$ part has average $A_-$ in $W_-$, its average in $W_1$ is $[F]_{\tau\tau}A_-=-A_-/\phigold$
+by the ratio of the two CG coefficients. Thus the difference in eq.~(\Lref{eq:diagwrap}) of the Letter is
+\[
+  \langle O\rangle_- - \langle O\rangle_1
+  = (1+\phigold^{-1})A_- = \phigold A_-
+  = c_\ell\,\phigold^{-2(L-\ell)} .
+\]
+We compute the traces with $P_-=(\phigold\,\mathbf 1-\Wt)/\sqrt{5}$ and
+$P_1=(\Ttw^L+\Ttw^{-L}+\phigold\,\mathbf 1)/(2+\phigold)$, since $\Ttw^L$ has eigenvalues
+$1,e^{\pm4\pi i/5}$ in the three twisted sectors. For example, at $\ell=8$ we find
+$c_\ell=0.379379$ at $L=10$ and $0.379388$ at $L=16$. By eq.~(\Lref{eq:clasymp}) of the Letter,
+$(-1)^\ell c_\ell$ tends to $\phigold^{-2}$ at large $\ell$.
+
+The two periodic sectors $W_-$ and $W_+$ belong to different anyons, so their neutral averages
+can differ. The charged part has zero average in $W_+$ by the fusion rule
+$(\tau,\tau)\otimes(\mathbf 1,\mathbf 1)=(\tau,\tau)$. Writing $O_{\rm n}$ for the neutral part, we have
+\[
+  \langle O\rangle_- - \langle O\rangle_+
+  = A_- + \langle O_{\rm n}\rangle_- - \langle O_{\rm n}\rangle_+ .
+\]
+Dividing the periodic difference by $(-1)^\ell\phigold^{-2(L-\ell)}$ gives $0.613501$, $0.613582$ and
+$0.613583$ at $\ell=8$ for $L=10,16,20$, respectively. At $L=20$ a fit of the rescaled difference
+to $a+b(-1)^\ell\phigold^{-2\ell}$ at $\ell=13,14$ gives $a=0.61803398$, consistent with $\phigold^{-1}$.
+By eq.~(\Lref{eq:diagwrap}), the charged part contributes $(-1)^\ell c_\ell/\phigold$, which tends
+to $\phigold^{-3}$. The neutral part therefore contributes $\phigold^{-1}-\phigold^{-3}=\phigold^{-2}$
+in the same limit.
+
+\paragraph{The fluctuation term.} The combination of
+eq.~(\Lref{eq:cgdiag}) of the Letter follows from the channel strengths
+\begin{equation}
+  \mathcal{I}_{--}=|f_{(\mathbf 1,\mathbf 1)}|^2
+  +\big|C^{(\tau,\tau)}_{W_-\to W_-}\big|^2\,|f_{(\tau,\tau)}|^2,
+  \qquad
+  \mathcal{I}_{++}=|f_{(\mathbf 1,\mathbf 1)}|^2,
+  \qquad
+  \mathcal{I}_{+-}=|f_{(\tau,\tau)}|^2,
+\end{equation}
+where we used $|C^{(\tau,\tau)}_{W_+\to W_-}|^2=1$ from eq.~\eqref{eq:cgloop}. The reduced functions
+cancel in the ratio. Within the diagonal blocks the variance ratio of the string is $2.09$ and $2.06$ in $W_+$ and
+$W_-$ at $L=22$, in addition to the values at $L=24$ quoted in the Letter.
+
+\FloatBarrier
+
+\section{Anyon chain calculations}
+\label{app:calculations}
+
+This section collects the three lattice calculations the preceding sections rely on: the doublet intertwiner (section~\ref{app:intertwiner}), the monodromy matrix that assigns anyon charges to string endpoints (section~\ref{app:cmatrix}), and the chirality ratio (section~\ref{app:rkin}).
+
+{%
+\subsection{The doublet intertwiner}
+\label{app:intertwiner}
+
+The intertwiner $E_{21}$ is the partial isometry of eq.~(\Lref{eq:intertwinerprops}) of the Letter.
+We construct the translation-covariant one, $\Ttw E_{21}=E_{21}T$, with $T$ the translation of the
+periodic chain in the direction of the $T_{\rm cyc}$ of $\Ttw$, which is the intertwiner not composed
+with the lattice reflection.
+
+\paragraph{The intertwiner on the lattice.} $E_{21}$ is an explicit element of
+the symmetry algebra:
+\begin{equation}
+  \label{eq:e21network}
+  E_{21}\;=\;\frac{1}{c}\,\frac{1}{5L}\sum_{n=0}^{5L-1}
+  \Ttw^{\,n}\,\mathcal D(w)\,\mathcal S\,T^{-n}\;P_-,
+  \qquad
+  c^{2}=\frac{4}{\sqrt5}\bigl(1-2\phigold^{-3/2}\bigr).
+\end{equation}
+Here
+\begin{equation}
+  \label{eq:Sstring}
+  \mathcal S_{\{y\},\{x\}} \;=\; \prod_{i=1}^{L-1}
+  \big[F^{\,\tau\,x_{i-1}\,\tau}_{\;y_i}\big]_{y_{i-1}\,x_i}.
+\end{equation}
+This is the wrapped line eq.~(\Lref{eq:Wexplicit}) of the Letter without its final factor, or the open
+string of section~\ref{strings} run over the whole ring, with both ends at
+the seam.
+$\mathcal D(w)=\sum_\alpha w_\alpha \mathcal D_\alpha$ is the defect-creation family of
+section~\ref{strings} with the fixed dressing
+\begin{equation}
+  \label{eq:e21dressing}
+  \begin{aligned}
+  w_{(\mathbf 1\tau\tau)}&=1, &
+  w_{(\tau\tau\mathbf 1)}&=\bigl(3-\phigold^{-1}-2\phigold^{-1/2}\bigr)R_{\mathbf 1}^{2},\\
+  w_{(\tau\tau\tau)}&=\bigl(2\phigold^{1/2}-\phigold^{-1/2}-2\phigold^{-1}\bigr)R_{\mathbf 1}^{2}, &
+  w_{(\tau\mathbf 1\tau)}&=\bigl(2\phigold^{-3/2}-\phigold^{-2}\bigr)\bar R_{\mathbf 1},
+  \end{aligned}
+\end{equation}
+labeled by the junction $\alpha=(x_{L-1},y_0,x_0)$. 
+\paragraph{Checks.} By construction \eqref{eq:e21network} is translation
+covariant, $\Ttw E_{21}=E_{21}T$, the orbit sum running over the full
+period $5L$ of $\Ttw$. Its range lies in $W_1$ and its source in $W_-$: the
+orbit sum is the topological-spin-zero grading of eq.~(\Lref{eq:twstring}) of the Letter, and
+$P_-$ fixes the source.
+
+Away from the seam the string is transparent: for every interior site and any
+dressing the Hamiltonian density pulls through exactly,
+$\Pi^{(1),{\rm tw}}_{i+1}\mathcal D_\alpha \mathcal S=\mathcal D_\alpha \mathcal S\,\Pi^{(1),{\rm untw}}_i$. The commutator of
+\eqref{eq:e21network} with $H(\lambda)$ therefore receives contributions only
+from the three densities straddling the seam, and the intertwining relation of
+eq.~(\Lref{eq:intertwinerprops}) of the Letter becomes a finite linear condition on the dressing.
+Eq.~\eqref{eq:e21dressing} is its unique solution.
+
+The seam condition propagates in $L$ through the two-eigenvalue transfer
+structure of section~\ref{app:cmatrix}, so the intertwining holds at every
+$L$. Schur's lemma on the irreducible blocks of the Hamiltonian family supplies
+the partial isometry, the first two relations of eq.~(\Lref{eq:intertwinerprops}) of the Letter.
+
+Numerically, with the dressing \eqref{eq:e21dressing} inserted no parameter is
+adjustable. At $L=6$--$12$ the relations eq.~(\Lref{eq:intertwinerprops}) of the Letter hold to
+$2\times10^{-10}$ or better, and to $10^{-14}$ up to $L=8$. The same $E_{21}$ intertwines $H(\lambda)$ at each of
+$\lambda=0,\,0.8,\,1.25$, hence at every $\lambda$ by linearity.
+The last relation of eq.~(\Lref{eq:intertwinerprops}) of the Letter holds for the neutral operators $\Oeps$, $\Oc$ and $\Oj$.
+
+}
+
+\subsection{Construction of the monodromy matrix \texorpdfstring{$Q$}{Q}}
+\label{app:cmatrix}
+
+The monodromy $Q$ of eq.~(\Lref{eq:Cmatrix}) of the Letter is evaluated by carrying one string endpoint
+once around the ring, using the braided translation
+$\Ttw$. Acting on a basic
+junction with source $W_+$ it returns a
+linear combination of the four basic junctions,
+$\Ttw^{L}\,\mathcal D_\beta\,P_+ = \sum_\alpha Q_{\alpha\beta}\,\mathcal D_\alpha\,P_+$, defining the matrix
+$Q$. Here $P_+=(\Wt+\phigold^{-1})/\sqrt5$ is the projector onto $W_+$. This sector carries the trivial
+anyon, so the final sector is the charge of the endpoint, and $\Ttw^{L}$ reads its spin. The relation does
+not hold on $W_-$, where the final sector is a fusion channel of the endpoint charge with $(\tau,\tau)$.
+
+Each translation step is calculated as follows. Each step includes a braiding move that is expressed as the matrix $\check R$ in the computational basis. This induces a rotation on the basic junctions and correspondingly the end-point dressings. In the overlap
+computed below, the step acts on the pair of links facing each other across
+the wrapped line, one from each chain. The wrapped line is the $\Wt$ term of $P_+$. The pair $(\mathbf 1,\mathbf 1)$ is excluded, since the upper link lies in the fusion of the lower with the line's $\tau$. On the
+admissible pairs
+$(\mathbf 1,\tau),(\tau,\mathbf 1),(\tau,\tau)$ the step is the $3\times3$ matrix\footnote{Of the four junction types, the two $\tau\to\tau$ junctions differ only in the value of the neighboring link, which is irrelevant for $B$.},
+
+\begin{equation}
+  \label{eq:Bmatrix}
+  B\;=\;
+  \begin{pmatrix}
+    0 & R_{\mathbf 1}/\phigold & R_\tau/\phigold^{1/2}\\[3pt]
+    \overline{R_{\mathbf 1}}/\phigold & 0 & \overline{R_\tau}/\phigold^{1/2}\\[3pt]
+    \overline{R_\tau}/\phigold^{1/2} & R_\tau/\phigold^{1/2} & \phigold^{-2}
+  \end{pmatrix}.
+\end{equation}
+$B$ is Hermitian and decomposes as a sum of projectors,
+\begin{equation}
+  \label{eq:vphi}
+  B \;=\; \phigold\,P_\phigold\;-\;\phigold^{-1}\bigl(\mathbf 1-P_\phigold\bigr),
+  \qquad
+  P_\phigold=\frac{v_\phigold\,v_\phigold^{\dagger}}{\sqrt5},
+  \qquad
+  v_\phigold=\phigold^{-1/2}\bigl(R_\tau,\ \overline{R_\tau},\ \phigold^{1/2}\bigr),
+\end{equation}
+with $v_\phigold^\dagger v_\phigold=(2+\phigold)/\phigold=\sqrt5$ and the eigenvalue
+$-\phigold^{-1}$ doubly degenerate. Therefore, 
+
+\begin{equation}
+  B^{L-1}\;=\;\phigold^{\,L-1}\,P_\phigold\;+\;\bigl(-\phigold^{-1}\bigr)^{L-1}\bigl(\mathbf 1-P_\phigold\bigr).
+\end{equation}
+
+We now want to calculate the overlap of the transported end-point junction with the initial one. It is useful to work in terms of normalized junctions $\hat{\mathcal D}_\alpha = \mathcal D_\alpha/\sqrt{d_{x^\alpha_0}\,d_{x^\alpha_{L-1}}}$, each
+basic junction weighted by the quantum dimensions of its endpoint links.
+In the
+Hilbert--Schmidt inner product on $W_+$, ${\rm Tr}\bigl(X^\dagger Y\,P_+\bigr)$,
+distinct junctions are orthogonal and have equal norms,
+\begin{equation}
+  \label{eq:junctionnorm}
+  {\rm Tr}\bigl(\hat{\mathcal D}_\beta^\dagger\,\hat{\mathcal D}_\alpha\,P_+\bigr)
+  \;=\;\delta_{\alpha\beta}\,\frac{F_{L-1}}{\sqrt5\,\phigold^{2}},
+\end{equation}
+with $d=(1,\phigold)$ the quantum dimensions of the link labels $(\mathbf 1,\tau)$ and the Fibonacci number
+$F_{L-1}$ the dimension of $W_+$.
+The transport rotates the basic junctions within their four-dimensional
+span on $W_+$,
+$\Ttw^{L}\hat{\mathcal D}_\beta\,P_+=\sum_\alpha \hat Q_{\alpha\beta}\hat{\mathcal D}_\alpha\,P_+$.
+Since the normalized junctions are orthogonal the coefficients are read
+off by contraction,
+\begin{equation}
+\hat Q_{\alpha\beta}
+= {\rm Tr}\bigl(\hat{\mathcal D}_\alpha^\dagger\,\Ttw^{L}\hat{\mathcal D}_\beta\,P_+\bigr)/
+  {\rm Tr}\bigl(\hat{\mathcal D}_\alpha^\dagger\,\hat{\mathcal D}_\alpha\,P_+\bigr).
+  \end{equation}
+Evaluating the ratio to machine precision for $L=3$--$40$ gives an
+$L$-independent answer. Given this, it must be equal to its asymptotic value as $L\rightarrow \infty$. This gives a simple structure: the factor $B^{L-1}$ collapses onto the rank-one
+projector $P_\phigold$, and the identity term of $P_+$ drops out of the numerator, where it is of relative
+order $\phigold^{-2L}$.
+
+
+The only amplitudes left to evaluate are local at the junction site: the
+weight $F$ of the wrapped line and the single crossing $\check R$, where the dragged
+endpoint passes its own tail (figure~\ref{fig:capmonodromy}).
+Labeling each junction $\alpha$
+by its links $(x^\alpha_{L-1},y^\alpha_0,x^\alpha_0)$, the monodromy in the
+normalized junction basis takes the closed form
+\begin{equation}
+  \label{eq:Cclosed}
+  \hat Q_{\alpha\beta}\;=\;\sqrt5\,\phigold^{2}\;
+  \frac{\mathcal A_{\alpha\beta}\,\bigl[P_\phigold\bigr]_{s_0\,s_{L-1}}}
+       {\sqrt{d_{x^\alpha_0}\,d_{x^\alpha_{L-1}}\,d_{x^\beta_0}\,d_{x^\beta_{L-1}}}},
+  \qquad s_0=(x^\beta_0,x^\alpha_0),\quad s_{L-1}=(x^\beta_{L-1},x^\alpha_{L-1}),
+\end{equation}
+where $\mathcal A_{\alpha\beta}$ is the single junction amplitude
+
+\begin{equation}
+  \label{eq:Eamp}
+  \mathcal A_{\alpha\beta}\;=\;\check R\bigl[y^\alpha_0,\,x^\beta_0;\;y^\beta_0,\,x^\alpha_0\bigr]\;
+  F\bigl[(x^\beta_{L-1},x^\alpha_{L-1})\to(x^\beta_0,x^\alpha_0)\bigr],
+\end{equation}
+with $\check R$ the computational-basis form of
+$R^{\tau\tau}$,  expressing the crossing of the endpoint
+line past its reattaching tail. Finally, the factor $F$ is the
+local tensor $\bigl[F^{\,x\,\tau\tau}_{\;y}\bigr]_{x'y'}$ of the wrapped line evaluated at the junction site. The support of the
+junction amplitude is
+\begin{equation}
+  \mathcal A_{\alpha\beta}\;\neq\;0
+  \quad\Longleftrightarrow\quad
+  x^\alpha_{L-1}=y^\beta_0
+  \quad\text{and}\quad
+  (x^\beta_0,x^\alpha_0)\neq(\mathbf 1,\mathbf 1),
+\end{equation}
+leading to the seven zeros and nine nonzero entries. Transforming back to the bare junction basis,
+$Q_{\alpha\beta}=\hat Q_{\alpha\beta}\,
+\sqrt{d_{x^\beta_0}\,d_{x^\beta_{L-1}}/\bigl(d_{x^\alpha_0}\,d_{x^\alpha_{L-1}}\bigr)}$,
+reproduces eq.~(\Lref{eq:Cmatrix}) of the Letter.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.9, thick, baseline]
+  \node[left] at (-0.6,0) {$\cdots$};
+  \draw (-0.3,0) -- (6.7,0);
+  \node[right] at (6.9,0) {$\cdots$};
+  \node[left, font=\small] at (-1.2,0) {$\Ttw^{L}\hat{\mathcal D}_\beta\,P_+$};
+  \node[blue!70!black] at (1.8,0.52) {$\cdots$};
+  \draw[very thick, blue!70!black] (2.1,0.52) .. controls (2.7,0.52) and (3.1,0.5) .. (3.42,0.49)
+      .. controls (3.65,0.47) and (3.78,0.4) .. (3.8,0.28);
+  \fill[blue!70!black] (3.8,0.28) circle (0.055);
+  \draw[white, line width=4.5pt] (3.35,0.37) -- (3.6,0.58);
+  \draw[very thick, blue!70!black] (3.2,0) .. controls (3.32,0.33) and (3.5,0.55) .. (3.75,0.68)
+      .. controls (4.05,0.8) and (4.3,0.85) .. (4.55,0.87);
+  \node[blue!70!black] at (4.85,0.9) {$\cdots$};
+  \fill (3.2,0) circle (0.05);
+  \node[font=\small] at (2.85,0.16) {$F$};
+  \node[font=\small] at (3.35,0.75) {$\check R$};
+  \draw[gray, very thin] (3.39,0.67) -- (3.47,0.53);
+  \node[font=\scriptsize, blue!70!black, right] at (3.87,0.24) {endpoint};
+  \node[font=\scriptsize, blue!70!black] at (4.3,0.65) {tail};
+  \node[below] at (2.2,-0.03) {$x^\beta_{L-1}$};
+  \node[below] at (3.8,-0.03) {$y^\beta_0$};
+  \node[below] at (6.2,-0.03) {$x^\beta_0$};
+  \node[left] at (-0.6,2.4) {$\cdots$};
+  \draw (-0.3,2.4) -- (6.7,2.4);
+  \node[right] at (6.9,2.4) {$\cdots$};
+  \node[left, font=\small] at (-1.2,2.4) {$\hat{\mathcal D}_\alpha^\dagger$};
+  \draw[very thick, blue!70!black] (3.2,2.4) -- (3.2,1.8);
+  \fill (3.2,2.4) circle (0.05);
+  \fill[blue!70!black] (3.2,1.8) circle (0.055);
+  \node[above] at (2.2,2.43) {$x^\alpha_{L-1}$};
+  \node[above] at (3.8,2.43) {$y^\alpha_0$};
+  \node[above] at (6.2,2.43) {$x^\alpha_0$};
+  \foreach \i in {1.2,5.6} { \draw (\i,0) -- (\i,0.8); \draw (\i,2.4) -- (\i,1.6);
+    \draw[densely dotted, gray] (\i,0.8) -- (\i,1.6);
+    \node[font=\small] at (\i+0.24,1.2) {$\tau$}; }
+\end{tikzpicture}
+\caption{The endpoint monodromy as the sandwich
+${\rm Tr}\bigl(\hat{\mathcal D}_\alpha^\dagger\,\Ttw^{L}\hat{\mathcal D}_\beta\,P_+\bigr)$ extracting
+$\hat Q_{\alpha\beta}$, drawn near the junction site. The
+transported source junction $\beta$, eq.~(\Lref{eq:seaminsert}) of the Letter, is drawn
+below. The bulk of
+the ring, where the transported line passes under every physical anyon and the $\Wt$ line of $P_+$ closes the
+trace, is already contracted into $B^{L-1}$ of
+eq.~\eqref{eq:Bmatrix} and is not drawn. The line (blue) enters and leaves
+the frame through it. At the junction site we have the fusion weight $F$ and the single self-crossing $\check R$ used in the text. This is compared to the original junction, drawn above.}
+\label{fig:capmonodromy}
+\end{figure}
+
+
+\subsection{The chirality ratio for a general dressing}
+\label{app:rkin}
+
+Section~\Lref{sec:we} of the Letter derives the chirality ratio of the equal-weight defect-creation
+operator from the rank-one decomposition, eq.~(\Lref{eq:rankone}) of the Letter, and the graded
+overlaps, eq.~(\Lref{eq:rkingeneral}) of the Letter. By the ansatz \eqref{eq:chargedansatz} the strength
+of each chiral channel is the single term $|c_s(\zeta)|^{2}\,|C^{\nu}|^{2}\,|f_\nu(\omega)|^{2}$, and
+the pairing of the sectors of the two conjugate charges
+(section~\Lref{sec:fib:chaos} of the Letter) makes their entropies, spectral functions and
+Clebsch--Gordan magnitudes equal, so that $\mathcal X(\zeta)=|c_2(\zeta)|^2/|c_3(\zeta)|^2$ for every dressing
+$\zeta$. In the graded overlaps the grading and the phase unit are fixed by the category, and the three amplitudes $I_k$ by the operator. The ratio is one only for a dressing that populates a single class,
+and any real dressing that populates two classes measures the braiding phases. For the equal-weight
+operator $I_0=1$, $I_1=0$ and $I_2=\phigold^{-1/2}$, and the chirality of $\Ttw$ (footnote~\Lref{fn:chirality}
+of the Letter) fixes which channel acquires the phase. The value of $\mathcal X$ depends on the operator,
+while $\mathcal X\neq1$ is an interference effect.
+
+We find that the two canonically normalized operators have equal Frobenius norm,
+$\|X_2\|_F=\|X_3\|_F$, as the antiunitary pairing of the two channels suggests. Eq.~(\Lref{eq:rankone}) of the Letter
+then fixes the ratio of the full channel weights, summed over all pairs of states, for any dressing:
+\begin{equation}
+  \label{eq:rkinexact}
+  \frac{\|\mathcal D_2(\zeta)\,P_+\|_F^{2}}{\|\mathcal D_3(\zeta)\,P_+\|_F^{2}}
+  \;=\;\frac{|c_2(\zeta)|^{2}}{|c_3(\zeta)|^{2}}.
+\end{equation}
+In exact diagonalization at $L=8$, $10$ and $12$ this holds to twelve digits for the equal-weight
+operator and for five random complex dressings.
+
+
+\FloatBarrier
+
+\section{Outlook}
+\label{sec:outlook}
+
+Several directions seem worth pursuing.
+
+\paragraph{A categorical kinematics.} The charged operators of section~\ref{sec:string} suggest a
+derived categorical kinematics: a junction calculus, in the style of the monodromy contraction of
+section~\ref{app:cmatrix} and the lasso of section~\ref{app:intertwiner}, from which every
+sector-to-sector constant of section~\ref{sec:we}, the cross-Hilbert ratio consistent with $\phigold$
+included, would follow in closed form from the $F$- and $R$-symbols. The construction uses nothing
+of Fibonacci beyond its fusion data, so it applies to the charged ETH of an arbitrary fusion
+category. For higher-form symmetries the charged operators are the ones whose ETH is modified
+\cite{Fukushima}. In the Fibonacci chain the modification is milder. The diagonal term survives only
+in the fluctuations, and only operators that mix tube charges have the partially polarized matrix elements of
+section~\ref{sec:hoyt}.
+
+
+\paragraph{Categorical ETH in conformal field theory.} The companion paper \cite{CuiJensenPalRozali}
+extends categorical RMT to primary states at fixed spin in two-dimensional conformal field theories.
+The ansatz \eqref{eq:wecharged} has the same extension, to matrix elements of primary operators
+between twisted sectors, with the ETH of conformal field theories \cite{LashkariETH} as the
+starting point for an ordinary symmetry.
+
+\paragraph{Dynamics.} Matrix elements feed real-time physics through the
+single-eigenstate fluctuation--dissipation relation
+\cite{Srednicki99,DAlessio,Schonle}, checked directly for the Fibonacci chain
+in section~\ref{sec:operators}.
+The project this opens is transport. The intertwined sectors already force
+identical relaxation in two distinct Hilbert spaces. A finite categorical
+symmetry, unlike a continuous one, has no local conserved density, so it provides no hydrodynamic mode,
+and we find none. In all three chains the infinite-temperature autocorrelation functions of charged
+operators, computed by typicality, decay to the noise floor with no tail or plateau. The only slow neutral
+mode we see is the zero-momentum current $\Oj$ of the Fibonacci chain. Among the couplings we scanned it
+relaxes fastest at $\lambda=1.25$, and it freezes toward $\lambda=0$, where it is conserved, and toward a
+second special point at $\lambda=2$, so we attribute it to the nearby integrable structure. A weak tail of
+two invariant observables of the $S_3$ chain, about one percent of the initial value at $t=15$ and not
+carried by the energy, remains unexplained. At the sizes we reach the energy spreads over the whole chain
+before a diffusive window opens, so these statements concern slow modes beyond the energy, not its
+hydrodynamics. The slow modes of the non-abelian ETH \cite{Murthy} come instead from the conserved
+densities of a continuous symmetry.
+The low-$\omega$/Thouless regime \cite{Dymarsky,Richter,Ceven:2026frequencies}, where the window
+statistics of every ETH study are weakest, is where such structure would first show. What a continuous non-invertible symmetry does to
+late-time transport is, to our knowledge, open.
+
+\paragraph{Full ETH.} The modern completion of eq.~(\Lref{eq:eth}) of the Letter packages the
+higher moments of matrix elements into free cumulants
+\cite{Pappalardi,PappalardiProsen}. The tube-algebra setting adds a constraint
+worth exploring: the tube algebra forces the free cumulants that mix the components of one
+representation to coincide with the single-component ones, a fusion-category input to the
+free-probability structure that ties matrix elements across different Hilbert spaces.
+
+These directions share one question, how a fusion-category symmetry constrains the matrix elements
+of a chaotic system beyond its spectrum. The three chains studied here are worked examples of it,
+and the strip and tube algebras now being developed in the continuum
+\cite{CordovaHolfesterOhmori,ChoiRayhaunZheng} give the question its field-theory formulation.
+
+\FloatBarrier
+
+\section{Reproduction}
+\label{sec:reproduction}
+
+The code and data that produce every figure and table are in the repository \cite{CategoricalETHNote}. Each data figure and each table of numerical results in this note has a script in \texttt{code/figure-reproduction/}, whose \texttt{README.md} lists the inputs and the data archive each script needs. The numerical statements that are not figures or tables are rechecked by the scripts in \texttt{code/checks/}, and \texttt{verify.sh} reruns both sets and compares them with the saved outputs. Table~\ref{tab:repro} lists the figures and tables of this note and the scripts that produce them. The
+figures and tables of the Letter are reproduced by the scripts listed in the repository.
+
+\begin{longtable}{ll}
+\caption{Figures and tables of this note and the scripts of \texttt{code/figure-reproduction/} that produce them.\label{tab:repro}}\\
+\hline\hline
+figure or table & script \\
+\hline
+\endfirsthead
+\hline\hline
+figure or table & script \\
+\hline
+\endhead
+\hline\hline
+\endfoot
+figure~\ref{fig:naive} & \texttt{fig\_typeIII\_naive\_frame.py} \\
+table~\ref{tab:s3r} & \texttt{tab\_s3\_r.py} \\
+figure~\ref{fig:s3diag} & \texttt{fig\_s3\_diag.py} \\
+table~\ref{tab:s3diag} & \texttt{tab\_s3\_diag.py} \\
+table~\ref{tab:s3sigmad} & \texttt{tab\_s3\_sigmad.py} \\
+table~\ref{tab:s3rare} & \texttt{tab\_s3\_rare.py} \\
+table~\ref{tab:s3exponent} & \texttt{tab\_s3\_exponent.py} \\
+figure~\ref{fig:s3spectral} & \texttt{fig\_s3\_spectral.py} \\
+table~\ref{tab:s3gamma} & \texttt{tab\_s3\_gamma\_neutral.py} \\
+table~\ref{tab:s3charged} & \texttt{tab\_s3\_charged.py} \\
+figure~\ref{fig:s3chargedomega} & \texttt{fig\_s3\_charged\_omega.py} \\
+table~\ref{tab:s3chargeddiag} & \texttt{tab\_s3\_chargeddiag.py} \\
+table~\ref{tab:s3disorder} & \texttt{tab\_s3\_disorder.py} \\
+figure~\ref{fig:sectorstats} & \texttt{fig\_sectorstats.py} \\
+figure~\ref{fig:sff} & \texttt{fig\_sff.py} \\
+table~\ref{tab:fs} & \texttt{tab\_fs.py} \\
+table~\ref{tab:sweep} & \texttt{tab\_sweep.py} \\
+figure~\ref{fig:diag} & \texttt{fig\_diag.py} \\
+figure~\ref{fig:fluct} & \texttt{fig\_fluct.py} \\
+figure~\ref{fig:sectors} & \texttt{fig\_sectors.py} \\
+figure~\ref{fig:wrapping} & \texttt{fig\_wrapping.py} \\
+figure~\ref{fig:offdiag} & \texttt{fig\_offdiag.py} \\
+figure~\ref{fig:string} & \texttt{fig\_string.py} \\
+\end{longtable}
+
+\bibliographystyle{unsrt}
+\bibliography{../../paper/categorical_eth}
+
+\end{document}

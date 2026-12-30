@@ -1,0 +1,14 @@
+L=10 ell=7 scaled differences W- minus W1 -0.388704302 W- minus W+ -0.629596542
+L=10 ell=8 scaled differences W- minus W1 0.379378885 W- minus W+ 0.613501435
+L=12 ell=7 scaled differences W- minus W1 -0.388712685 W- minus W+ -0.629667676
+L=12 ell=8 scaled differences W- minus W1 0.379387067 W- minus W+ 0.613570694
+L=12 ell=10 scaled differences W- minus W1 0.381588546 W- minus W+ 0.617372729
+L=14 ell=7 scaled differences W- minus W1 -0.388713908 W- minus W+ -0.629678056
+L=14 ell=8 scaled differences W- minus W1 0.379388260 W- minus W+ 0.613580801
+L=14 ell=10 scaled differences W- minus W1 0.381589747 W- minus W+ 0.617382900
+L=14 ell=12 scaled differences W- minus W1 0.381910940 W- minus W+ 0.617937513
+L=16 ell=7 scaled differences W- minus W1 -0.388714086 W- minus W+ -0.629679570
+L=16 ell=8 scaled differences W- minus W1 0.379388435 W- minus W+ 0.613582275
+L=16 ell=10 scaled differences W- minus W1 0.381589922 W- minus W+ 0.617384384
+L=16 ell=12 scaled differences W- minus W1 0.381911115 W- minus W+ 0.617938998
+Even-length limits in (S53) and the next paragraph: 0.381966011 and 0.618033989

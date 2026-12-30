@@ -1,0 +1,19 @@
+PASS  1a theta_b numerical (U(x) on tp tm c1 cxi cxi2), T_x^L = U(x) (L=5,6,7)  dev 8.1e-16 ; tp theta=(1+0j) q*L=-0.0000; tm theta=(-1+0j) q*L=-3.1416; c1 theta=(1-0j) q*L=-0.0000; cxi theta=(-0.5+0.866025j) q*L=-2.0944; cxi2 theta=(-0.5-0.866025j) q*L=+2.0944
+PASS  1b exact covariance identity and projected covariance P_b T_x D(q_b) T_e^-1 = e^{-iq_b} P_b D (L=5,6,7)  identity dev 1.1e-16, projected dev 7.8e-17
+PASS  1e negative control: wrong q (e^{iqL} theta_b != 1) breaks projected covariance (L=5,6,7)  min violation 9.52e-02
+PASS  1c momentum transfer: (a,k) -> (b, k-q_b) only, leakage to all other momenta (L=5,6,7)  max leakage norm 9.2e-15 (largest allowed block norm 2.99; rule k'=k-q_b, i.e. tm: n'=n, cxi: n'=n, cxi2: n'=n-1)
+PASS  1d U(g) D[o] U(g)^dag = D[g o g^-1], g in centralizer of x (I_T,I_C even; I_T A odd; I_C Z^dag -> xi^m) (L=5,6,7)  dev 1.6e-16
+   (1s)
+PASS  2 selection rules: forbidden channels vanish, expected channels nonzero for every momentum (L=6,7)  forbidden max 1.0e-14, expected min block norm 1.66e+00, mismatches [] | I_T: e1>tp,e2>tm,e2>tp,e2b>tm,e2b>tp,esgn>tm; I_T A: e1>tm,e2>tm,e2>tp,e2b>tm,e2b>tp,esgn>tp; I_C: e1>c1,e2>cxi,e2b>cxi2,esgn>c1; I_C Z^dag: e1>cxi,e2>cxi2,e2b>c1,esgn>cxi
+   (0s)
+PASS  3a completeness (library bases, all momenta, parity split): sum_blocks ||B_b^dag D(q_b) B_a||^2 = ||P_b D(q_b)||_F^2 (L=6)  dims ok True, rel err 3.5e-16 | IT>tp 121.33333 IT>tm 101.30768 ITA>tp 121.50000 ITA>tm 121.50000 IC>c1 40.50000 IC>cxi 40.50000 IC>cxi2 40.50000 ICZ>c1 40.50000 ICZ>cxi 40.50000 ICZ>cxi2 40.50000
+PASS  3b completeness through the production path (Sources/derived conjugate blocks, k'=k-q_b only) (L=6)  rel err 2.3e-16 over 10 (op,b)
+PASS  3c production path: forbidden max entry, nonzero channel list  forbidden max 4.0e-16; source checks {'herm': 1.8e-15, 'T_eig': 4.1e-16, 'UC_eig': 3e-16, 'T_eig_derived': 3.7e-16, 'eig_resid_derived': 2.3e-15, 'total_dim': 730.0}
+   (1s)
+PASS  4 dense unresolved eigenbases (no symmetry resolution) vs block statistics, all channels, full spectra  L=6: binned sum|M|^2 dev 2.2e-14, Frobenius dev 7.0e-16 (40 channels incl. forbidden); L=7: binned sum|M|^2 dev 9.9e-15, Frobenius dev 4.1e-16 (40 channels incl. forbidden)
+   (26s)
+PASS  5 conjugation relation (IC e2->cxi = conj of e2b->cxi2), derived-block checks (L=6)  binned s2 dev 1.9e-16, count dev 0, source check violations {}, target block checks max 6.1e-15
+   (0s)
+PASS  6 production path at L=5,7,8: completeness vs ||P_b D||^2, forbidden channels, derived-block checks  L=5 completeness 8.8e-16, forbidden 4.4e-16, block checks 2.3e-15; L=7 completeness 5.5e-16, forbidden 8.4e-16, block checks 5.3e-15; L=8 completeness 5.5e-16, forbidden 5.3e-16, block checks 3.0e-15
+   (3s)
+ALL PASS

@@ -1,0 +1,308 @@
+
+================ L = 12 ================
+  H sparse loop: 0.0s, raw nnz = 8952
+
+--- A0: bare insertion, graded class s against target sector (max |M| over all eigenstate pairs, all twisted blocks of the sector; source k != 0, L/2) ---
+ class s source -> target         status    max |M|    rms |M|
+       0     W+        W1        ALLOWED  3.474e-01  1.844e-02
+       0     W+        W2      forbidden  4.325e-16  4.654e-17
+       0     W+        W3      forbidden  8.782e-16  5.577e-17
+       0     W-        W1        ALLOWED  4.778e-01  1.488e-02
+       0     W-        W2      forbidden  4.182e-16  3.911e-17
+       0     W-        W3      forbidden  7.021e-16  4.504e-17
+       1     W+        W1      forbidden  1.883e-16  1.077e-17
+       1     W+        W2      forbidden  1.043e-16  7.792e-18
+       1     W+        W3      forbidden  3.710e-17  3.945e-18
+       1     W-        W1      forbidden  2.695e-16  9.396e-18
+       1     W-        W2      forbidden  1.911e-16  9.001e-18
+       1     W-        W3      forbidden  7.461e-17  5.485e-18
+       2     W+        W1      forbidden  2.834e-16  3.551e-17
+       2     W+        W2        ALLOWED  2.300e-01  1.523e-02
+       2     W+        W3      forbidden  4.453e-16  4.157e-17
+       2     W-        W1      forbidden  4.006e-16  3.585e-17
+       2     W-        W2        ALLOWED  3.430e-01  1.616e-02
+       2     W-        W3      forbidden  7.076e-16  4.195e-17
+       3     W+        W1      forbidden  2.012e-16  2.778e-17
+       3     W+        W2      forbidden  3.627e-16  3.267e-17
+       3     W+        W3        ALLOWED  1.824e-01  1.229e-02
+       3     W-        W1      forbidden  5.395e-16  3.838e-17
+       3     W-        W2      forbidden  4.623e-16  4.199e-17
+       3     W-        W3        ALLOWED  3.811e-01  1.704e-02
+       4     W+        W1      forbidden  1.973e-16  1.158e-17
+       4     W+        W2      forbidden  1.139e-16  9.760e-18
+       4     W+        W3      forbidden  1.785e-16  1.139e-17
+       4     W-        W1      forbidden  1.172e-16  9.888e-18
+       4     W-        W2      forbidden  1.448e-16  9.736e-18
+       4     W-        W3      forbidden  3.168e-16  1.435e-17
+  A0 summary: largest forbidden-channel element 8.78e-16; allowed channels max |M| range 1.82e-01 - 4.78e-01
+
+--- A1a: DUAL frame inv(FR)^dagger (the operators D_alpha that project the bare insertion on the caps); graded class matched to the target sector ---
+   nu (frame column) source -> target     fusion    max |M|    rms |M|
+   (tau,taubar) cap1     W+        W1    ALLOWED  2.133e-01  1.035e-02
+   (tau,taubar) cap1     W+        W2  forbidden  1.024e-16  1.098e-17
+   (tau,taubar) cap1     W+        W3  forbidden  9.192e-17  1.127e-17
+   (tau,taubar) cap1     W-        W1    ALLOWED  1.874e-01  5.276e-03
+   (tau,taubar) cap1     W-        W2    ALLOWED  1.519e-01  8.148e-03
+   (tau,taubar) cap1     W-        W3    ALLOWED  1.618e-01  8.342e-03
+   (tau,taubar) cap2     W+        W1    ALLOWED  2.598e-01  1.329e-02
+   (tau,taubar) cap2     W+        W2  forbidden  1.132e-16  1.137e-17
+   (tau,taubar) cap2     W+        W3  forbidden  1.002e-16  1.150e-17
+   (tau,taubar) cap2     W-        W1    ALLOWED  2.348e-01  6.596e-03
+   (tau,taubar) cap2     W-        W2    ALLOWED  2.724e-01  1.026e-02
+   (tau,taubar) cap2     W-        W3    ALLOWED  2.633e-01  1.024e-02
+             (tau,1)     W+        W1  forbidden  1.117e-16  1.116e-17
+             (tau,1)     W+        W2    ALLOWED  2.176e-01  1.441e-02
+             (tau,1)     W+        W3  forbidden  9.117e-17  1.093e-17
+             (tau,1)     W-        W1    ALLOWED  1.988e-01  8.575e-03
+             (tau,1)     W-        W2  forbidden  1.616e-16  1.134e-17
+             (tau,1)     W-        W3    ALLOWED  1.653e-01  8.881e-03
+          (1,taubar)     W+        W1  forbidden  1.057e-16  1.115e-17
+          (1,taubar)     W+        W2  forbidden  9.087e-17  1.091e-17
+          (1,taubar)     W+        W3    ALLOWED  2.124e-01  1.431e-02
+          (1,taubar)     W-        W1    ALLOWED  1.988e-01  8.575e-03
+          (1,taubar)     W-        W2    ALLOWED  1.773e-01  8.938e-03
+          (1,taubar)     W-        W3  forbidden  1.233e-16  1.100e-17
+  A1a summary: largest fusion-forbidden element 1.62e-16; allowed channels max |M| range 1.52e-01 - 2.72e-01
+
+--- A1b: LITERAL frame columns FR[:,alpha] used directly as dressing vectors; graded class matched to the target sector ---
+   nu (frame column) source -> target     fusion    max |M|    rms |M|
+   (tau,taubar) cap1     W+        W1    ALLOWED  2.133e-01  1.035e-02
+   (tau,taubar) cap1     W+        W2  forbidden  3.678e-02  2.435e-03
+   (tau,taubar) cap1     W+        W3  forbidden  3.591e-02  2.419e-03
+   (tau,taubar) cap1     W-        W1    ALLOWED  1.555e-01  5.597e-03
+   (tau,taubar) cap1     W-        W2    ALLOWED  1.540e-01  8.284e-03
+   (tau,taubar) cap1     W-        W3    ALLOWED  1.571e-01  8.474e-03
+   (tau,taubar) cap2     W+        W1    ALLOWED  2.598e-01  1.329e-02
+   (tau,taubar) cap2     W+        W2  forbidden  3.128e-02  2.072e-03
+   (tau,taubar) cap2     W+        W3  forbidden  3.055e-02  2.058e-03
+   (tau,taubar) cap2     W-        W1    ALLOWED  2.348e-01  6.817e-03
+   (tau,taubar) cap2     W-        W2    ALLOWED  2.660e-01  1.034e-02
+   (tau,taubar) cap2     W-        W3    ALLOWED  2.679e-01  1.033e-02
+             (tau,1)     W+        W1  forbidden  4.992e-02  2.591e-03
+             (tau,1)     W+        W2    ALLOWED  2.176e-01  1.441e-02
+             (tau,1)     W+        W3  forbidden  1.757e-02  1.184e-03
+             (tau,1)     W-        W1    ALLOWED  2.065e-01  8.693e-03
+             (tau,1)     W-        W2  forbidden  4.955e-02  2.175e-03
+             (tau,1)     W-        W3    ALLOWED  1.702e-01  9.120e-03
+          (1,taubar)     W+        W1  forbidden  4.992e-02  2.591e-03
+          (1,taubar)     W+        W2  forbidden  1.799e-02  1.192e-03
+          (1,taubar)     W+        W3    ALLOWED  2.124e-01  1.431e-02
+          (1,taubar)     W-        W1    ALLOWED  2.065e-01  8.693e-03
+          (1,taubar)     W-        W2    ALLOWED  1.910e-01  9.156e-03
+          (1,taubar)     W-        W3  forbidden  5.962e-02  2.147e-03
+  A1b summary: largest fusion-forbidden element 5.96e-02; allowed channels max |M| range 1.54e-01 - 2.68e-01
+
+--- A1 variants: other readings of 'the dressing of definite charge' (summary only: largest forbidden / smallest allowed max|M|) ---
+       frame columns (as above), caps (tau,1)/(1,taubar) as listed: largest forbidden 5.96e-02, smallest allowed 1.54e-01
+       frame columns (as above), caps (tau,1)/(1,taubar)   swapped: largest forbidden 2.18e-01, smallest allowed 1.76e-02
+            conj(frame columns), caps (tau,1)/(1,taubar) as listed: largest forbidden 1.50e-01, smallest allowed 1.32e-01
+            conj(frame columns), caps (tau,1)/(1,taubar)   swapped: largest forbidden 2.18e-01, smallest allowed 1.76e-02
+      dual frame inv(FR)^dagger, caps (tau,1)/(1,taubar) as listed: largest forbidden 1.62e-16, smallest allowed 1.52e-01
+      dual frame inv(FR)^dagger, caps (tau,1)/(1,taubar)   swapped: largest forbidden 2.18e-01, smallest allowed 9.09e-17
+           dual frame inv(FR)^T, caps (tau,1)/(1,taubar) as listed: largest forbidden 1.46e-01, smallest allowed 1.31e-01
+           dual frame inv(FR)^T, caps (tau,1)/(1,taubar)   swapped: largest forbidden 2.18e-01, smallest allowed 8.15e-17
+
+--- B: twisted open tau-string, M=13, arc r=4, grade s, sector pair i -> j (max |M| over all eigenstate pairs and all block pairs) ---
+  i->j  s               status    max |M|  rms |M| (all block pairs)
+1->   1  0 kinematically allowed  5.237e-01                  1.930e-02
+1->   2  0   forbidden by grade  6.053e-16                  7.082e-17
+1->   3  0   forbidden by grade  7.716e-16                  7.449e-17
+2->   1  0   forbidden by grade  5.906e-16                  7.088e-17
+2->   2  0 kinematically allowed  4.795e-01                  2.260e-02
+2->   3  0   forbidden by grade  8.112e-16                  7.645e-17
+3->   1  0   forbidden by grade  7.899e-16                  7.444e-17
+3->   2  0   forbidden by grade  7.971e-16                  7.659e-17
+3->   3  0 kinematically allowed  4.795e-01                  2.260e-02
+1->   1  1   forbidden by grade  4.854e-16                  1.802e-17
+1->   2  1   forbidden by grade  1.591e-16                  1.229e-17
+1->   3  1   forbidden by grade  3.359e-16                  2.843e-17
+2->   1  1   forbidden by grade  2.611e-16                  2.793e-17
+2->   2  1   forbidden by grade  4.257e-16                  3.567e-17
+2->   3  1 kinematically allowed  1.748e-01                  1.231e-02
+3->   1  1   forbidden by grade  1.607e-16                  1.269e-17
+3->   2  1   forbidden by grade  1.020e-16                  8.671e-18
+3->   3  1   forbidden by grade  5.142e-16                  3.683e-17
+1->   1  2   forbidden by grade  4.957e-16                  3.997e-17
+1->   2  2 kinematically allowed  1.610e-01                  1.228e-02
+1->   3  2   forbidden by grade  3.323e-16                  3.251e-17
+2->   1  2   forbidden by grade  3.433e-16                  3.038e-17
+2->   2  2   forbidden by grade  3.199e-16                  3.516e-17
+2->   3  2   forbidden by grade  1.441e-16                  1.176e-17
+3->   1  2 kinematically allowed  1.610e-01                  1.228e-02
+3->   2  2   forbidden by grade  3.125e-16                  4.753e-17
+3->   3  2   forbidden by grade  3.083e-16                  3.735e-17
+1->   1  3   forbidden by grade  3.622e-16                  3.936e-17
+1->   2  3   forbidden by grade  3.780e-16                  3.079e-17
+1->   3  3 kinematically allowed  2.415e-01                  1.224e-02
+2->   1  3 kinematically allowed  2.415e-01                  1.224e-02
+2->   2  3   forbidden by grade  2.784e-16                  3.488e-17
+2->   3  3   forbidden by grade  3.344e-16                  4.778e-17
+3->   1  3   forbidden by grade  3.815e-16                  3.233e-17
+3->   2  3   forbidden by grade  1.564e-16                  1.084e-17
+3->   3  3   forbidden by grade  3.486e-16                  3.632e-17
+1->   1  4   forbidden by grade  2.179e-16                  1.535e-17
+1->   2  4   forbidden by grade  2.173e-16                  2.768e-17
+1->   3  4   forbidden by grade  2.681e-16                  1.561e-17
+2->   1  4   forbidden by grade  2.534e-16                  1.518e-17
+2->   2  4   forbidden by grade  3.401e-16                  3.297e-17
+2->   3  4   forbidden by grade  5.550e-17                  7.613e-18
+3->   1  4   forbidden by grade  2.603e-16                  2.879e-17
+3->   2  4 kinematically allowed  2.428e-01                  1.219e-02
+3->   3  4   forbidden by grade  4.189e-16                  3.512e-17
+  B summary: largest forbidden element 8.11e-16; the 9 allowed (i,j,s): max |M| range 1.61e-01 - 5.24e-01
+[L=12: 6s]
+
+================ L = 14 ================
+  H sparse loop: 0.0s, raw nnz = 27342
+
+--- A0: bare insertion, graded class s against target sector (max |M| over all eigenstate pairs, all twisted blocks of the sector; source k != 0, L/2) ---
+ class s source -> target         status    max |M|    rms |M|
+       0     W+        W1        ALLOWED  2.914e-01  1.029e-02
+       0     W+        W2      forbidden  5.037e-16  4.826e-17
+       0     W+        W3      forbidden  1.027e-15  5.718e-17
+       0     W-        W1        ALLOWED  2.841e-01  8.540e-03
+       0     W-        W2      forbidden  4.440e-16  4.021e-17
+       0     W-        W3      forbidden  6.435e-16  4.576e-17
+       1     W+        W1      forbidden  1.499e-16  6.686e-18
+       1     W+        W2      forbidden  1.127e-16  5.298e-18
+       1     W+        W3      forbidden  4.599e-17  2.862e-18
+       1     W-        W1      forbidden  1.656e-16  6.054e-18
+       1     W-        W2      forbidden  2.159e-16  6.154e-18
+       1     W-        W3      forbidden  8.709e-17  4.006e-18
+       2     W+        W1      forbidden  4.820e-16  3.241e-17
+       2     W+        W2        ALLOWED  1.903e-01  8.601e-03
+       2     W+        W3      forbidden  3.593e-16  3.339e-17
+       2     W-        W1      forbidden  3.965e-16  3.222e-17
+       2     W-        W2        ALLOWED  3.357e-01  9.152e-03
+       2     W-        W3      forbidden  5.203e-16  3.273e-17
+       3     W+        W1      forbidden  3.810e-16  2.668e-17
+       3     W+        W2      forbidden  3.485e-16  2.876e-17
+       3     W+        W3        ALLOWED  1.690e-01  7.009e-03
+       3     W-        W1      forbidden  4.167e-16  3.481e-17
+       3     W-        W2      forbidden  5.876e-16  4.132e-17
+       3     W-        W3        ALLOWED  3.242e-01  9.674e-03
+       4     W+        W1      forbidden  3.439e-16  7.586e-18
+       4     W+        W2      forbidden  7.213e-17  4.574e-18
+       4     W+        W3      forbidden  1.686e-16  6.193e-18
+       4     W-        W1      forbidden  2.532e-16  6.422e-18
+       4     W-        W2      forbidden  8.476e-17  4.151e-18
+       4     W-        W3      forbidden  2.709e-16  7.567e-18
+  A0 summary: largest forbidden-channel element 1.03e-15; allowed channels max |M| range 1.69e-01 - 3.36e-01
+
+--- A1a: DUAL frame inv(FR)^dagger (the operators D_alpha that project the bare insertion on the caps); graded class matched to the target sector ---
+   nu (frame column) source -> target     fusion    max |M|    rms |M|
+   (tau,taubar) cap1     W+        W1    ALLOWED  1.607e-01  6.108e-03
+   (tau,taubar) cap1     W+        W2  forbidden  2.467e-16  8.154e-18
+   (tau,taubar) cap1     W+        W3  forbidden  1.498e-16  8.046e-18
+   (tau,taubar) cap1     W-        W1    ALLOWED  1.162e-01  2.969e-03
+   (tau,taubar) cap1     W-        W2    ALLOWED  1.508e-01  4.775e-03
+   (tau,taubar) cap1     W-        W3    ALLOWED  1.786e-01  4.781e-03
+   (tau,taubar) cap2     W+        W1    ALLOWED  2.090e-01  7.380e-03
+   (tau,taubar) cap2     W+        W2  forbidden  3.567e-16  9.439e-18
+   (tau,taubar) cap2     W+        W3  forbidden  3.630e-16  1.029e-17
+   (tau,taubar) cap2     W-        W1    ALLOWED  1.223e-01  3.604e-03
+   (tau,taubar) cap2     W-        W2    ALLOWED  2.150e-01  5.805e-03
+   (tau,taubar) cap2     W-        W3    ALLOWED  2.555e-01  5.810e-03
+             (tau,1)     W+        W1  forbidden  2.592e-16  8.777e-18
+             (tau,1)     W+        W2    ALLOWED  1.800e-01  8.135e-03
+             (tau,1)     W+        W3  forbidden  1.470e-16  8.180e-18
+             (tau,1)     W-        W1    ALLOWED  1.387e-01  5.069e-03
+             (tau,1)     W-        W2  forbidden  2.521e-16  8.755e-18
+             (tau,1)     W-        W3    ALLOWED  1.463e-01  5.052e-03
+          (1,taubar)     W+        W1  forbidden  2.789e-16  8.698e-18
+          (1,taubar)     W+        W2  forbidden  1.942e-16  8.339e-18
+          (1,taubar)     W+        W3    ALLOWED  1.968e-01  8.163e-03
+          (1,taubar)     W-        W1    ALLOWED  1.387e-01  5.069e-03
+          (1,taubar)     W-        W2    ALLOWED  1.444e-01  5.043e-03
+          (1,taubar)     W-        W3  forbidden  2.521e-16  8.856e-18
+  A1a summary: largest fusion-forbidden element 3.63e-16; allowed channels max |M| range 1.16e-01 - 2.55e-01
+
+--- A1b: LITERAL frame columns FR[:,alpha] used directly as dressing vectors; graded class matched to the target sector ---
+   nu (frame column) source -> target     fusion    max |M|    rms |M|
+   (tau,taubar) cap1     W+        W1    ALLOWED  1.607e-01  6.108e-03
+   (tau,taubar) cap1     W+        W2  forbidden  3.042e-02  1.375e-03
+   (tau,taubar) cap1     W+        W3  forbidden  3.327e-02  1.380e-03
+   (tau,taubar) cap1     W-        W1    ALLOWED  1.426e-01  3.221e-03
+   (tau,taubar) cap1     W-        W2    ALLOWED  1.534e-01  4.849e-03
+   (tau,taubar) cap1     W-        W3    ALLOWED  1.923e-01  4.857e-03
+   (tau,taubar) cap2     W+        W1    ALLOWED  2.090e-01  7.380e-03
+   (tau,taubar) cap2     W+        W2  forbidden  2.588e-02  1.170e-03
+   (tau,taubar) cap2     W+        W3  forbidden  2.830e-02  1.174e-03
+   (tau,taubar) cap2     W-        W1    ALLOWED  1.320e-01  3.748e-03
+   (tau,taubar) cap2     W-        W2    ALLOWED  2.225e-01  5.846e-03
+   (tau,taubar) cap2     W-        W3    ALLOWED  2.597e-01  5.860e-03
+             (tau,1)     W+        W1  forbidden  4.814e-02  1.481e-03
+             (tau,1)     W+        W2    ALLOWED  1.800e-01  8.135e-03
+             (tau,1)     W+        W3  forbidden  1.628e-02  6.752e-04
+             (tau,1)     W-        W1    ALLOWED  1.504e-01  5.142e-03
+             (tau,1)     W-        W2  forbidden  4.630e-02  1.240e-03
+             (tau,1)     W-        W3    ALLOWED  1.493e-01  5.190e-03
+          (1,taubar)     W+        W1  forbidden  4.814e-02  1.481e-03
+          (1,taubar)     W+        W2  forbidden  1.489e-02  6.729e-04
+          (1,taubar)     W+        W3    ALLOWED  1.968e-01  8.163e-03
+          (1,taubar)     W-        W1    ALLOWED  1.504e-01  5.142e-03
+          (1,taubar)     W-        W2    ALLOWED  1.603e-01  5.168e-03
+          (1,taubar)     W-        W3  forbidden  4.916e-02  1.228e-03
+  A1b summary: largest fusion-forbidden element 4.92e-02; allowed channels max |M| range 1.32e-01 - 2.60e-01
+
+--- A1 variants: other readings of 'the dressing of definite charge' (summary only: largest forbidden / smallest allowed max|M|) ---
+       frame columns (as above), caps (tau,1)/(1,taubar) as listed: largest forbidden 4.92e-02, smallest allowed 1.32e-01
+       frame columns (as above), caps (tau,1)/(1,taubar)   swapped: largest forbidden 1.97e-01, smallest allowed 1.49e-02
+            conj(frame columns), caps (tau,1)/(1,taubar) as listed: largest forbidden 1.41e-01, smallest allowed 1.19e-01
+            conj(frame columns), caps (tau,1)/(1,taubar)   swapped: largest forbidden 1.80e-01, smallest allowed 1.49e-02
+      dual frame inv(FR)^dagger, caps (tau,1)/(1,taubar) as listed: largest forbidden 3.63e-16, smallest allowed 1.16e-01
+      dual frame inv(FR)^dagger, caps (tau,1)/(1,taubar)   swapped: largest forbidden 1.97e-01, smallest allowed 1.47e-16
+           dual frame inv(FR)^T, caps (tau,1)/(1,taubar) as listed: largest forbidden 1.27e-01, smallest allowed 1.07e-01
+           dual frame inv(FR)^T, caps (tau,1)/(1,taubar)   swapped: largest forbidden 1.80e-01, smallest allowed 1.47e-16
+
+--- B: twisted open tau-string, M=15, arc r=5, grade s, sector pair i -> j (max |M| over all eigenstate pairs and all block pairs) ---
+  i->j  s               status    max |M|  rms |M| (all block pairs)
+1->   1  0 kinematically allowed  4.108e-01                  1.053e-02
+1->   2  0   forbidden by grade  7.731e-16                  6.921e-17
+1->   3  0   forbidden by grade  9.126e-16                  7.006e-17
+2->   1  0   forbidden by grade  7.683e-16                  6.912e-17
+2->   2  0 kinematically allowed  4.513e-01                  1.233e-02
+2->   3  0   forbidden by grade  6.852e-16                  6.478e-17
+3->   1  0   forbidden by grade  9.122e-16                  6.995e-17
+3->   2  0   forbidden by grade  6.884e-16                  6.477e-17
+3->   3  0 kinematically allowed  4.513e-01                  1.233e-02
+1->   1  1   forbidden by grade  4.325e-16                  1.096e-17
+1->   2  1   forbidden by grade  2.173e-16                  7.648e-18
+1->   3  1   forbidden by grade  3.075e-16                  2.426e-17
+2->   1  1   forbidden by grade  3.660e-16                  2.467e-17
+2->   2  1   forbidden by grade  4.442e-16                  2.814e-17
+2->   3  1 kinematically allowed  2.222e-01                  6.679e-03
+3->   1  1   forbidden by grade  2.692e-16                  7.693e-18
+3->   2  1   forbidden by grade  1.336e-16                  4.912e-18
+3->   3  1   forbidden by grade  6.412e-16                  2.729e-17
+1->   1  2   forbidden by grade  3.745e-16                  3.489e-17
+1->   2  2 kinematically allowed  2.292e-01                  6.676e-03
+1->   3  2   forbidden by grade  3.345e-16                  2.540e-17
+2->   1  2   forbidden by grade  2.904e-16                  2.570e-17
+2->   2  2   forbidden by grade  3.375e-16                  3.352e-17
+2->   3  2   forbidden by grade  2.069e-16                  7.085e-18
+3->   1  2 kinematically allowed  2.292e-01                  6.676e-03
+3->   2  2   forbidden by grade  4.477e-16                  4.728e-17
+3->   3  2   forbidden by grade  4.291e-16                  3.507e-17
+1->   1  3   forbidden by grade  4.881e-16                  3.491e-17
+1->   2  3   forbidden by grade  3.099e-16                  2.582e-17
+1->   3  3 kinematically allowed  2.217e-01                  6.658e-03
+2->   1  3 kinematically allowed  2.217e-01                  6.658e-03
+2->   2  3   forbidden by grade  5.153e-16                  3.392e-17
+2->   3  3   forbidden by grade  6.136e-16                  4.754e-17
+3->   1  3   forbidden by grade  3.526e-16                  2.506e-17
+3->   2  3   forbidden by grade  2.263e-16                  6.882e-18
+3->   3  3   forbidden by grade  4.066e-16                  3.425e-17
+1->   1  4   forbidden by grade  4.344e-16                  1.064e-17
+1->   2  4   forbidden by grade  4.505e-16                  2.414e-17
+1->   3  4   forbidden by grade  2.496e-16                  7.994e-18
+2->   1  4   forbidden by grade  2.344e-16                  7.867e-18
+2->   2  4   forbidden by grade  3.408e-16                  2.764e-17
+2->   3  4   forbidden by grade  9.722e-17                  4.951e-18
+3->   1  4   forbidden by grade  3.501e-16                  2.453e-17
+3->   2  4 kinematically allowed  2.039e-01                  6.642e-03
+3->   3  4   forbidden by grade  3.631e-16                  2.732e-17
+  B summary: largest forbidden element 9.13e-16; the 9 allowed (i,j,s): max |M| range 2.04e-01 - 4.51e-01
+[L=14: 73s]
+
+TOTAL runtime 73s

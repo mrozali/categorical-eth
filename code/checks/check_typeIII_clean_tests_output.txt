@@ -1,0 +1,39 @@
+PASS 1. L=8: Q orthonormal, Tt Q = e^ik Q, eta_o Q = q Q, eta_e Q = eps Q, R Q = p Q   orth 2.2e-16, symmetry 1.1e-15
+PASS 1. L=8: sum of block dimensions = 2^L   256 vs 256
+PASS 1. L=10: Q orthonormal, Tt Q = e^ik Q, eta_o Q = q Q, eta_e Q = eps Q, R Q = p Q   orth 4.4e-16, symmetry 1.2e-15
+PASS 1. L=10: sum of block dimensions = 2^L   1024 vs 1024
+PASS 1. L=12: Q orthonormal, Tt Q = e^ik Q, eta_o Q = q Q, eta_e Q = eps Q, R Q = p Q   orth 6.7e-16, symmetry 1.5e-15
+PASS 1. L=12: sum of block dimensions = 2^L   4096 vs 4096
+PASS 2. L=8: union of block spectra = full dense spectrum of H_e   max dev 9.9e-14
+PASS 2. L=8: seed-average block H = full-sum block H = Q^dag H Q (dense), Hermitian   1.6e-14, herm 1.8e-15
+PASS 2. L=10: union of block spectra = full dense spectrum of H_e   max dev 1.8e-13
+PASS 2. L=10: seed-average block H = full-sum block H = Q^dag H Q (dense), Hermitian   7.1e-14, herm 9.2e-16
+PASS 3. L=8: Q_-^T eta_c^(e) Q_+ (full-space operator) = diag(c(x0)), c = +-1   2.2e-16
+PASS 3. L=8: isospectrality q=+- ; W_n = +- eta_c^(e) U_n   iso 8.9e-15, W 7.8e-16
+PASS 3. L=10: Q_-^T eta_c^(e) Q_+ (full-space operator) = diag(c(x0)), c = +-1   4.4e-16
+PASS 3. L=10: isospectrality q=+- ; W_n = +- eta_c^(e) U_n   iso 2.8e-14, W 1.8e-15
+PASS 4. L=10: all observable block matrices (neutral, charged, dressed, Z_1 partner) = full-space matrix elements   max 2.8e-15 over 45 comparisons
+PASS 4. L=14: all observable block matrices (neutral, charged, dressed, Z_1 partner) = full-space matrix elements   max 7.8e-15 over 45 comparisons
+PASS 5. L=8: spatial/internal identities (sparse, full space)   max 0.0e+00, undressed commutator 4.00
+PASS 5. L=8: matrix-free identities agree (all exact ones ~ 1e-15, undressed O(1))   max 1.4e-15, undressed 3.61
+PASS 5. L=8: matrix-free operators = old-code sparse operators   7.1e-15
+PASS 5. L=8: charges of the local seeds (commute/anticommute with eta_o, eta_c^(e); commute with eta_e)   zz:(0,0); field:(0,0); pair:(0,0); Q10:(1,0); Q01:(0,1); Q11:(1,1); Q10seam:(1,0)
+PASS 5. L=10: spatial/internal identities (sparse, full space)   max 0.0e+00, undressed commutator 4.00
+PASS 5. L=10: matrix-free identities agree (all exact ones ~ 1e-15, undressed O(1))   max 1.8e-15, undressed 3.56
+PASS 5. L=10: matrix-free operators = old-code sparse operators   7.1e-15
+PASS 5. L=10: charges of the local seeds (commute/anticommute with eta_o, eta_c^(e); commute with eta_e)   zz:(0,0); field:(0,0); pair:(0,0); Q10:(1,0); Q01:(0,1); Q11:(1,1); Q10seam:(1,0)
+PASS 5b. L=10: spectrum(eta_o-twisted) = spectrum(eta_e-twisted)  (T-map)   max 1.5e-13, dim 1024
+PASS 5b. L=10: untwisted (eps,q)=(+,-) spectrum = (-,+) spectrum   dim 256, max 6.4e-14
+PASS 5b. L=12: spectrum(eta_o-twisted) = spectrum(eta_e-twisted)  (T-map)   max 4.7e-13, dim 4096
+PASS 5b. L=12: untwisted (eps,q)=(+,-) spectrum = (-,+) spectrum   dim 1024, max 7.5e-14
+PASS 6. L=10: frame-swap identities and C2_O_diag_plus_minus   max 4.4e-16
+PASS 6. L=10: Z_1 partner = <eta_c> exactly; Q10 block = Z_1 block; eta_c block diagonal in orbit basis   0.0e+00, 2.8e-17
+PASS 6. L=12: frame-swap identities and C2_O_diag_plus_minus   max 6.7e-16
+PASS 6. L=12: Z_1 partner = <eta_c> exactly; Q10 block = Z_1 block; eta_c block diagonal in orbit basis   0.0e+00, 2.8e-17
+PASS 7. regression vs probe: L=12, couplings (1,0.8,0.45), eps=+1 q=+1 m=1: dim 170, r = 0.5309   dim 170, r = 0.5309
+PASS 8. evd vs evr drivers agree; evr eigenvectors orthonormal and diagonalize
+PASS 8. chunked Gaussian running mean = dense kernel
+PASS 8. window_stats (chunked, threaded) = brute-force pair statistics
+PASS 8. eigensolver driver rule: evd for D<30000, evr beyond   dsyevr lwork(47700) = 1574100
+
+37/37 tests passed in 33 s

@@ -1,0 +1,54 @@
+=== L = 8: lattice reference + gates 0-3 ===
+  [PASS] 0a: (*) closes on the family (L=8): 8.66e-16
+  [PASS] 0b: C_lattice == C_AN (L=8): 8.95e-16
+  [PASS] 0c: Gram G is diagonal (L=8): 0.00e+00
+  [PASS] 0d: W_tau == product of local F-tensors WLoc (L=8): 0.00e+00
+  --- gate 1: per-step local-Gp recursion (seam-dressed keys)
+  [PASS] 1: ALL steps k=1..8: lattice partial word == Gp-recursion (final key count 3074): 9.13e-16
+  --- gate 2: brute-force contraction formula
+  [PASS] 2a: K_direct == K_lattice (L=8): 2.13e-15
+  [PASS] 2b: G_direct == diag Gram (L=8): 1.53e-16
+  [PASS] 2c: C_direct = K/G == C_AN (L=8): 2.47e-15
+  --- gate 3: 3x3 transfer-matrix evaluation
+  [PASS] 3a: K_transfer == K_lattice (L=8): 5.32e-16
+  [PASS] 3b: G_transfer == diag Gram (L=8): 3.06e-16
+  [PASS] 3c: C_transfer == C_AN (L=8) [1e-14 target]: 9.99e-16
+  (0s)
+
+=== L = 10: lattice reference + gates 0-3 ===
+  [PASS] 0a: (*) closes on the family (L=10): 5.02e-15
+  [PASS] 0b: C_lattice == C_AN (L=10): 3.52e-15
+  [PASS] 0c: Gram G is diagonal (L=10): 0.00e+00
+  [PASS] 0d: W_tau == product of local F-tensors WLoc (L=10): 0.00e+00
+  --- gate 1: per-step local-Gp recursion (seam-dressed keys)
+  [PASS] 1: ALL steps k=1..10: lattice partial word == Gp-recursion (final key count 17919): 1.18e-15
+  --- gate 2: brute-force contraction formula
+  [PASS] 2a: K_direct == K_lattice (L=10): 8.91e-15
+  [PASS] 2b: G_direct == diag Gram (L=10): 1.29e-15
+  [PASS] 2c: C_direct = K/G == C_AN (L=10): 1.20e-14
+  --- gate 3: 3x3 transfer-matrix evaluation
+  [PASS] 3a: K_transfer == K_lattice (L=10): 4.13e-15
+  [PASS] 3b: G_transfer == diag Gram (L=10): 2.34e-16
+  [PASS] 3c: C_transfer == C_AN (L=10) [1e-14 target]: 1.57e-15
+  (0s)
+
+=== gate 4: telescoping (Hilbert-space-free, all L) ===
+  [PASS] 4a: B == closed F/R form [[0, R1/phi, Rt/sqp], ...]: 2.24e-16
+  [PASS] 4b: B1 == diag(0, .., -1/phi) (identity-P+ walk = all-ones only): 1.57e-16
+  [PASS] 4c: charpoly(B) = (t - phi)(t + 1/phi)^2  [= charpoly(Adj) x extra -1/phi]: 5.03e-16
+  [PASS] 4d: P_phi rank-1 idempotent, B P_phi = phi P_phi: 1.72e-16
+  [PASS] 4e: no Jordan block at -1/phi: (B + 1/phi)(1 - P_phi) = 0: 5.36e-16
+  phi-eigvec of B (norm to pair (1,1)): [-0.242934-0.747674j -0.242934+0.747674j  1.      +0.j      ]  [recognize: (Rt/sqrt(phi), conj(Rt)/sqrt(phi), 1)]
+  [PASS] 4f: phi-eigvec = (Rt, conj(Rt), sqrt(phi))/sqrt(phi): 1.39e-16
+  [PASS] 4g: phi-sector seam matching  tr(P_phi S_numu) == C[nu,mu] n_phi[nu]/phi  (all 16): 1.95e-16
+  [PASS] 4h: (-1/phi)-sector seam matching (incl. identity-P+ and all-ones W parts, all 16): 2.22e-16
+  [PASS] 4i: closed form C = sqrt5 phi^2 E_numu P_phi[s0, sl] / (v_x0 v_xl) == C_AN: 8.08e-16
+  [PASS] 4j: C(L) from transfer alone constant == C_AN, L = 3..40: 5.76e-15
+
+=== gate 5: exact phi-arithmetic (sympy, no floats) ===
+  [PASS] 5a: EXACT charpoly(B) = (t - phi)(t + 1/phi)^2: 0.00e+00
+  [PASS] 5b: EXACT closed-form C entries == C_AN (all 9 allowed + zeros): 0.00e+00
+  (16s)
+
+total 16s
+ALL PASS

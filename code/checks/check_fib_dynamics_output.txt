@@ -1,0 +1,49 @@
+PART A: gates of eth_dynamics_minimal.py (rerun)
+========================================================================
+GATES
+========================================================================
+  [PASS] G0 fast_states(L=14) == fib_states_int
+  [PASS] G0 fast_states(L=16) == fib_states_int
+  H sparse loop: 0.0s, raw nnz = 27342
+  L=14 bounds: [-4.0002, -1.3688]  (a = 1.3420)
+  [PASS] G1 Chebyshev vs eigh evolution (L=14, t<=200): 2.893e-13  (tol 1e-09)
+  H sparse loop: 0.0s, raw nnz = 81808
+  L=16: D = 2207, H nnz = 33791
+  L=16 typicality: 1194 block matvecs, 0.5s (bounds a = 1.5538, c = -3.0733)
+  [PASS] G2 typicality vs exact C_eps(t) (L=16, R=4): 1.167e-02  (tol 0.05)
+        C_eps(0) exact = 0.160653, plateau = 0.148892, max|Im C_typ|/C(0) = 1.79e-03
+  [PASS] G2 typicality vs exact C_c2(t) (L=16, R=4): 1.476e-02  (tol 0.05)
+        C_c2(0) exact = 0.033386, plateau = 0.023233, max|Im C_typ|/C(0) = 5.27e-03
+  [PASS] G2 typicality vs exact C_j(t) (L=16, R=4): 1.646e-02  (tol 0.05)
+        C_j(0) exact = 0.011271, plateau = 0.000000, max|Im C_typ|/C(0) = 8.21e-03
+  [WARN] G3 L=16 pair-FT vs exact connected shape, eps (t<=20, 8575 pairs): 3.295e-01  (tol 0.2)
+  [WARN] G3 L=16 pair-FT vs exact connected shape, c2 (t<=20, 8575 pairs): 2.368e-01  (tol 0.2)
+  [WARN] G3 L=16 pair-FT vs exact connected shape, j (t<=20, 8575 pairs): 2.218e-01  (tol 0.2)
+
+GATES: ALL PASS
+  (gates all hard gates pass; G3 is a soft WARN in the script)
+
+PART B: stored production files, typicality R=4 vectors
+  L=26: D=271443, R=4, runtime of production 107s
+    eps: C(0) typ vs exact rel dev 1.65e-04 | expected 1/sqrt(R D) = 9.6e-04 | max|Chat-C_ETH|: t in [1,5] 0.2295, [5,20] 0.2145, [20,200] 0.0629 | max standard error of C(t)/C(0) over t: 6.2e-04
+     c2: C(0) typ vs exact rel dev 1.55e-04 | expected 1/sqrt(R D) = 9.6e-04 | max|Chat-C_ETH|: t in [1,5] 0.1663, [5,20] 0.1658, [20,200] 0.0467 | max standard error of C(t)/C(0) over t: 8.3e-04
+      j: C(0) typ vs exact rel dev 1.16e-03 | expected 1/sqrt(R D) = 9.6e-04 | max|Chat-C_ETH|: t in [1,5] 0.2162, [5,20] 0.1952, [20,200] 0.0359 | max standard error of C(t)/C(0) over t: 1.1e-03
+  L=28: D=710647, R=4, runtime of production 313s
+    eps: C(0) typ vs exact rel dev 5.25e-04 | expected 1/sqrt(R D) = 5.9e-04 | max|Chat-C_ETH|: t in [1,5] 0.2299, [5,20] 0.2141, [20,200] 0.0610 | max standard error of C(t)/C(0) over t: 5.8e-04
+     c2: C(0) typ vs exact rel dev 5.27e-04 | expected 1/sqrt(R D) = 5.9e-04 | max|Chat-C_ETH|: t in [1,5] 0.1669, [5,20] 0.1661, [20,200] 0.0429 | max standard error of C(t)/C(0) over t: 6.8e-04
+      j: C(0) typ vs exact rel dev 1.56e-03 | expected 1/sqrt(R D) = 5.9e-04 | max|Chat-C_ETH|: t in [1,5] 0.2133, [5,20] 0.1919, [20,200] 0.0336 | max standard error of C(t)/C(0) over t: 9.6e-04
+
+PART C: rebuild C_ETH(t) from the stored L=22 data and compare with the curves stored in the production files
+  eps: pairs in file 2000000 (stored meta 2000000), omega range [3.04e-05, 0.858], max|rebuilt - stored curve| = 0.00e+00
+        L=26: max|Chat - rebuilt C_ETH| t in [20,200] = 0.0629
+        L=28: max|Chat - rebuilt C_ETH| t in [20,200] = 0.0610
+   c2: pairs in file 2000000 (stored meta 2000000), omega range [3.04e-05, 0.858], max|rebuilt - stored curve| = 0.00e+00
+        L=26: max|Chat - rebuilt C_ETH| t in [20,200] = 0.0467
+        L=28: max|Chat - rebuilt C_ETH| t in [20,200] = 0.0429
+    j: pairs in file 2000000 (stored meta 2000000), omega range [3.04e-05, 0.858], max|rebuilt - stored curve| = 0.00e+00
+        L=26: max|Chat - rebuilt C_ETH| t in [20,200] = 0.0359
+        L=28: max|Chat - rebuilt C_ETH| t in [20,200] = 0.0336
+
+Paper text (note): typicality reproduces the exact trace within 1--2% at smaller sizes, and the curve agrees with the Fourier transform of the pooled L=22 data to 3--6% over t in [20, 200]. Compare with the deviations printed above.
+
+TOTAL runtime 6s

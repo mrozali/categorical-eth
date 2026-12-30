@@ -1,0 +1,195 @@
+
+==============================================================================================================
+partner eigenvectors and isospectrality of the two eta_o blocks
+==============================================================================================================
+Paper text: note, type-III section, subsection "The model and its symmetry", paragraph "Spatial symmetries and checks": the two eta_o blocks at fixed epsilon, k and parity "are isospectral to 1e-11 or better. At L<=16 their eigenvectors are related by eta_c~ to 1e-12."
+stored: results/L*_summary.json['partner_identification'] (A vs A-, k=0 even parity; eigenvectors only for L<=16), plus C2 partner_map
+  L   1-|overlap| max (C1_partner_identification_maxdev)   max|W - c U| after sign (C1_partner_W_equals_ecU_maxdev)  isospec recomputed  A min gap  C2.partner_map_maxdev
+ 12                                             1.55e-15                                                   2.32e-14            1.78e-14   3.12e-02               6.66e-16
+ 14                                             2.44e-15                                                   7.46e-13            1.42e-14   2.72e-03               1.11e-15
+ 16                                             3.11e-15                                                   9.92e-14            1.60e-14   1.44e-03               1.11e-16
+ 18         not stored (eigenvectors of A- not computed)                                                                                  1.36e-04               1.67e-15
+ 20         not stored (eigenvectors of A- not computed)                                                                                  2.12e-05               1.55e-15
+ 22         not stored (eigenvectors of A- not computed)                                                                                  5.14e-07               7.77e-16
+max over L<=16: W=ecU measure 7.46e-13  (below the stated 1e-12: True),   1-overlap measure 3.11e-15  (below 1e-12: True)
+other C2 identities at L<=16 (stored): L=12: Ox_block_equals_c_zz 0.0e+00, Z1partner=<etac> 0.0e+00; L=14: Ox_block_equals_c_zz 0.0e+00, Z1partner=<etac> 0.0e+00; L=16: Ox_block_equals_c_zz 0.0e+00, Z1partner=<etac> 0.0e+00
+isospectrality_maxdiff_max: L=12: 9.59e-14, L=14: 1.85e-13, L=16: 4.60e-13, L=18: 5.86e-13, L=20: 1.54e-12, L=22: 8.75e-12   (largest 8.75e-12, stated 1e-11 or better: True)
+
+==============================================================================================================
+width of the diagonal scatter ~ (dim M)^-gamma, dim M = 2^(L-2), L = 14..22 (Sigma_d = nearest-neighbour estimator, central 50%)
+==============================================================================================================
+Paper text: note, type-III section, subsection "The categorical ETH in the twisted sector": for the zz term the width "falls as (dim M)^-0.48 over L=14 to 22", and as (dim M)^-0.49 and (dim M)^-0.50 for the field and the pair term (block A, k=0 even parity). Letter, same subsection of the type-III section ("Tying it together"): (dim M)^-0.48. Table II, type-III column: 0.46--0.50, over the three blocks and the three observables.
+recomputed Sigma_d_nn from data npz vs typeIII_paper_numbers.json rows: max rel. difference 0.0e+00
+
+Sigma_d (nn) per L, block, observable   [dim M = 2^(L-2), D = block dimension]
+  L blk      D     dimM           zz        field         pair
+ 14   A    325     4096  4.07395e-02  5.54306e-02  7.08951e-02
+ 14   B    261     4096  3.75127e-02  4.83303e-02  6.36285e-02
+ 14   C    325     4096  3.97476e-02  5.00705e-02  6.82677e-02
+ 16   A   1088    16384  2.10833e-02  2.35875e-02  3.49473e-02
+ 16   B    960    16384  2.14187e-02  2.64124e-02  3.29529e-02
+ 18   A   3771    65536  1.13543e-02  1.32247e-02  1.72303e-02
+ 18   B   3515    65536  1.10422e-02  1.24715e-02  1.69943e-02
+ 18   C   3771    65536  1.07006e-02  1.32495e-02  1.77714e-02
+ 20   A  13364   262144  5.67042e-03  6.78650e-03  8.56633e-03
+ 20   B  12852   262144  5.73876e-03  6.70555e-03  8.73627e-03
+ 22   A  48175  1048576  2.91029e-03  3.45610e-03  4.48730e-03
+ 22   B  47151  1048576  2.91671e-03  3.42520e-03  4.44219e-03
+ 22   C  48175  1048576  2.89075e-03  3.50102e-03  4.44505e-03
+
+exponent gamma_M from ln Sigma_d vs ln dim M (least squares), L=14..22
+observable |  A alone (5 pts)  B alone (5)  C alone (3) |  pooled A,B,C (13 pts, one line)  pooled, per-block intercepts | A,B (10 pts)
+        zz |           0.4754       0.4635       0.4727 |                           0.4704                        0.4704 |       0.4695
+     field |           0.4902       0.4808       0.4798 |                           0.4838                        0.4838 |       0.4855
+      pair |           0.4996       0.4798       0.4926 |                           0.4905                        0.4905 |       0.4897
+
+for comparison: stored exponents against the BLOCK dimension D (results/typeIII_paper_numbers.json['gamma'], fit over L>=14):
+        zz_pooled_ABC: gamma_D = 0.5138  (13 points, Lmax 22)
+            zz_A_only: gamma_D = 0.5270  (5 points, Lmax 22)
+     field_pooled_ABC: gamma_D = 0.5283  (13 points, Lmax 22)
+         field_A_only: gamma_D = 0.5431  (5 points, Lmax 22)
+      pair_pooled_ABC: gamma_D = 0.5355  (13 points, Lmax 22)
+          pair_A_only: gamma_D = 0.5536  (5 points, Lmax 22)
+recomputed gamma_D (ln Sigma_d vs ln D, same points):
+            zz_A_only: 0.5270
+        zz_pooled_ABC: 0.5138
+         field_A_only: 0.5431
+     field_pooled_ABC: 0.5283
+          pair_A_only: 0.5536
+      pair_pooled_ABC: 0.5355
+Comparison: block A alone gives zz 0.48, field 0.49, pair 0.50 (stated 0.48, 0.49, 0.50). Over the blocks A, B, C and the three observables the single-block fits give 0.46--0.50 (Table II: 0.46--0.50).
+Local slopes (A alone, successive L):
+       zz: 14->16: 0.475, 16->18: 0.446, 18->20: 0.501, 20->22: 0.481
+    field: 14->16: 0.616, 16->18: 0.417, 18->20: 0.481, 20->22: 0.487
+     pair: 14->16: 0.510, 16->18: 0.510, 18->20: 0.504, 20->22: 0.466
+
+==============================================================================================================
+running-mean thermal curves of the even-parity blocks eps=+1 (A: k=0) and eps=-1 (C: k=pi)
+==============================================================================================================
+Paper text: note, type-III section, subsection "The categorical ETH in the twisted sector": the running means of the three observables in the two even-parity blocks "differ by at most 1.3e-3 at L=22, down from 4e-2 at L=14 and 7e-3 at L=18, while the curves themselves vary by 0.12--0.30 across the window". Letter Table II, type-III column, last row: <= 1.3e-3.
+curves: stored <ob>_runmean_central vs Ec_central (Gaussian running mean of the diagonal elements, width = range/20, central 50% of each block spectrum).
+Interpolation: C curve linearly interpolated onto the A energies (np.interp), compared on the common energy range of the two windows.
+Variants: (v1) all A energies inside the common range, (v2) additionally excluding one running-mean width (range_A/20) from each end of the common range,
+          (v3) A interpolated onto the C energies, v1 range, (v4) rms of v1.  'curve range' = max-min of the A curve over its full window / over the common range.
+  L    obs  v1 max|A-C|  v2 trimmed  v3 C-grid  v4 rms(v1)  A curve range  C curve range  A range, common          common window             A window             C window
+ 14     zz     3.36e-02    3.36e-02   3.36e-02    1.62e-02         0.1692         0.1723           0.1673 [  -5.002,   4.312]  [ -5.002,  4.797]  [ -5.124,  4.312]
+ 14  field     3.83e-02    3.83e-02   3.83e-02    1.87e-02         0.3565         0.4032           0.3503 [  -5.002,   4.312]  [ -5.002,  4.797]  [ -5.124,  4.312]
+ 14   pair     3.39e-02    3.39e-02   3.40e-02    1.73e-02         0.1147         0.1125           0.1084 [  -5.002,   4.312]  [ -5.002,  4.797]  [ -5.124,  4.312]
+ 18     zz     5.09e-03    5.09e-03   5.09e-03    2.39e-03         0.1515         0.1524           0.1509 [  -5.672,   5.088]  [ -5.672,  5.227]  [ -5.768,  5.088]
+ 18  field     6.69e-03    6.69e-03   6.69e-03    3.35e-03         0.3366         0.3385           0.3349 [  -5.672,   5.088]  [ -5.672,  5.227]  [ -5.768,  5.088]
+ 18   pair     4.83e-03    4.76e-03   4.83e-03    2.10e-03         0.1221         0.1248           0.1211 [  -5.672,   5.088]  [ -5.672,  5.227]  [ -5.768,  5.088]
+ 22     zz     1.01e-03    1.01e-03   1.01e-03    5.41e-04         0.1390         0.1389           0.1388 [  -6.265,   5.638]  [ -6.265,  5.684]  [ -6.292,  5.638]
+ 22  field     1.25e-03    1.25e-03   1.25e-03    8.54e-04         0.2982         0.2984           0.2977 [  -6.265,   5.638]  [ -6.265,  5.684]  [ -6.292,  5.638]
+ 22   pair     4.08e-04    4.08e-04   4.08e-04    2.18e-04         0.1218         0.1219           0.1215 [  -6.265,   5.638]  [ -6.265,  5.684]  [ -6.292,  5.638]
+L=14: largest difference over the three observables: v1 3.83e-02, v2 3.83e-02
+L=18: largest difference over the three observables: v1 6.69e-03, v2 6.69e-03
+L=22: largest difference over the three observables: v1 1.25e-03, v2 1.25e-03
+Comparison: largest difference 1.3e-03 (L=22, stated 1.3e-3), 6.7e-03 (L=18, stated 7e-3), 3.8e-02 (L=14, stated 4e-2). The A curve varies by 0.12--0.30 across the window at L=22 (stated 0.12--0.30).
+For orientation, eps=+1 odd-parity block B (stored too) vs A at the same L (not in the text): L=14: zz 2.3e-02, field 7.5e-02, pair 7.4e-02; L=18: zz 5.6e-03, field 1.1e-02, pair 1.5e-02; L=22: zz 1.1e-03, field 1.8e-03, pair 3.6e-03
+
+==============================================================================================================
+average of the eta_c diagonal over the k=0 even block against 2^(1-L/2)
+==============================================================================================================
+Paper text: note, type-III section, subsection "The categorical ETH in the twisted sector", paragraph "Local charged operators": over the block with k=0 and even parity the average is "close to twice this value, 1.99 x 2^(1-L/2) at L=22".
+stored (samples.A.C2): etac_block_trace_over_D = mean over the orbit basis of eta_c = Tr(Q^T eta_c Q)/D;  prediction 2^(1-L/2) is the full-charge-block trace scale
+  L      D  etac trace/D   2^(1-L/2)    ratio |   mean_n <n|etac|n> (ec_diag, all)    ratio |  central-50% mean    ratio       std
+ 12    102   5.55556e-02 3.12500e-02   1.7778 |                        5.55556e-02   1.7778 |       2.40348e-02    0.769  7.64e-02
+ 14    325   2.94505e-02 1.56250e-02   1.8848 |                        2.94505e-02   1.8848 |       1.28239e-02    0.821  4.74e-02
+ 16   1088   1.47059e-02 7.81250e-03   1.8824 |                        1.47059e-02   1.8824 |       7.02981e-03    0.900  2.54e-02
+ 18   3771   7.74920e-03 3.90625e-03   1.9838 |                        7.74920e-03   1.9838 |       3.18459e-03    0.815  1.36e-02
+ 20  13364   3.86112e-03 1.95312e-03   1.9769 |                        3.86112e-03   1.9769 |       1.14815e-03    0.588  6.89e-03
+ 22  48175   1.94178e-03 9.76562e-04   1.9884 |                        1.94178e-03   1.9884 |       4.88217e-04    0.500  3.50e-03
+Comparison: ratio at L=22 1.988 (stated 1.99).
+
+==============================================================================================================
+partner weight of O_x against its off-diagonal weight at small omega
+==============================================================================================================
+Paper text: note, type-III section, subsection "The categorical ETH in the twisted sector", caption of the naive-frame figure: the partner weight of O_x is "440 times its off-diagonal weight at small omega for L=22, while that of Z_1 is twice its off-diagonal weight".
+stored: samples.A.F3.F3_partner_Ox2_over_small_omega_Ox2 = mean_window (O_nn)^2 / mean over sampled pairs with |omega|<0.05 of |(O_M)_nm|^2 ; arrays partner_Ox2, sub_Ox2, sub_omega in data/L*/A.npz
+  L  stored ratio  recomputed (|w|<0.05)  |w|<0.02  |w|<0.1  #pairs<0.05  Z1 stored  Z1 recomputed
+ 12         35.42                  35.42       nan      4.5            6      5.348          5.348
+ 14          5.62                   5.62       5.3      6.2          141      2.715          2.715
+ 16         13.15                  13.15      13.1     13.4         1191      2.214          2.214
+ 18         37.35                  37.35      35.9     35.5         1289      2.172          2.172
+ 20        139.94                 139.94     144.4    131.2         1232      1.974          1.974
+ 22        443.61                 443.61     494.1    432.4         1244      2.113          2.113
+Comparison at L=22: O_x 443.6 (stated 440), Z_1 2.11 (stated twice).
+
+==============================================================================================================
+Letter Table II, type-III column (largest sizes), with the entry of the table after each quantity
+==============================================================================================================
+largest L stored: 22 (Table II: 22)
+blocks at L=22:  A: D=48175; B: D=47151; C: D=48175; Am: D=48175   largest D = 48175 (Table II: 4.8e4)
+
+<r> at L=22 (GOE 0.5307):
+   A: r50 (central 50%) = 0.5309, r80 = 0.5312
+   B: r50 (central 50%) = 0.5299, r80 = 0.5309
+   C: r50 (central 50%) = 0.5298, r80 = 0.5307
+   range r50 0.5298-0.5309, r80 0.5307-0.5312  (Table II: 0.530--0.531)
+   L=18: all 13 blocks r50 0.5215-0.5370 (note: 0.522--0.537 "in every block at L=18 and 20")
+   L=20: all 5 blocks r50 0.5268-0.5357 (note: 0.522--0.537 "in every block at L=18 and 20")
+
+Sigma_d exponent against ln dim M (L=14-22), see the section on the exponents above (Table II: 0.46--0.50 over blocks and observables).  A alone / pooled:
+       zz: A alone 0.4754   pooled A,B,C 0.4704
+    field: A alone 0.4902   pooled A,B,C 0.4838
+     pair: A alone 0.4996   pooled A,B,C 0.4905
+
+variance ratio Sigma_d^2/Sigma_od^2 at L=22 (Sigma_od2 stored in summaries, omega<0.05; Sigma_d = nn estimator recomputed from data):
+   A     zz: ratio(w<0.05) 2.002  (w<0.2) 2.011  (w<20 spacings) 2.005   kurtosis(w<0.05) 3.012
+   A  field: ratio(w<0.05) 2.000  (w<0.2) 2.007  (w<20 spacings) 1.995   kurtosis(w<0.05) 3.012
+   A   pair: ratio(w<0.05) 2.021  (w<0.2) 2.032  (w<20 spacings) 2.027   kurtosis(w<0.05) 3.031
+   B     zz: ratio(w<0.05) 2.018  (w<0.2) 2.028  (w<20 spacings) 2.016   kurtosis(w<0.05) 3.010
+   B  field: ratio(w<0.05) 1.965  (w<0.2) 1.977  (w<20 spacings) 1.962   kurtosis(w<0.05) 3.014
+   B   pair: ratio(w<0.05) 2.000  (w<0.2) 2.010  (w<20 spacings) 2.002   kurtosis(w<0.05) 3.028
+   C     zz: ratio(w<0.05) 1.985  (w<0.2) 1.993  (w<20 spacings) 1.984   kurtosis(w<0.05) 3.012
+   C  field: ratio(w<0.05) 2.042  (w<0.2) 2.052  (w<20 spacings) 2.038   kurtosis(w<0.05) 3.014
+   C   pair: ratio(w<0.05) 1.975  (w<0.2) 1.989  (w<20 spacings) 1.974   kurtosis(w<0.05) 3.025
+   range (w0.05): 1.965-2.042
+   range (w0.2): 1.977-2.052
+   range (w20sp): 1.962-2.038
+   Table II: 1.97--2.04 (omega<0.05).
+
+Gamma_O (mean |O_mn| magnitude ratio) at L=22, from results/gamma/gamma_L22_{A,B,C}.json (GOE pi/2 = 1.5708):
+   A     zz: w0.05: 1.5727  w0.2: 1.5724  w20sp: 1.5718
+   A  field: w0.05: 1.5720  w0.2: 1.5725  w20sp: 1.5714
+   A   pair: w0.05: 1.5740  w0.2: 1.5745  w20sp: 1.5744
+   B     zz: w0.05: 1.5724  w0.2: 1.5724  w20sp: 1.5729
+   B  field: w0.05: 1.5722  w0.2: 1.5720  w20sp: 1.5716
+   B   pair: w0.05: 1.5739  w0.2: 1.5739  w20sp: 1.5731
+   C     zz: w0.05: 1.5721  w0.2: 1.5726  w20sp: 1.5729
+   C  field: w0.05: 1.5722  w0.2: 1.5724  w20sp: 1.5718
+   C   pair: w0.05: 1.5733  w0.2: 1.5747  w20sp: 1.5731
+   range (w0.05): 1.5720-1.5740
+   range (w0.2): 1.5720-1.5747
+   range (w20sp): 1.5714-1.5744
+   Table II: 1.57. Note, type-III section: 1.572--1.574 (|omega|<0.05).
+
+max|z| - sqrt(2 ln N) at L=22 (rare-eigenstate scan stored in C3):
+   A     zz: max|z| 4.536, sqrt(2 ln N) 4.492, excess +0.044
+   A  field: max|z| 4.019, sqrt(2 ln N) 4.492, excess -0.474
+   A   pair: max|z| 4.153, sqrt(2 ln N) 4.492, excess -0.339
+   B     zz: max|z| 4.967, sqrt(2 ln N) 4.487, excess +0.479
+   B  field: max|z| 4.482, sqrt(2 ln N) 4.487, excess -0.005
+   B   pair: max|z| 3.806, sqrt(2 ln N) 4.487, excess -0.682
+   C     zz: max|z| 3.807, sqrt(2 ln N) 4.492, excess -0.685
+   C  field: max|z| 4.325, sqrt(2 ln N) 4.492, excess -0.167
+   C   pair: max|z| 4.156, sqrt(2 ln N) 4.492, excess -0.336
+   largest excess +0.479, number with positive excess 2 of 9   (Table II: <= 0.5, note: exceeded in two of the nine combinations)
+   other L (largest excess): L=14: +0.063, L=16: +0.380, L=18: +0.370, L=20: -0.193
+
+spread of thermal curves: largest |A-C| at L=22 (variants v1 and v2 of the thermal-curve section above): zz 1.01e-03, field 1.25e-03, pair 4.08e-04   (Table II: <= 1.3e-3)
+
+==============================================================================================================
+Further numbers of the type-III section of the note (stored values, recomputed from the data where cheap)
+==============================================================================================================
+Paper text: note, type-III section, subsection "The categorical ETH in the twisted sector": at L=22 the variance ratios of the three observables in block A are 2.00, 2.00 and 2.02, the kurtosis 3.01--3.03, over the three blocks the ratios lie at 1.97--2.04, the ratio of the field term at L=20 is 2.4, the envelope sqrt(2 ln N) is 4.49, the mean gap ratio lies at 0.530--0.531 at L=22.
+variance ratio, L=22 block A (zz, field, pair) [typeIII_paper_numbers.json ratio_nn_w005]: 2.002, 2.000, 2.021   (note: 2.00, 2.00, 2.02)
+all of A, B, C x 3 obs: ratio 1.965-2.042, kurtosis 3.010-3.031; block A kurtosis 3.012, 3.012, 3.031   (note: 1.97--2.04, 3.01--3.03, Letter: 3.01 for zz)
+running-mean width range/20 at L=20 (ratio_rm20_w005, stored rows): A zz 2.139, A field 2.415, A pair 1.995, B zz 2.140, B field 2.387, B pair 2.085   (note: 2.4 for the field term)
+   recomputed from data, L=20 A field: (d - runmean(range/20)).var / Sigma_od2 = 2.415
+   recomputed from data, L=20 B field: (d - runmean(range/20)).var / Sigma_od2 = 2.387
+gap ratio L=22 r50: A 0.5309, B 0.5299, C 0.5298 (note: 0.530--0.531, GOE 0.5307)
+no degenerate level: total_in_block_degeneracies per L: L=12: 0, L=14: 0, L=16: 0, L=18: 0, L=20: 0, L=22: 0; min gaps (samples) at L=22: A 5.1e-07, B 3.4e-06, C 8.8e-07, Am 5.1e-07
+sqrt(2 ln N) at L=22 (N = central window): A 4.492 (N=24088), B 4.487 (N=23576), C 4.492 (N=24088) (note: 4.49)
+dim M = 2^(L-2) at L=22 = 1048576; 2^(1-L/2) = 9.7656e-04; pi/2 = 1.5708
+identities at L=22: C1_comm_He_eta_o 0.0e+00, C1_comm_He_eta_e 0.0e+00, C1_comm_He_eta_c_dressed 1.7e-15, C1_comm_He_eta_c_undressed 3.5e+00, C1_anticomm_eta_c_dressed_eta_o 0.0e+00, C1_comm_eta_c_dressed_eta_e 0.0e+00, C1_comm_He_Tt 3.1e-15, C1_comm_He_R 4.0e-15, C1_comm_Tt_eta_c_dressed 0.0e+00, C1_comm_R_eta_c_dressed 0.0e+00, C1_comm_Tt_eta_o 0.0e+00, C1_comm_R_eta_o 0.0e+00

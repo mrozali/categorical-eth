@@ -1,0 +1,40 @@
+  H sparse loop: 0.0s, raw nnz = 81808
+  H sparse loop: 0.0s, raw nnz = 81808
+  H sparse loop: 0.0s, raw nnz = 42768
+[L=16 done 1s]
+  H sparse loop: 0.0s, raw nnz = 240948
+  H sparse loop: 0.0s, raw nnz = 240948
+  H sparse loop: 0.0s, raw nnz = 125964
+[L=18 done 14s]
+
+W-, lambda=1.25, physical V.  R = median(g) / <g_n(mu)>  (a: pooled mean over all central-half levels, b: mean of block means)
+L     D_b    median g    <g>(mu=0)/median   [bare mean, dominated by smallest gap]
+16    99.6        1369        15.09   (block-mean version 15.09)
+18   232.1        4093         3.72   (block-mean version 3.72)
+
+Reading G: mu = c x global mean spacing of block
+   c |   L=16 (a)   (b)     L=18 (a)   (b)   | spread over L of (a)
+  0.25 |    1.201  1.201      1.270  1.270   | max/min = 1.057
+   0.5 |    2.524  2.524      2.463  2.463   | max/min = 1.025
+     1 |    6.252  6.252      5.715  5.715   | max/min = 1.094
+     2 |   17.841 17.841     15.294 15.292   | max/min = 1.167
+     3 |   34.367 34.367     28.522 28.519   | max/min = 1.205
+     5 |   80.581 80.581     64.657 64.648   | max/min = 1.246
+
+Reading L: mu = c x local spacing (E_{n+5}-E_{n-5})/10
+   c |   L=16 (a)   (b)     L=18 (a)   (b)   | spread over L of (a)
+  0.25 |    0.733  0.733      0.797  0.797   | max/min = 1.088
+   0.5 |    1.368  1.368      1.325  1.325   | max/min = 1.033
+     1 |    2.962  2.962      2.612  2.612   | max/min = 1.134
+     2 |    7.469  7.469      6.095  6.096   | max/min = 1.225
+     3 |   13.742 13.742     10.740 10.740   | max/min = 1.280
+     5 |   31.260 31.260     23.247 23.248   | max/min = 1.345
+
+Diagnostic only (not a fit, nothing tuned): the cutoff c that WOULD give R = 2.6 at each L, by log-linear interpolation of (a)
+  reading G: L=16: c*=0.51, L=18: c*=0.52
+  reading L: L=16: c*=0.89, L=18: c*=1.00
+
+Paper text (note): with the cutoff set at one local level spacing the regularized mean is a factor 2.6--3.0 below the median.
+Comparison: reading L with c = 1 gives the ratio 2.96 (L=16), 2.61 (L=18), range 2.61 to 2.96.
+
+TOTAL runtime 14s

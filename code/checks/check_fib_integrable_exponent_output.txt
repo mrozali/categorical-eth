@@ -1,0 +1,53 @@
+lambda = 0, W- blocks k=1..L/2-1, pooled as in eth_plots.pooled
+
+observable eps
+  L blocks  D_b (mean)      Sigma_d  Sigma_d*D_b  Sigma_d*sqrt(D_b)
+ 14      6       43.50   7.5465e-03       0.3283             0.0498
+ 16      7       99.57   3.1213e-03       0.3108             0.0311
+ 18      8      232.12   1.3227e-03       0.3070             0.0202
+ 20      9      547.00   5.3439e-04       0.2923             0.0125
+ 22     10     1302.50   2.1967e-04       0.2861             0.0079
+ 24     11     3123.36   8.7856e-05       0.2744             0.0049
+  least-squares exponent of Sigma_d vs D_b (value +- standard error of the slope):
+    L = 14..24 (6 points): -1.040 +- 0.003
+    L = 16..24 (5 points): -1.037 +- 0.003
+    L = 18..24 (4 points): -1.041 +- 0.004
+    L = 14..22 (5 points): -1.039 +- 0.004
+    L = 20..24 (3 points): -1.036 +- 0.007
+    L = 22..24 (2 points): -1.048 +- nan
+
+observable c2
+  L blocks  D_b (mean)      Sigma_d  Sigma_d*D_b  Sigma_d*sqrt(D_b)
+ 14      6       43.50   2.2630e-02       0.9844             0.1493
+ 16      7       99.57   2.0062e-02       1.9976             0.2002
+ 18      8      232.12   1.7810e-02       4.1341             0.2713
+ 20      9      547.00   1.5627e-02       8.5480             0.3655
+ 22     10     1302.50   1.4183e-02      18.4729             0.5119
+ 24     11     3123.36   1.2584e-02      39.3058             0.7033
+  least-squares exponent of Sigma_d vs D_b (value +- standard error of the slope):
+    L = 14..24 (6 points): -0.137 +- 0.003
+    L = 16..24 (5 points): -0.135 +- 0.004
+    L = 18..24 (4 points): -0.131 +- 0.005
+    L = 14..22 (5 points): -0.139 +- 0.004
+    L = 20..24 (3 points): -0.124 +- 0.007
+    L = 22..24 (2 points): -0.137 +- nan
+
+observable j
+  L blocks  D_b (mean)      Sigma_d  Sigma_d*D_b  Sigma_d*sqrt(D_b)
+ 14      6       43.50   1.2703e-01       5.5258             0.8378
+ 16      7       99.57   1.1555e-01      11.5056             1.1530
+ 18      8      232.12   1.0774e-01      25.0092             1.6415
+ 20      9      547.00   1.0037e-01      54.9000             2.3474
+ 22     10     1302.50   9.5377e-02     124.2280             3.4422
+ 24     11     3123.36   8.8813e-02     277.3950             4.9635
+  least-squares exponent of Sigma_d vs D_b (value +- standard error of the slope):
+    L = 14..24 (6 points): -0.081 +- 0.004
+    L = 16..24 (5 points): -0.075 +- 0.002
+    L = 18..24 (4 points): -0.073 +- 0.003
+    L = 14..22 (5 points): -0.084 +- 0.006
+    L = 20..24 (3 points): -0.070 +- 0.007
+    L = 22..24 (2 points): -0.082 +- nan
+
+Paper text (note): exponent -1.04 for O_eps and -0.14 for O_c at the integrable point (Letter: -0.14 for O_c).
+
+TOTAL runtime 1s

@@ -1,0 +1,29 @@
+Single convention: W_-, blocks k=1..ceil(L/2)-1 once, central half of each block.
+L | #blocks | D_b mean (median) | med g int | med g chaotic | tail phys | tail random (seed 20261110) | P(y>20) phys | g/D_b
+16 | 7 | 99.6 (99) | 0.1858 | 1.3691e+03 | 1.909(154) | 2.011(171) | 0.0286 | 13.75
+18 | 8 | 232.1 (232) | 0.2213 | 4.0934e+03 | 2.079(112) | 1.980(102) | 0.0291 | 17.63
+20 | 9 | 547.0 (546) | 0.2637 | 1.2154e+04 | 2.046(67) | 2.083(69) | 0.0313 | 22.22
+22 | 10 | 1302.5 (1302) | 0.3085 | 3.3049e+04 | 2.055(41) | 2.052(41) | 0.0229 | 25.37
+24 | 11 | 3125.5 (3123) | 0.3547 | 8.4361e+04 | 2.055(25) | 2.067(26) | 0.0242 | 26.99
+
+Random-V exponent, seeds 20261110..20261115 (exponent 1+alpha):
+L=16: 2.011 2.609 2.186 1.835 2.028 1.956 | mean 2.104 sd 0.272 min 1.835 max 2.609 | typical hill err 0.171
+L=18: 1.980 1.938 2.062 2.364 2.180 2.101 | mean 2.104 sd 0.154 min 1.938 max 2.364 | typical hill err 0.102
+L=20: 2.083 2.026 2.018 2.056 2.018 1.998 | mean 2.033 sd 0.031 min 1.998 max 2.083 | typical hill err 0.069
+L=22: 2.052 2.060 2.109 2.132 2.042 2.131 | mean 2.088 sd 0.041 min 2.042 max 2.132 | typical hill err 0.041
+L=24: 2.067 2.071 2.048 2.093 2.116 2.063 | mean 2.076 sd 0.024 min 2.048 max 2.116 | typical hill err 0.026
+
+LaTeX body rows (size, block dim, med g int, med g chaotic, tail phys, tail random, P(x>20) phys):
+16 & 100 & 0.19 & $1.4\times10^{3}$ & $1.91(15)$ & $2.01(17)$ & $0.029$\\
+18 & 232 & 0.22 & $4.1\times10^{3}$ & $2.08(11)$ & $1.98(10)$ & $0.029$\\
+20 & 547 & 0.26 & $1.2\times10^{4}$ & $2.05(7)$ & $2.08(7)$ & $0.031$\\
+22 & 1302 & 0.31 & $3.3\times10^{4}$ & $2.06(4)$ & $2.05(4)$ & $0.023$\\
+24 & 3125 & 0.35 & $8.4\times10^{4}$ & $2.05(3)$ & $2.07(3)$ & $0.024$\\
+
+Rows of tab:fs of the note (block dimension, median g integrable, median g chaotic, tail physical V, tail random V, P(x>20)):
+L=16: note D=100 g_int=0.19 g_ch=1.4e3 tp=--- tr=--- P20=---
+L=18: note D=232 g_int=0.22 g_ch=4.1e3 tp=--- tr=--- P20=---
+L=20: note D=547 g_int=0.26 g_ch=1.2e4 tp=2.05(7) tr=2.08(7) P20=0.031
+L=22: note D=1302 g_int=0.31 g_ch=3.3e4 tp=2.06(4) tr=2.05(4) P20=0.023
+L=24: note D=3125 g_int=0.35 g_ch=8.4e4 tp=2.05(3) tr=2.07(3) P20=0.024
+Comparison: all five rows reproduced at the printed precision: True

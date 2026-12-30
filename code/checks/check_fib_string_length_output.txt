@@ -1,0 +1,31 @@
+=== L = 16: e^S <|O|^2> per string length r (stored log), L/2 = 8 ===
+  r    pm          mm       |  npz mean|O|^2 pm, mm (all pairs)  | window 0.01<w<0.2: pm, mm   | Gamma(pm) Gamma(mm)
+  2   2.571e-02  8.636e-02 |  6.0740e-04 1.2669e-03        |  5.0695e-04 1.5198e-03  |  1.6071 1.6720
+  3   1.503e-02  2.806e-02 |  3.5517e-04 4.1158e-04        |  4.4750e-04 5.3481e-04  |  1.7045 1.6735
+  4   2.044e-02  6.661e-02 |  4.8301e-04 9.7719e-04        |  4.6963e-04 1.2415e-03  |  1.6288 1.6463
+  5   1.820e-02  5.852e-02 |  4.2987e-04 8.5845e-04        |  4.8927e-04 1.1290e-03  |  1.6114 1.6522
+  6   1.945e-02  6.127e-02 |  4.5960e-04 8.9890e-04        |  5.6739e-04 1.0495e-03  |  1.6468 1.6173
+  7   2.045e-02  6.311e-02 |  4.8309e-04 9.2588e-04        |  5.9273e-04 1.1141e-03  |  1.6089 1.6108
+  8   3.178e-02  3.097e-02 |  7.5072e-04 4.5429e-04        |  8.9595e-04 5.1159e-04  |  1.6136 1.5948
+  channel pm: plateau r = 4..7: (max-min)/mean = 11.5%, std/mean = 4.7%, max/min = 1.124;  r = L/2 = 8: 3.178e-02, ratio to the plateau mean = 1.62
+  channel mm: plateau r = 4..7: (max-min)/mean = 13.0%, std/mean = 4.7%, max/min = 1.138;  r = L/2 = 8: 3.097e-02, ratio to the plateau mean = 0.50
+  Gamma over the plateau r: pm 1.6089-1.6468, mm 1.6108-1.6522; r=2,3 (below the window): pm 1.607, 1.704, e^S<|O|^2> pm 2.57e-02, 1.50e-02 vs plateau 1.96e-02
+  npz mean / logged e^S<|O|^2> (pm) over r: min 0.0236 max 0.0236 (constant = common density factor if the string-length dependence is the same in both)
+
+=== L = 18: e^S <|O|^2> per string length r (stored log), L/2 = 9 ===
+  r    pm          mm       |  npz mean|O|^2 pm, mm (all pairs)  | window 0.01<w<0.2: pm, mm   | Gamma(pm) Gamma(mm)
+  2   2.292e-02  7.698e-02 |  2.4761e-04 5.1657e-04        |  2.1093e-04 6.4390e-04  |  1.6030 1.6569
+  3   1.316e-02  2.477e-02 |  1.4214e-04 1.6622e-04        |  1.8719e-04 2.1605e-04  |  1.6884 1.6603
+  4   1.795e-02  5.868e-02 |  1.9394e-04 3.9378e-04        |  1.9248e-04 5.0673e-04  |  1.6005 1.6086
+  5   1.610e-02  5.016e-02 |  1.7395e-04 3.3658e-04        |  2.0354e-04 4.4582e-04  |  1.6143 1.6016
+  6   1.681e-02  5.434e-02 |  1.8159e-04 3.6467e-04        |  2.1516e-04 4.5188e-04  |  1.6074 1.6060
+  7   1.699e-02  5.567e-02 |  1.8356e-04 3.7358e-04        |  2.2152e-04 4.7501e-04  |  1.6075 1.5908
+  8   1.801e-02  5.076e-02 |  1.9451e-04 3.4059e-04        |  2.4756e-04 3.9716e-04  |  1.6140 1.5871
+  9   2.926e-02  2.870e-02 |  3.1607e-04 1.9260e-04        |  3.9194e-04 2.3207e-04  |  1.5918 1.6044
+  channel pm: plateau r = 4..8: (max-min)/mean = 11.1%, std/mean = 4.2%, max/min = 1.119;  r = L/2 = 9: 2.926e-02, ratio to the plateau mean = 1.70
+  channel mm: plateau r = 4..8: (max-min)/mean = 15.8%, std/mean = 5.9%, max/min = 1.170;  r = L/2 = 9: 2.870e-02, ratio to the plateau mean = 0.53
+  Gamma over the plateau r: pm 1.6005-1.6143, mm 1.5871-1.6086; r=2,3 (below the window): pm 1.603, 1.688, e^S<|O|^2> pm 2.29e-02, 1.32e-02 vs plateau 1.72e-02
+  npz mean / logged e^S<|O|^2> (pm) over r: min 0.0108 max 0.0108 (constant = common density factor if the string-length dependence is the same in both)
+
+Paper text: the matrix elements depend only weakly on the string length, at the 10% level, for 4 <~ l < L/2.
+Comparison: over the plateau 4 <= r < L/2 (L = 16, 18, channels pm and mm) the spread (max-min)/mean is 11.1% to 15.8% and std/mean is 4.2% to 5.9%. At r = L/2 the value jumps by the factors given above.

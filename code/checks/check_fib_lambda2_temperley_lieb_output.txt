@@ -1,0 +1,17 @@
+  H sparse loop: 0.0s, raw nnz = 872
+L=8: dim 47, e_i^2 = phi e_i: 2.2e-16, e_i e_(i+1) e_i = e_i: 4.4e-16, phi^2 H(2) = sum({e_i,e_(i+1)} - phi e_i): 1.1e-15 (max |entry| of H 2.00)
+PASS L=8: Temperley-Lieb relations and the identity at machine precision (< 1e-12)
+  H sparse loop: 0.0s, raw nnz = 1584
+L=9: dim 76, e_i^2 = phi e_i: 2.2e-16, e_i e_(i+1) e_i = e_i: 4.4e-16, phi^2 H(2) = sum({e_i,e_(i+1)} - phi e_i): 1.8e-15 (max |entry| of H 1.85)
+PASS L=9: Temperley-Lieb relations and the identity at machine precision (< 1e-12)
+  H sparse loop: 0.0s, raw nnz = 2850
+L=10: dim 123, e_i^2 = phi e_i: 2.2e-16, e_i e_(i+1) e_i = e_i: 4.4e-16, phi^2 H(2) = sum({e_i,e_(i+1)} - phi e_i): 1.8e-15 (max |entry| of H 1.85)
+PASS L=10: Temperley-Lieb relations and the identity at machine precision (< 1e-12)
+  H sparse loop: 0.0s, raw nnz = 5071
+L=11: dim 199, e_i^2 = phi e_i: 2.2e-16, e_i e_(i+1) e_i = e_i: 4.4e-16, phi^2 H(2) = sum({e_i,e_(i+1)} - phi e_i): 2.2e-15 (max |entry| of H 2.38)
+PASS L=11: Temperley-Lieb relations and the identity at machine precision (< 1e-12)
+  H sparse loop: 0.0s, raw nnz = 8952
+L=12: dim 322, e_i^2 = phi e_i: 2.2e-16, e_i e_(i+1) e_i = e_i: 4.4e-16, phi^2 H(2) = sum({e_i,e_(i+1)} - phi e_i): 2.6e-15 (max |entry| of H 3.00)
+PASS L=12: Temperley-Lieb relations and the identity at machine precision (< 1e-12)
+
+ALL PASS

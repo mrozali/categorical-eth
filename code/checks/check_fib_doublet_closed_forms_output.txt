@@ -1,0 +1,36 @@
+phi = 1.618033988749895    R_1 = exp(4 pi i/5) = (-0.8090169943749473+0.5877852522924732j)    R_tau = exp(-3 pi i/5) = (-0.30901699437494734-0.9510565162951536j)
+
+--- weights of the equal-weight string zeta = (1,1,1,1):  c = solve(FR, ones(4)) ---
+  c_1 = -0.278064 +0.449028i   |c_1| = 0.528153   arg = +0.6765 pi
+  c_2 = +1.417660 -0.090955i   |c_2| = 1.420575   arg = -0.0204 pi
+  c_3 = +1.287771 +0.000000i   |c_3| = 1.287771   arg = +0.0000 pi
+  c_4 = +0.466941 +0.431536i   |c_4| = 0.635812   arg = +0.2375 pi
+  doublet weights (|c_1|,|c_2|) = (0.5282, 1.4206)     note: (0.53, 1.42)
+  b6_common's own c_bare[:2] = (0.5282, 1.4206)  (same construction)
+  frame: FR^dagger FR off-diagonal max (non-orthogonality of the frame) = 0.169
+
+--- kappa list (eigenvalues of the antilinear involution on the four caps) ---
+  expected: kappa = R1bar, -1 ; R_tau ; -1
+   (tau,tau) cap 1: kappa = -0.809017 -0.587785i  (= R1bar),  arg(kappa) = -4/5 pi
+   (tau,tau) cap 2: kappa = -1.000000 +0.000000i  (= -1),  arg(kappa) = 1 pi
+           (tau,1): kappa = -0.309017 -0.951057i  (= R_tau),  arg(kappa) = -3/5 pi
+           (1,tau): kappa = -1.000000 +0.000000i  (= -1),  arg(kappa) = 1 pi
+  check kappa_1 == conj(R_1): 0.0e+00;  kappa_3 == R_tau: 0.0e+00
+
+--- fixed phases: matrix elements lie on the ray e^{-i arg(kappa)/2} R  ---
+   (tau,tau) cap 1: -arg(kappa)/2 = 2/5 pi ; as a ray (mod pi) = 2/5 pi   (expected: 2/5 pi)  match mod pi: True
+   (tau,tau) cap 2: -arg(kappa)/2 = -1/2 pi ; as a ray (mod pi) = 1/2 pi   (expected: 1/2 pi)  match mod pi: True
+           (tau,1): -arg(kappa)/2 = 3/10 pi ; as a ray (mod pi) = 3/10 pi   (expected: 3/10 pi)  match mod pi: True
+           (1,tau): -arg(kappa)/2 = -1/2 pi ; as a ray (mod pi) = 1/2 pi   (expected: 1/2 pi)  match mod pi: True
+  b6_common lock phases s = exp(i arg(lambda)/2) have the opposite sign (s = conj of the ray phase):
+       (tau,tau) cap 1: arg s = -2/5 pi
+       (tau,tau) cap 2: arg s = 1/2 pi
+               (tau,1): arg s = -3/10 pi
+               (1,tau): arg s = 1/2 pi
+
+--- doublet rays: ray(cap1) - ray(cap2) = 9/10 pi (mod pi);  note: pi/10.  minimal angle between the two lines = 0.100000 pi = pi/10.0000
+    chiral caps: ray(tau,1) - ray(1,tau) = 4/5 pi (mod pi) = pi/5.0000  (= half of arg(kappa ratio) = 2/5 pi/2)
+
+--- kappa_(tau,1)/kappa_(1,tau) = R_tau/(-1) = -R_tau:  0.309017+0.951057j;  R1bar^2 = 0.309017+0.951057j;  exp(2 pi i/5)?? = 0.309017+0.951057j
+    -R_tau = R1bar^2 : 2.2e-16;  and 'e^{2 pi i/5} = R1bar^2': 3.5e-16
+    R_1 = R_tau^2 : 3.1e-16

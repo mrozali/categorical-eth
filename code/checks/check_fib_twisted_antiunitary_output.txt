@@ -1,0 +1,32 @@
+
+=== L = 6: twisted chain of 7 links, dim 29, hermitian 0.0e+00 ===
+bare conjugation: ||H* - H||/||H|| = 0.247
+PASS L=6: bare complex conjugation is not a symmetry (> 0.1)
+  center c = 0: reflection alone ||R H R^T - H||/||H|| = 2.586e-01,  R H* R^T = H residual 2.475e-01
+  center c = 1: reflection alone ||R H R^T - H||/||H|| = 3.016e-01,  R H* R^T = H residual 2.984e-01
+  center c = 2: reflection alone ||R H R^T - H||/||H|| = 3.356e-01,  R H* R^T = H residual 3.356e-01
+  center c = 3: reflection alone ||R H R^T - H||/||H|| = 3.356e-01,  R H* R^T = H residual 3.356e-01
+  center c = 4: reflection alone ||R H R^T - H||/||H|| = 3.016e-01,  R H* R^T = H residual 2.984e-01
+  center c = 5: reflection alone ||R H R^T - H||/||H|| = 2.586e-01,  R H* R^T = H residual 2.475e-01
+  center c = 6: reflection alone ||R H R^T - H||/||H|| = 2.470e-01,  R H* R^T = H residual 3.889e-16
+PASS L=6: no bare reflection is a symmetry (min over centers > 1e-2)
+PASS L=6: R_tw = reflection about c = L, times K, is a symmetry (residual < 1e-12)
+antiunitary symmetric centers (< 1e-12): [6]
+
+=== L = 8: twisted chain of 9 links, dim 76, hermitian 0.0e+00 ===
+bare conjugation: ||H* - H||/||H|| = 0.187
+PASS L=8: bare complex conjugation is not a symmetry (> 0.1)
+  center c = 0: reflection alone ||R H R^T - H||/||H|| = 1.862e-01,  R H* R^T = H residual 1.850e-01
+  center c = 1: reflection alone ||R H R^T - H||/||H|| = 2.210e-01,  R H* R^T = H residual 2.207e-01
+  center c = 2: reflection alone ||R H R^T - H||/||H|| = 2.475e-01,  R H* R^T = H residual 2.475e-01
+  center c = 3: reflection alone ||R H R^T - H||/||H|| = 2.475e-01,  R H* R^T = H residual 2.475e-01
+  center c = 4: reflection alone ||R H R^T - H||/||H|| = 2.475e-01,  R H* R^T = H residual 2.475e-01
+  center c = 5: reflection alone ||R H R^T - H||/||H|| = 2.475e-01,  R H* R^T = H residual 2.475e-01
+  center c = 6: reflection alone ||R H R^T - H||/||H|| = 2.210e-01,  R H* R^T = H residual 2.207e-01
+  center c = 7: reflection alone ||R H R^T - H||/||H|| = 1.862e-01,  R H* R^T = H residual 1.850e-01
+  center c = 8: reflection alone ||R H R^T - H||/||H|| = 1.865e-01,  R H* R^T = H residual 3.804e-16
+PASS L=8: no bare reflection is a symmetry (min over centers > 1e-2)
+PASS L=8: R_tw = reflection about c = L, times K, is a symmetry (residual < 1e-12)
+antiunitary symmetric centers (< 1e-12): [8]
+
+ALL PASS

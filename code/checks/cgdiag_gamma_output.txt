@@ -1,0 +1,4 @@
+L=28 files=13 cut=0.0015612
+  pp: Gamma=1.5746 +- 0.0015 (jackknife over k)  npairs=480248  per-k Gamma range 1.562-1.584
+  mm: Gamma=1.5727 +- 0.0007 (jackknife over k)  npairs=3478422  per-k Gamma range 1.569-1.578
+  pm: Gamma=1.5747 +- 0.0007 (jackknife over k)  npairs=1372442  per-k Gamma range 1.570-1.578

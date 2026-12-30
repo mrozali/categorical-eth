@@ -1,0 +1,1 @@
+L=16 opposite cells5x7 N=26466 Gamma=1.501480 cap1=1.595824 cap2=1.596722 gap=0.094793

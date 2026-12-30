@@ -1,0 +1,179 @@
+
+====================================================================================================
+kappa of the charged channels (charged_L*.json channels[*].kappa)
+====================================================================================================
+Paper text: note, S3 section, subsection "Charged operators", paragraph "Normalization": "Here and in tables tab:s3charged and tab:s3disorder kappa divides by the number of pairs of states in the momentum blocks that the operator connects ... and not by dim W_a dim W_b as in the Letter", so the stored kappa are block-matched. The three values for Zbar differ by "1.4% at L=8, 1.2e-3 at L=9, 2.9e-4 at L=10, 1.6e-4 at L=11 and 8e-4 at L=12", and the ratio of the two channels of iA differs from 2 by "1.0%, 4e-3, 1.2e-3, 2e-4 and 5e-4". The normalization of the Letter (smaller deviations, closed forms) is checked in check_s3_kappa_closed_form.py.
+L= 8  Zbar 3 channels: (max-min)/mean 1.428e-02  (max-min)/min 1.439e-02  max|k/mean-1| 7.150e-03 | 5 channels (max-min)/mean 1.428e-02 | iA ratio e1>esgn / e2>e2 = 2.009645  dev from 2: +9.645e-03 (rel +4.82e-03); vs e2b>e2b +9.645e-03; esgn>e1/e2>e2 +9.645e-03
+L= 9  Zbar 3 channels: (max-min)/mean 1.210e-03  (max-min)/min 1.210e-03  max|k/mean-1| 7.799e-04 | 5 channels (max-min)/mean 1.210e-03 | iA ratio e1>esgn / e2>e2 = 2.003980  dev from 2: +3.980e-03 (rel +1.99e-03); vs e2b>e2b +3.980e-03; esgn>e1/e2>e2 +3.980e-03
+L=10  Zbar 3 channels: (max-min)/mean 2.948e-04  (max-min)/min 2.949e-04  max|k/mean-1| 1.474e-04 | 5 channels (max-min)/mean 2.948e-04 | iA ratio e1>esgn / e2>e2 = 2.001243  dev from 2: +1.243e-03 (rel +6.21e-04); vs e2b>e2b +1.243e-03; esgn>e1/e2>e2 +1.243e-03
+L=11  Zbar 3 channels: (max-min)/mean 1.597e-04  (max-min)/min 1.597e-04  max|k/mean-1| 7.985e-05 | 5 channels (max-min)/mean 1.597e-04 | iA ratio e1>esgn / e2>e2 = 2.000195  dev from 2: +1.952e-04 (rel +9.76e-05); vs e2b>e2b +1.952e-04; esgn>e1/e2>e2 +1.952e-04
+L=12  Zbar 3 channels: (max-min)/mean 8.080e-04  (max-min)/min 8.083e-04  max|k/mean-1| 4.349e-04 | 5 channels (max-min)/mean 8.080e-04 | iA ratio e1>esgn / e2>e2 = 2.000526  dev from 2: +5.264e-04 (rel +2.63e-04); vs e2b>e2b +5.264e-04; esgn>e1/e2>e2 +5.264e-04
+Comparison L=8: Zbar spread 1.43e-02 (stated 1.4e-02), iA |ratio-2| 9.64e-03 (stated 1.0e-02)  PASS
+Comparison L=9: Zbar spread 1.21e-03 (stated 1.2e-03), iA |ratio-2| 3.98e-03 (stated 4.0e-03)  PASS
+Comparison L=10: Zbar spread 2.95e-04 (stated 2.9e-04), iA |ratio-2| 1.24e-03 (stated 1.2e-03)  PASS
+Comparison L=11: Zbar spread 1.60e-04 (stated 1.6e-04), iA |ratio-2| 1.95e-04 (stated 2.0e-04)  PASS
+Comparison L=12: Zbar spread 8.08e-04 (stated 8.0e-04), iA |ratio-2| 5.26e-04 (stated 5.0e-04)  PASS
+block-matched kappa numbers of the note: PASS
+
+====================================================================================================
+ratios of the charged channels against omega at L=12
+====================================================================================================
+Paper text: note, S3 section, subsection "Charged operators", paragraph "Sector blindness": at L=12 the Zbar channels (e,2)->(e,1) and (e,2)->(e,sgn) "agree to 1.5% at these frequencies and to 3% at every frequency", and the two channels of iA "to 4%". Letter, same subsection and paragraph: Zbar "to 3% at every frequency", iA "to 4%".
+-- Zbar e2>esgn / e2>e1: table frequencies omega=0.01,0.05,0.2,1 (3 merged bins, stored charged_q_table): 1.013 1.011 0.985 1.009   max |Q-1| = 1.46%
+   binning merge=2 nmin=2000: 18 points, omega 0.0013-5.800, max |ratio-1| = 2.92% at omega=0.297 (ratio 0.9708 +- 0.0006, 51.3 sigma)  <- figure function (merge 2, nmin 2000)
+      omega   ratio    err(stat)  npairs(min)  (ratio-1)/err
+       0.0013 1.0274  0.0090       51600   +3.03
+       0.0021 1.0214  0.0070       85299   +3.06
+       0.0034 0.9997  0.0054      139343   -0.07
+       0.0057 1.0083  0.0042      229191   +1.97
+       0.0093 1.0107  0.0033      376084   +3.25
+       0.0152 1.0185  0.0026      616274   +7.11
+       0.0250 1.0110  0.0020     1010459   +5.46
+       0.0410 1.0090  0.0016     1654935   +5.73
+       0.0673 1.0143  0.0012     2707012   +11.60
+       0.1104 1.0118  0.0010     4419690   +12.27
+       0.1812 0.9939  0.0007     7189174   -8.27
+       0.2972 0.9708  0.0006    11624676   -51.27
+       0.4877 1.0051  0.0005    18596626   +11.02
+       0.8002 1.0125  0.0004    29186969   +33.28
+       1.3129 0.9974  0.0003    44318597   -8.67
+       2.1543 0.9995  0.0003    62964385   -2.04
+       3.5347 0.9990  0.0002    72666018   -4.46
+       5.7996 1.0049  0.0003    41522988   +15.58
+      max err 0.0090; frequency range where |ratio-1|<=1.5%: bins failing: 0.001(+2.7%), 0.002(+2.1%), 0.015(+1.8%), 0.297(-2.9%)
+   binning merge=1 nmin=2000: 36 points, omega 0.0011-6.564, max |ratio-1| = 4.34% at omega=0.001 (ratio 1.0434 +- 0.0122, 3.6 sigma)
+   binning merge=3 nmin=2000: 12 points, omega 0.0014-5.124, max |ratio-1| = 2.72% at omega=0.001 (ratio 1.0272 +- 0.0069, 4.0 sigma)
+   binning merge=2 nmin=200: 19 points, omega 0.0013-9.516, max |ratio-1| = 3.36% at omega=9.516 (ratio 1.0336 +- 0.0869, 0.4 sigma)
+-- iA e1>esgn / e2>e2: table frequencies omega=0.01,0.05,0.2,1 (3 merged bins, stored charged_q_table): 0.973 1.002 1.041 0.990   max |Q-1| = 4.09%
+   binning merge=2 nmin=2000: 18 points, omega 0.0013-5.800, max |ratio-1| = 4.18% at omega=0.181 (ratio 1.0418 +- 0.0009, 48.1 sigma)  <- figure function (merge 2, nmin 2000)
+      omega   ratio    err(stat)  npairs(min)  (ratio-1)/err
+       0.0013 0.9646  0.0096       25675   -3.70
+       0.0021 0.9782  0.0075       42537   -2.90
+       0.0034 0.9843  0.0059       70161   -2.68
+       0.0057 0.9741  0.0046      114037   -5.68
+       0.0093 0.9739  0.0035      188239   -7.35
+       0.0152 0.9794  0.0028      308206   -7.37
+       0.0250 0.9866  0.0022      505464   -6.11
+       0.0410 0.9994  0.0017      827295   -0.35
+       0.0673 1.0099  0.0014     1354279   +7.20
+       0.1104 1.0294  0.0011     2210962   +26.87
+       0.1812 1.0418  0.0009     3596744   +48.12
+       0.2972 1.0342  0.0007     5815352   +50.39
+       0.4877 0.9890  0.0005     9303634   -21.40
+       0.8002 0.9791  0.0004    14602700   -51.50
+       1.3129 1.0105  0.0003    22176608   +31.01
+       2.1543 1.0012  0.0003    31503778   +4.23
+       3.5347 1.0004  0.0003    36337793   +1.46
+       5.7996 1.0015  0.0003    20738913   +4.28
+      max err 0.0096; frequency range where |ratio-1|<=1.5%: bins failing: 0.001(-3.5%), 0.002(-2.2%), 0.003(-1.6%), 0.006(-2.6%), 0.009(-2.6%), 0.015(-2.1%), 0.110(+2.9%), 0.181(+4.2%), 0.297(+3.4%), 0.800(-2.1%)
+   binning merge=1 nmin=2000: 36 points, omega 0.0011-6.564, max |ratio-1| = 5.21% at omega=0.001 (ratio 0.9479 +- 0.0125, 4.2 sigma)
+   binning merge=3 nmin=2000: 12 points, omega 0.0014-5.124, max |ratio-1| = 3.71% at omega=0.263 (ratio 1.0371 +- 0.0006, 63.4 sigma)
+   binning merge=2 nmin=200: 19 points, omega 0.0013-9.516, max |ratio-1| = 5.76% at omega=9.516 (ratio 0.9424 +- 0.0625, 0.9 sigma)
+
+====================================================================================================
+entropy-exponent ranges (s3_paper_numbers.json exponent_fit[obs|sector][window][range].p)
+====================================================================================================
+Paper text: Letter, section "Group symmetry: an S_3 chain", subsection "Neutral and dressed observables", paragraph "Off-diagonal elements": primary window "0.48--0.51" over L=10--12 "for the three observables in all sectors" and "0.45--0.53 over L=8--12". Note, S3 section, subsection "Off-diagonal matrix elements", paragraph "Exponents": the primary window takes the values quoted in the Letter, control windows "0.47--0.50 and 0.49--0.51 over L=10--12" (low and high window). Subsection "Diagonal matrix elements", paragraph "Three invariant observables": the entropy of a single block "would raise the fitted exponents by about 10%".
+primary  L=10-12 : p range 0.4811 - 0.5094  (min ('three', 'esgn'), max ('field', 'c1'))   per observable: bond 0.489 - 0.503  field 0.489 - 0.509  three 0.481 - 0.497   | p_blk range 0.5267 - 0.5577 | p_blk/p: 1.095 - 1.095 (mean 1.095), (p_blk-p)=0.046-0.048
+primary  L=8-12  : p range 0.4537 - 0.5345  (min ('field', 'e2'), max ('field', 'esgn'))   per observable: bond 0.477 - 0.504  field 0.454 - 0.535  three 0.465 - 0.506   | p_blk range 0.5024 - 0.5914 | p_blk/p: 1.106 - 1.107 (mean 1.107), (p_blk-p)=0.049-0.057
+low      L=10-12 : p range 0.4749 - 0.5004  (min ('three', 'e1'), max ('field', 'tp'))   per observable: bond 0.484 - 0.499  field 0.482 - 0.500  three 0.475 - 0.490   | p_blk range 0.5198 - 0.5478 | p_blk/p: 1.095 - 1.095 (mean 1.095), (p_blk-p)=0.045-0.047
+low      L=8-12  : p range 0.3974 - 0.4801  (min ('field', 'e1'), max ('bond', 'c1'))   per observable: bond 0.433 - 0.480  field 0.397 - 0.476  three 0.408 - 0.473   | p_blk range 0.4402 - 0.5315 | p_blk/p: 1.107 - 1.108 (mean 1.107), (p_blk-p)=0.043-0.051
+high     L=10-12 : p range 0.4863 - 0.5093  (min ('field', 'esgn'), max ('field', 'c1'))   per observable: bond 0.503 - 0.509  field 0.486 - 0.509  three 0.498 - 0.508   | p_blk range 0.5324 - 0.5575 | p_blk/p: 1.095 - 1.095 (mean 1.095), (p_blk-p)=0.046-0.048
+high     L=8-12  : p range 0.4907 - 0.5332  (min ('field', 'cxi'), max ('field', 'e1'))   per observable: bond 0.504 - 0.512  field 0.491 - 0.533  three 0.499 - 0.513   | p_blk range 0.5433 - 0.5898 | p_blk/p: 1.106 - 1.107 (mean 1.107), (p_blk-p)=0.053-0.057
+Comparison (two decimals): primary L=10-12 0.48--0.51 (stated 0.48--0.51), primary L=8-12 0.45--0.53 (stated 0.45--0.53), low window L=10-12 0.47--0.50 (stated 0.47--0.50), high window L=10-12 0.49--0.51 (stated 0.49--0.51).
+table-precision (3 decimals) extremes primary 8-12: 0.454 0.535
+e1 bond primary 8-12: p=0.4854 p_blk=0.5371 ratio 1.107
+
+====================================================================================================
+compensated e^{S/2} RMS (primary window), s3_paper_numbers.json compensated[obs|sector][L]
+====================================================================================================
+Paper text: Letter, S3 section, subsection "Neutral and dressed observables", paragraph "Off-diagonal elements": the compensated quantity "is constant within a few percent from L=10 on, and the same in all sectors to 3--5% at L=11 and 12". The note, subsection "Off-diagonal matrix elements", paragraph "Exponents", says the same.
+bond   L= 8: sector values 0.1963 0.2118 0.1850 0.2009 0.1906 0.2061 0.1876   (max-min)/mean 13.60%   stored comp_rel_spread 13.60%   (max-min)/(2 mean) 6.80%   rms spread/mean 4.66%
+bond   L= 9: sector values 0.1951 0.2026 0.2020 0.2060 0.2081 0.2029 0.2014   (max-min)/mean 6.39%   stored comp_rel_spread 6.39%   (max-min)/(2 mean) 3.20%   rms spread/mean 1.86%
+bond   L=10: sector values 0.2038 0.2030 0.2077 0.2091 0.1989 0.2083 0.1990   (max-min)/mean 5.00%   stored comp_rel_spread 5.00%   (max-min)/(2 mean) 2.50%   rms spread/mean 1.93%
+bond   L=11: sector values 0.2033 0.2026 0.2032 0.2044 0.2039 0.2048 0.1989   (max-min)/mean 2.87%   stored comp_rel_spread 2.87%   (max-min)/(2 mean) 1.43%   rms spread/mean 0.89%
+bond   L=12: sector values 0.2076 0.2075 0.2079 0.2078 0.1990 0.2078 0.1987   (max-min)/mean 4.47%   stored comp_rel_spread 4.47%   (max-min)/(2 mean) 2.24%   rms spread/mean 1.96%
+field  L= 8: sector values 0.2408 0.3040 0.2035 0.2418 0.2306 0.2603 0.2263   (max-min)/mean 41.22%   stored comp_rel_spread 41.22%   (max-min)/(2 mean) 20.61%   rms spread/mean 12.02%
+field  L= 9: sector values 0.2448 0.2624 0.2518 0.2610 0.2662 0.2596 0.2618   (max-min)/mean 8.29%   stored comp_rel_spread 8.29%   (max-min)/(2 mean) 4.14%   rms spread/mean 2.64%
+field  L=10: sector values 0.2524 0.2524 0.2598 0.2601 0.2482 0.2630 0.2498   (max-min)/mean 5.80%   stored comp_rel_spread 5.80%   (max-min)/(2 mean) 2.90%   rms spread/mean 2.09%
+field  L=11: sector values 0.2539 0.2528 0.2542 0.2556 0.2548 0.2574 0.2483   (max-min)/mean 3.57%   stored comp_rel_spread 3.57%   (max-min)/(2 mean) 1.79%   rms spread/mean 1.04%
+field  L=12: sector values 0.2580 0.2584 0.2582 0.2574 0.2467 0.2579 0.2462   (max-min)/mean 4.77%   stored comp_rel_spread 4.77%   (max-min)/(2 mean) 2.38%   rms spread/mean 2.05%
+three  L= 8: sector values 0.1448 0.1647 0.1343 0.1459 0.1408 0.1553 0.1415   (max-min)/mean 20.69%   stored comp_rel_spread 20.69%   (max-min)/(2 mean) 10.34%   rms spread/mean 6.39%
+three  L= 9: sector values 0.1521 0.1572 0.1544 0.1581 0.1612 0.1583 0.1565   (max-min)/mean 5.79%   stored comp_rel_spread 5.79%   (max-min)/(2 mean) 2.90%   rms spread/mean 1.73%
+three  L=10: sector values 0.1549 0.1539 0.1584 0.1588 0.1511 0.1592 0.1517   (max-min)/mean 5.25%   stored comp_rel_spread 5.25%   (max-min)/(2 mean) 2.63%   rms spread/mean 2.03%
+three  L=11: sector values 0.1560 0.1559 0.1566 0.1572 0.1571 0.1577 0.1531   (max-min)/mean 2.96%   stored comp_rel_spread 2.96%   (max-min)/(2 mean) 1.48%   rms spread/mean 0.90%
+three  L=12: sector values 0.1602 0.1602 0.1604 0.1601 0.1534 0.1602 0.1532   (max-min)/mean 4.58%   stored comp_rel_spread 4.58%   (max-min)/(2 mean) 2.29%   rms spread/mean 1.99%
+-- variation with L within a sector, (max-min)/mean over L=9..12 and L=10..12, per observable (min..max over sectors)
+bond   L=9..12: 1.3% - 6.2%   values (bond e1): 0.1963 0.1951 0.2038 0.2033 0.2076
+bond   L=10..12: 0.2% - 2.5%   values (bond e1): 0.1963 0.1951 0.2038 0.2033 0.2076
+field  L=9..12: 2.1% - 7.7%   values (bond e1): 0.2408 0.2448 0.2524 0.2539 0.2580
+field  L=10..12: 1.4% - 3.2%   values (bond e1): 0.2408 0.2448 0.2524 0.2539 0.2580
+three  L=9..12: 1.6% - 6.5%   values (bond e1): 0.1448 0.1521 0.1549 0.1560 0.1602
+three  L=10..12: 1.0% - 4.0%   values (bond e1): 0.1448 0.1521 0.1549 0.1560 0.1602
+Comparison: spread over the sectors, (max-min)/mean, over the three observables at L=11 and 12: 2.9% to 4.8% (stated 3--5%).
+
+====================================================================================================
+scatter of <r> (s3_paper_numbers.json r[L|sector].r)
+====================================================================================================
+Paper text: note, S3 section, subsection "Level statistics": at L=8 and 9 "the values scatter by about 0.01 around the GOE value" (0.5307), and at L=12 every sector lies within 0.003 of it.
+L= 8: r = 0.5197 0.5269 0.5282 0.5277 0.5025 0.5189 0.5155  | std(ddof0) 0.0085 std(ddof1) 0.0092 max-min 0.0258 max|r-0.5307| 0.0282 rms dev from GOE 0.0137  mean stat err 0.0083
+L= 9: r = 0.5172 0.5336 0.5243 0.5294 0.5376 0.5306 0.5306  | std(ddof0) 0.0061 std(ddof1) 0.0066 max-min 0.0204 max|r-0.5307| 0.0135 rms dev from GOE 0.0063  mean stat err 0.0049
+L=10: r = 0.5333 0.5299 0.5273 0.5316 0.5282 0.5306 0.5294  | std(ddof0) 0.0019 std(ddof1) 0.0020 max-min 0.0060 max|r-0.5307| 0.0034 rms dev from GOE 0.0020  mean stat err 0.0027
+L=11: r = 0.5280 0.5281 0.5300 0.5298 0.5331 0.5298 0.5315  | std(ddof0) 0.0017 std(ddof1) 0.0018 max-min 0.0052 max|r-0.5307| 0.0027 rms dev from GOE 0.0018  mean stat err 0.0016
+L=12: r = 0.5303 0.5295 0.5314 0.5314 0.5337 0.5311 0.5294  | std(ddof0) 0.0013 std(ddof1) 0.0015 max-min 0.0043 max|r-0.5307| 0.0030 rms dev from GOE 0.0014  mean stat err 0.0009
+
+====================================================================================================
+spread of the central averages of O(E) between the seven sectors, L=12
+====================================================================================================
+Paper text: Letter Table II (tab:checks), S3 column, last row (spread of O(E)): "<= 6e-4".
+bond   stored means 0.328900 0.329211 0.329029 0.328988 0.329086 0.329049 0.329027   spread (max-min) stored 3.108e-04   recomputed from npz 3.108e-04  (max dev from mean: 1.693e-04)   other windows from stored: diag stored 0.328900-0.329211
+field  stored means -0.009821 -0.010147 -0.009613 -0.009660 -0.009744 -0.009984 -0.009631   spread (max-min) stored 5.342e-04   recomputed from npz 5.342e-04  (max dev from mean: 3.474e-04)   other windows from stored: diag stored -0.010147--0.009613
+three  stored means 0.105090 0.104882 0.105009 0.105041 0.104966 0.104990 0.105012   spread (max-min) stored 2.082e-04   recomputed from npz 2.082e-04  (max dev from mean: 1.165e-04)   other windows from stored: diag stored 0.104882-0.105090
+
+====================================================================================================
+running means of the seven sectors at L=12 (figure code s3clean_paper.fig_diag: 59 bins between the 1% and 99% quantiles of E/L of sector e2, weighted mean per sector, bins with weight<=30 blank)
+====================================================================================================
+Paper text: note, S3 section, subsection "Diagonal matrix elements", paragraph "Thermalization of the diagonal elements": the running means of the seven sectors "coincide to a few times 1e-3 in the bulk of the spectrum".
+bond  : max over bins of (max-min over sectors) = 1.304e-02 at E/L=1.708; median over bins 1.083e-03; max |mean_s - sector-average| = 7.159e-03; central 50% of bins max range 2.459e-03
+   bond range over sectors per bin (E/L, spread): -0.26:3.2e-03 -0.12:2.0e-03 0.01:5.4e-04 0.15:6.4e-04 0.29:7.5e-04 0.43:3.6e-04 0.57:4.2e-04 0.71:6.9e-04 0.84:1.3e-03 0.98:6.8e-04 1.12:2.3e-03 1.26:1.9e-03 1.40:5.2e-03 1.54:8.3e-03 1.67:1.1e-02
+field : max over bins of (max-min over sectors) = 2.259e-02 at E/L=1.708; median over bins 1.768e-03; max |mean_s - sector-average| = 1.227e-02; central 50% of bins max range 4.531e-03
+three : max over bins of (max-min over sectors) = 1.519e-02 at E/L=1.708; median over bins 8.766e-04; max |mean_s - sector-average| = 8.214e-03; central 50% of bins max range 2.573e-03
+
+====================================================================================================
+dressed observable ratio (charged_L*.json diagonal_terms["DT|e2>e2b"].mean_abs_over_offdiag_rms)
+====================================================================================================
+Paper text: note, S3 section, subsection "Charged operators", paragraph "The dressed observable": the ratio "grows from 23 to 80, by a factor that reaches 1.6 per site at the largest sizes". The values at the intermediate sizes are printed below and are not quoted in the text.
+ratio per L: L=8:22.82 L=9:25.10 L=10:32.85 L=11:50.16 L=12:80.54
+   L=8->9: factor 1.100
+   L=9->10: factor 1.309
+   L=10->11: factor 1.527
+   L=11->12: factor 1.605
+Comparison: largest factor per site 1.605 (L=11 to 12), stated "reaches 1.6 per site at the largest sizes".
+   geometric mean per site L=8-12: 1.371
+   geometric mean per site L=9-12: 1.475
+   geometric mean per site L=10-12: 1.566
+   geometric mean per site L=11-12: 1.605
+   from table: dressed_ratio_vs_S slope 8-12 = {'slope': 0.30694374262639157, 'err': 0.04244447929577088}  10-12 = {'slope': 0.425686122721285, 'err': 0.013362086446136666}
+
+====================================================================================================
+smallest gap in any block (union of stored eigenvalues per block, sorted)
+====================================================================================================
+Paper text: note, S3 section, subsection "Symmetry sectors", paragraph "Checks of the construction": "at L=8--11 no gap in any block is below 1e-9, and the smallest at L=11 is 3.6e-6".
+L= 8: smallest gap 6.289e-04 in block tm_n0; gaps < 1e-9: 0; per sector e1:3.04e-03 esgn:4.76e-03 e2:1.19e-03 tp:9.61e-04 tm:6.29e-04 c1:7.15e-04 cxi:6.44e-04
+L= 9: smallest gap 1.127e-04 in block tm_n2; gaps < 1e-9: 0; per sector e1:1.51e-03 esgn:2.26e-03 e2:5.66e-04 tp:2.48e-04 tm:1.13e-04 c1:1.95e-04 cxi:3.56e-04
+L=10: smallest gap 4.482e-05 in block tm_n0; gaps < 1e-9: 0; per sector e1:2.61e-04 esgn:3.25e-04 e2:8.16e-05 tp:7.52e-05 tm:4.48e-05 c1:5.93e-05 cxi:9.94e-05
+L=11: smallest gap 3.647e-06 in block tm_n0; gaps < 1e-9: 0; per sector e1:5.54e-05 esgn:1.45e-04 e2:1.40e-05 tp:9.71e-06 tm:3.65e-06 c1:1.55e-05 cxi:6.97e-06
+L=12: smallest gap 1.501e-06 in block cxi_n1; gaps < 1e-9: 0; per sector e1:1.25e-05 esgn:1.68e-06 e2:2.30e-06 tp:3.74e-06 tm:2.90e-06 c1:1.91e-06 cxi:1.50e-06
+
+====================================================================================================
+Letter Table II (tab:checks), S3 column
+====================================================================================================
+Paper text: Letter Table II, S3 column: largest L 12 | largest block 2.2e4 | <r> 0.529--0.534 | Sigma_d exponent 0.50--0.56 | variance ratio 1.94--2.07 | Gamma 1.62--1.77 | max|z|-sqrt(2 ln N) <= 1.2 | spread of O(E) <= 6e-4.
+largest block at L=12: 22150  (per sector: e1:7420 esgn:7408 e2:14784 tp:22150 tm:22150 c1:14784 cxi:14784)
+gap ratio L=12: 0.5294 - 0.5337  per sector 0.5303 0.5295 0.5314 0.5314 0.5337 0.5311 0.5294 (r_range stored: [0.5293771096447483, 0.5336511614815138] )
+Sigma_d exponent (minus slope vs S, L=10-12): bond 0.5012 - 0.5510  field 0.5183 - 0.5605  three 0.5087 - 0.5495  all: 0.5012 - 0.5605
+Sigma_d exponent (minus slope vs S, L=8-12): bond 0.3974 - 0.4741  field 0.3583 - 0.4491  three 0.3732 - 0.4575  all: 0.3583 - 0.4741
+variance ratio Sigma_d^2/Sigma_od^2 L=12: bond 1.962 - 2.042  field 1.935 - 2.051  three 1.936 - 2.066  all: 1.935 - 2.066
+Gamma L=12: bond 1.616 - 1.669  field 1.648 - 1.767  three 1.640 - 1.717  all: 1.616 - 1.767
+largest excess of max|z| over sqrt(2 ln N), L=12: 1.154 (e1)  per sector e1:1.15 esgn:1.15 e2:0.99 tp:0.50 tm:0.27 c1:0.56 cxi:0.21 | per observable max: bond 0.961 field 1.154 three 1.031
+spread of central averages at L=12 (max-min over seven sectors), per observable: bond 3.108e-04  field 5.342e-04  three 2.082e-04

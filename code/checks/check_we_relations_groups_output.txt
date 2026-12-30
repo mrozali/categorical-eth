@@ -1,0 +1,88 @@
+
+===== Part A: S3 chain, L=6 =====
+||[H,U(T)]|| = 0.0  ||[H,U(C)]|| = 0.0
+U(C) Zbar U(C)^dag = xi^2 Zbar residual: 5.759292404456757e-16   (vs xi Zbar: 1.7320508075688772 )
+U(T) Zbar U(T) = Zbar^dag residual: 4.710277376051326e-16
+U(C) A U(C)^dag = A residual: 0.0
+U(T) A U(T) = -A residual: 0.0
+dims: 1 122, sgn 121, xi 243 (total 729)
+check U(C)=xi on xi basis: 4.953417758628217e-16  U(C)=xi^2 on partner: 5.225867067904713e-16  partner energy resid: 5.240440846246284e-15
+A1 selection rules: ||P_b O P_a||/||O||  (rows b, cols a)
+ O=Zbar   (a->b; columns a)           1        sgn         xi        xi2
+   b=    1             2.63e-16   2.22e-16   4.13e-01   4.59e-16
+   b=  sgn             2.22e-16   2.61e-16   4.03e-01   4.53e-16
+   b=   xi             4.37e-16   4.26e-16   7.90e-16   5.77e-01
+   b=  xi2             4.13e-01   4.03e-01   7.27e-16   7.59e-16
+  max over forbidden entries (Zbar): 7.90e-16
+  allowed entries norms: {'1->xi2': 0.4133, 'sgn->xi2': 0.4032, 'xi->1': 0.4133, 'xi->sgn': 0.4032, 'xi2->xi': 0.5774}
+ O=iAbar   (a->b; columns a)           1        sgn         xi        xi2
+   b=    1             2.09e-16   4.08e-01   4.47e-16   4.49e-16
+   b=  sgn             4.08e-01   2.26e-16   4.50e-16   4.52e-16
+   b=   xi             4.50e-16   4.49e-16   5.77e-01   7.69e-16
+   b=  xi2             4.47e-16   4.49e-16   7.71e-16   5.77e-01
+  max over forbidden entries (iAbar): 7.71e-16
+  allowed entries norms: {'1->sgn': 0.4082, 'sgn->1': 0.4082, 'xi->xi': 0.5774, 'xi2->xi2': 0.5774}
+A2 WE relations (relative residuals):
+  <1,n|Zb|xi,m> = <1,n|Zb^dag|xi2,m>               1.95e-15   (max|elem|=6.030e-01)
+  <sgn,n|Zb|xi,m> = -<sgn,n|Zb^dag|xi2,m>          8.23e-16   (max|elem|=4.452e-01)
+  <xi2,n|Zb|1,m> = <xi,n|Zb^dag|1,m>               7.42e-16   (max|elem|=6.030e-01)
+  <xi,n|Zb|xi2,m> = <xi2,n|Zb^dag|xi,m>            1.84e-15   (max|elem|=6.885e-01)
+  <xi,n|iAb|xi,m> = -<xi2,n|iAb|xi2,m>             1.74e-15   (max|elem|=1.215e+00)
+Frobenius norms: Zb xi->1: 4.5552, Zb xi->sgn: 4.4441, iAb 1->sgn: 6.3640, iAb xi->xi: 9.0000
+
+===== Part A: S3 chain, L=7 =====
+||[H,U(T)]|| = 0.0  ||[H,U(C)]|| = 0.0
+U(C) Zbar U(C)^dag = xi^2 Zbar residual: 5.759292404456757e-16   (vs xi Zbar: 1.7320508075688772 )
+U(T) Zbar U(T) = Zbar^dag residual: 4.775249788392736e-16
+U(C) A U(C)^dag = A residual: 0.0
+U(T) A U(T) = -A residual: 0.0
+dims: 1 365, sgn 364, xi 729 (total 2187)
+check U(C)=xi on xi basis: 8.334186429659805e-16  U(C)=xi^2 on partner: 8.417824985046159e-16  partner energy resid: 8.893748441248501e-15
+A1 selection rules: ||P_b O P_a||/||O||  (rows b, cols a)
+ O=Zbar   (a->b; columns a)           1        sgn         xi        xi2
+   b=    1             4.70e-16   4.15e-16   4.10e-01   8.88e-16
+   b=  sgn             4.15e-16   4.68e-16   4.06e-01   8.89e-16
+   b=   xi             8.65e-16   8.72e-16   1.59e-15   5.77e-01
+   b=  xi2             4.10e-01   4.06e-01   1.54e-15   1.58e-15
+  max over forbidden entries (Zbar): 1.59e-15
+  allowed entries norms: {'1->xi2': 0.4102, 'sgn->xi2': 0.4063, 'xi->1': 0.4102, 'xi->sgn': 0.4063, 'xi2->xi': 0.5774}
+ O=iAbar   (a->b; columns a)           1        sgn         xi        xi2
+   b=    1             4.39e-16   4.08e-01   9.15e-16   9.15e-16
+   b=  sgn             4.08e-01   4.40e-16   9.17e-16   9.17e-16
+   b=   xi             9.23e-16   9.26e-16   5.77e-01   1.61e-15
+   b=  xi2             9.24e-16   9.25e-16   1.61e-15   5.77e-01
+  max over forbidden entries (iAbar): 1.61e-15
+  allowed entries norms: {'1->sgn': 0.4082, 'sgn->1': 0.4082, 'xi->xi': 0.5774, 'xi2->xi2': 0.5774}
+A2 WE relations (relative residuals):
+  <1,n|Zb|xi,m> = <1,n|Zb^dag|xi2,m>               2.35e-15   (max|elem|=5.665e-01)
+  <sgn,n|Zb|xi,m> = -<sgn,n|Zb^dag|xi2,m>          2.14e-15   (max|elem|=4.225e-01)
+  <xi2,n|Zb|1,m> = <xi,n|Zb^dag|1,m>               1.18e-15   (max|elem|=5.665e-01)
+  <xi,n|Zb|xi2,m> = <xi2,n|Zb^dag|xi,m>            2.81e-15   (max|elem|=6.539e-01)
+  <xi,n|iAb|xi,m> = -<xi2,n|iAb|xi2,m>             3.58e-15   (max|elem|=9.312e-01)
+Frobenius norms: Zb xi->1: 7.2506, Zb xi->sgn: 7.1813, iAb 1->sgn: 10.2050, iAb xi->xi: 14.4321
+
+===== Part B: type-III Z2^3 chain, eta_even-twisted, L=8 =====
+||[Htw,eta_odd]|| 0.0e+00  ||[Htw,eta_even]|| 0.0e+00  ||[Htw,etat_CZ]|| 0.0e+00
+||{etat_CZ,eta_odd}|| 0.0e+00  ||[etat_CZ,eta_even]|| 0.0e+00  ||[eta_odd,eta_even]|| 0.0e+00
+etat_CZ^2 = 1 residual: 0.0e+00
+eps=+1: block dim 64; |-> eta_odd=-1 resid 2.9e-16, eta_even=eps resid 2.6e-16, energy resid 5.3e-15, orthonormal resid 2.9e-15
+eps=-1: block dim 64; |-> eta_odd=-1 resid 2.8e-16, eta_even=eps resid 2.6e-16, energy resid 2.7e-15, orthonormal resid 2.4e-15
+B1 Z1Z3            best Pauli 1   (resid 3.0e-16); predicted 1   resid 3.0e-16; max|O|=<basis-dependent>  mean diag(O_M) mid-half = 0.02150
+B2 eta_odd Z1Z3    best Pauli sz  (resid 2.5e-16); predicted sz  resid 2.5e-16; max|O|=<basis-dependent>  mean diag(O_M) mid-half = 0.02150
+B3 etat_CZ Z1Z3    best Pauli sx  (resid 3.0e-16); predicted sx  resid 3.0e-16; max|O|=<basis-dependent>  mean diag(O_M) mid-half = 0.02150
+B4 Z1              best Pauli sx  (resid 3.8e-16); predicted sx  resid 3.8e-16; max|O|=<basis-dependent>
+   B4 reduced operator: <+,n|Z1|-,m> vs <+,n|eta_CZ|+,m> (up to sign) resid 0.0e+00 (+: 0.0e+00, -: 2.0e+00), max|eta_CZ elem|=<basis-dependent>
+B5 Z2 (eps=+1 -> eps=-1): best Pauli 1 resid 3.6e-16; identity-pattern resid 3.6e-16; max|elem|=<basis-dependent>
+
+===== Part B: type-III Z2^3 chain, eta_even-twisted, L=10 =====
+||[Htw,eta_odd]|| 0.0e+00  ||[Htw,eta_even]|| 0.0e+00  ||[Htw,etat_CZ]|| 0.0e+00
+||{etat_CZ,eta_odd}|| 0.0e+00  ||[etat_CZ,eta_even]|| 0.0e+00  ||[eta_odd,eta_even]|| 0.0e+00
+etat_CZ^2 = 1 residual: 0.0e+00
+eps=+1: block dim 256; |-> eta_odd=-1 resid 3.7e-16, eta_even=eps resid 3.3e-16, energy resid 4.9e-15, orthonormal resid 4.2e-15
+eps=-1: block dim 256; |-> eta_odd=-1 resid 4.1e-16, eta_even=eps resid 3.0e-16, energy resid 4.5e-15, orthonormal resid 5.6e-15
+B1 Z1Z3            best Pauli 1   (resid 4.1e-16); predicted 1   resid 4.1e-16; max|O|=<basis-dependent>  mean diag(O_M) mid-half = <basis-dependent>
+B2 eta_odd Z1Z3    best Pauli sz  (resid 3.9e-16); predicted sz  resid 3.9e-16; max|O|=<basis-dependent>  mean diag(O_M) mid-half = <basis-dependent>
+B3 etat_CZ Z1Z3    best Pauli sx  (resid 4.1e-16); predicted sx  resid 4.1e-16; max|O|=<basis-dependent>  mean diag(O_M) mid-half = <basis-dependent>
+B4 Z1              best Pauli sx  (resid 6.5e-16); predicted sx  resid 6.5e-16; max|O|=0.839
+   B4 reduced operator: <+,n|Z1|-,m> vs <+,n|eta_CZ|+,m> (up to sign) resid 0.0e+00 (+: 0.0e+00, -: 2.0e+00), max|eta_CZ elem|=0.839
+B5 Z2 (eps=+1 -> eps=-1): best Pauli 1 resid 4.3e-16; identity-pattern resid 4.3e-16; max|elem|=<basis-dependent>

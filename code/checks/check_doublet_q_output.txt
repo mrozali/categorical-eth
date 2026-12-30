@@ -1,0 +1,14 @@
+L=14 opposite pairs=12 full-block q=0.071272 to 0.468370 mean Gamma(q)=1.477138
+L=14 opposite insufficient entries for 5 x 7 binning
+L=14 matched pairs=12 full-block q=0.485535 to 0.726741 mean Gamma(q)=1.313983
+L=16 opposite pairs=14 full-block q=0.067425 to 0.521619 mean Gamma(q)=1.476394
+L=16 opposite cells5x7 N=26466 Gamma=1.501480 cap1=1.595824 cap2=1.596722 gap=0.094793
+L=16 matched pairs=14 full-block q=0.547368 to 0.632077 mean Gamma(q)=1.316292
+L=18 opposite pairs=16 full-block q=0.065230 to 0.530486 mean Gamma(q)=1.475796
+L=18 opposite cells5x7 N=213890 Gamma=1.502696 cap1=1.600563 cap2=1.598982 gap=0.097076
+L=18 opposite cells10x14 N=202838 Gamma=1.490290 cap1=1.585331 cap2=1.585911 gap=0.095330
+L=18 matched pairs=16 full-block q=0.553537 to 0.587512 mean Gamma(q)=1.318271
+L=20 opposite pairs=18 full-block q=0.066187 to 0.566446 mean Gamma(q)=1.473563
+L=20 opposite cells5x7 N=1339886 Gamma=1.489763 cap1=1.596111 cap2=1.588382 gap=0.102483
+L=20 opposite cells10x14 N=1339886 Gamma=1.484397 cap1=1.586941 cap2=1.582876 gap=0.100512
+L=20 matched pairs=18 full-block q=0.565213 to 0.576334 mean Gamma(q)=1.318393

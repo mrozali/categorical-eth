@@ -1,0 +1,42 @@
+
+=== L = 14: 12 matched pairs of blocks (p = 0), 168 pairs in all, bases matched in H(0.8) to 2e-12
+  1. (tau,tau)           P(omega = 0)/P(omega < 3, 6, 12 spacings) = 2.33 +- 0.27, 2.85 +- 0.25, 4.12 +- 0.33
+  1. two (tau,tau) caps  P(omega = 0)/P(omega < 3, 6, 12 spacings) = 2.66 +- 0.21, 3.20 +- 0.19, 4.26 +- 0.21
+  1. equal weight        P(omega = 0)/P(omega < 3, 6, 12 spacings) = 3.04 +- 0.19, 3.54 +- 0.19, 3.86 +- 0.19
+  2. (tau,tau)           rms over blocks of the block average of the diagonal, over its rms: 0.198, noise 1/sqrt(N): 0.213
+  2. two (tau,tau) caps  rms over blocks of the block average of the diagonal, over its rms: 0.178, noise 1/sqrt(N): 0.213
+  2. equal weight        rms over blocks of the block average of the diagonal, over its rms: 0.203, noise 1/sqrt(N): 0.213
+  3. (tau,tau)           spread of the strength over k at fixed p 0.052, max/min over p 5.12, largest |S(p) - S(-p)|/mean 0.000
+  3. two (tau,tau) caps  spread of the strength over k at fixed p 0.052, max/min over p 13.05, largest |S(p) - S(-p)|/mean 0.346
+  3. equal weight        spread of the strength over k at fixed p 0.053, max/min over p 2.96, largest |S(p) - S(-p)|/mean 0.154
+  4. mean Gamma(q) over blocks, all p : (tau,tau) 1.571, two (tau,tau) caps 1.459, equal weight 1.324
+  4. mean Gamma(q) over blocks, p = 0 : (tau,tau) 1.571, two (tau,tau) caps 1.314, equal weight 1.285
+  4. mean Gamma(q) over blocks, p = 2k: (tau,tau) 1.571, two (tau,tau) caps 1.477, equal weight 1.325
+
+=== L = 16: 14 matched pairs of blocks (p = 0), 224 pairs in all, bases matched in H(0.8) to 2e-12
+  1. (tau,tau)           P(omega = 0)/P(omega < 3, 6, 12 spacings) = 2.04 +- 0.16, 2.33 +- 0.18, 3.03 +- 0.26
+  1. two (tau,tau) caps  P(omega = 0)/P(omega < 3, 6, 12 spacings) = 2.15 +- 0.13, 2.48 +- 0.14, 3.17 +- 0.20
+  1. equal weight        P(omega = 0)/P(omega < 3, 6, 12 spacings) = 2.56 +- 0.12, 2.90 +- 0.13, 3.48 +- 0.14
+  2. (tau,tau)           rms over blocks of the block average of the diagonal, over its rms: 0.115, noise 1/sqrt(N): 0.141
+  2. two (tau,tau) caps  rms over blocks of the block average of the diagonal, over its rms: 0.120, noise 1/sqrt(N): 0.141
+  2. equal weight        rms over blocks of the block average of the diagonal, over its rms: 0.148, noise 1/sqrt(N): 0.141
+  3. (tau,tau)           spread of the strength over k at fixed p 0.032, max/min over p 4.86, largest |S(p) - S(-p)|/mean 0.000
+  3. two (tau,tau) caps  spread of the strength over k at fixed p 0.030, max/min over p 13.07, largest |S(p) - S(-p)|/mean 0.331
+  3. equal weight        spread of the strength over k at fixed p 0.030, max/min over p 3.04, largest |S(p) - S(-p)|/mean 0.146
+  4. mean Gamma(q) over blocks, all p : (tau,tau) 1.571, two (tau,tau) caps 1.459, equal weight 1.324
+  4. mean Gamma(q) over blocks, p = 0 : (tau,tau) 1.571, two (tau,tau) caps 1.316, equal weight 1.289
+  4. mean Gamma(q) over blocks, p = 2k: (tau,tau) 1.571, two (tau,tau) caps 1.476, equal weight 1.325
+
+=== L = 18: 16 matched pairs of blocks (p = 0), 288 pairs in all, bases matched in H(0.8) to 5e-12
+  1. (tau,tau)           P(omega = 0)/P(omega < 3, 6, 12 spacings) = 2.12 +- 0.07, 2.32 +- 0.05, 2.77 +- 0.05
+  1. two (tau,tau) caps  P(omega = 0)/P(omega < 3, 6, 12 spacings) = 2.26 +- 0.06, 2.49 +- 0.05, 2.95 +- 0.04
+  1. equal weight        P(omega = 0)/P(omega < 3, 6, 12 spacings) = 2.46 +- 0.04, 2.71 +- 0.06, 3.16 +- 0.07
+  2. (tau,tau)           rms over blocks of the block average of the diagonal, over its rms: 0.036, noise 1/sqrt(N): 0.093
+  2. two (tau,tau) caps  rms over blocks of the block average of the diagonal, over its rms: 0.046, noise 1/sqrt(N): 0.093
+  2. equal weight        rms over blocks of the block average of the diagonal, over its rms: 0.111, noise 1/sqrt(N): 0.093
+  3. (tau,tau)           spread of the strength over k at fixed p 0.017, max/min over p 4.71, largest |S(p) - S(-p)|/mean 0.000
+  3. two (tau,tau) caps  spread of the strength over k at fixed p 0.016, max/min over p 13.10, largest |S(p) - S(-p)|/mean 0.342
+  3. equal weight        spread of the strength over k at fixed p 0.016, max/min over p 3.00, largest |S(p) - S(-p)|/mean 0.141
+  4. mean Gamma(q) over blocks, all p : (tau,tau) 1.571, two (tau,tau) caps 1.458, equal weight 1.324
+  4. mean Gamma(q) over blocks, p = 0 : (tau,tau) 1.571, two (tau,tau) caps 1.318, equal weight 1.291
+  4. mean Gamma(q) over blocks, p = 2k: (tau,tau) 1.571, two (tau,tau) caps 1.476, equal weight 1.327

@@ -1,0 +1,26 @@
+Points per family (L values):
+  W- : L = [14, 16, 18, 20, 22, 24, 26, 28, 30]
+  W+ : L = [16, 18, 20, 22, 24, 26, 28, 30]
+  W1 : L = [12, 14, 16, 18, 20, 24, 26]
+  W2 : L = [12, 14, 16, 18, 20, 24, 26, 28]
+
+Sigma_d vs D_b exponent s (Sigma_d ~ D_b^s), slope of the log-log least-squares line, 'slope (stderr) [n points]'
+
+                                               O_eps                       O_c                       O_j
+sector W-                       -0.4962 (0.0077) [9]      -0.4937 (0.0095) [9]      -0.5119 (0.0032) [9]
+sector W+                       -0.4939 (0.0080) [8]      -0.4984 (0.0063) [8]      -0.4957 (0.0076) [8]
+sector W1                       -0.4677 (0.0138) [7]      -0.4688 (0.0120) [7]      -0.5086 (0.0038) [7]
+sector W2                       -0.4736 (0.0088) [8]      -0.4764 (0.0106) [8]      -0.4707 (0.0105) [8]
+POOLED four sectors            -0.4830 (0.0046) [32]     -0.4846 (0.0047) [32]     -0.4947 (0.0051) [32]
+
+POOLED over four sectors AND three observables (one fit): -0.4874 (0.0040) [96 points]
+Mean of the per-observable pooled slopes: -0.4874
+Range of all 12 (sector, observable) slopes: -0.5119 .. -0.4677;  range of the three pooled-sector slopes: -0.4947 .. -0.4830
+
+Integrable point (lambda = 0), untwisted W_-:
+  O_eps : -1.0398 (0.0028) [6 points, L = [14, 16, 18, 20, 22, 24]]
+  O_c   : -0.1371 (0.0028) [6 points, L = [14, 16, 18, 20, 22, 24]]
+  O_j   : -0.0813 (0.0039) [6 points, L = [14, 16, 18, 20, 22, 24]]
+
+Comparison with the paper. Table II, Fibonacci column: 0.47--0.51. The 12 slopes above give 0.47--0.51 (as magnitudes). Letter and note: fitted exponent -0.48 for O_c. The pooled chaotic O_c fit gives -0.4846 with 32 points, and O_c in W_- alone -0.4937.
+(8 s)

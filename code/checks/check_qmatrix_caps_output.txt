@@ -1,0 +1,25 @@
+charpoly coefficients: [ 1.        +0.j -0.38196601-0.j -1.23606798-0.j -0.38196601+0.j
+  1.        -0.j]
+target (z-1)^2(z^2+phi z+1): [ 1.         -0.38196601 -1.23606798 -0.38196601  1.        ]
+max |charpoly - target| = 1.4e-15
+max |Q^5 - 1| = 7.3e-16
+cap (tau,1)     : eigenvalue -0.809016994375+0.587785252292i  |Qv - lam v| = 4.9e-01
+cap (1,tau)     : eigenvalue -0.809016994375-0.587785252292i  |Qv - lam v| = 4.9e-01
+cap (tau,tau)_1 : eigenvalue +1.000000000000+0.000000000000i  |Qv - lam v| = 4.9e-01
+cap (tau,tau)_2 : eigenvalue +1.000000000000-0.000000000000i  |Qv - lam v| = 3.8e-01
+topological spins: 1, (-0.809016994375+0.587785252292j) (-0.809016994375-0.587785252292j)
+
+-- conventions: which operator has the printed caps as eigenvectors?
+(tau,1)      Q:5e-01  Q^T:3e-16  Q^dag:3e-16  conj(Q):5e-01  Q^-1:5e-01  Q^-T:4e-16
+(1,tau)      Q:5e-01  Q^T:1e+00  Q^dag:3e-16  conj(Q):1e+00  Q^-1:5e-01  Q^-T:1e+00
+(tau,tau)_1  Q:5e-01  Q^T:1e+00  Q^dag:2e-16  conj(Q):1e+00  Q^-1:5e-01  Q^-T:1e+00
+(tau,tau)_2  Q:4e-01  Q^T:6e-01  Q^dag:3e-16  conj(Q):1e+00  Q^-1:4e-01  Q^-T:6e-01
+
+right eigenvectors of Q (normalized so last component = 1 where possible):
+  lam=-0.809017-0.587785j  v=[ 0.393076-1.209763j -1.029086+0.747674j  0.63601 -0.462088j
+  1.      +0.j      ]
+  lam=1.000000-0.000000j  v=[-1.029086+0.747674j  0.092842-0.415324j  0.335777+0.332351j
+  1.      -0.j      ]
+  lam=1.000000+0.000000j  v=[-1.029086+0.747674j -2.034652-0.541021j -1.791718+0.206654j
+  1.      -0.j      ]
+  lam=-0.809017+0.587785j  v=[ 1.27202 -0.j  1.27202 -0.j -0.786151-0.j  1.      +0.j]

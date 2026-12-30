@@ -1,0 +1,11 @@
+L=24 chiral O1/n2: band(3e-3<w<0.3) mean 0.2722 sd 0.0165 n=7; omega range of finite points 3.33e-05..6.61e-01 (4.30 decades); ratio min/max over all finite points 0.241/0.360
+L=26 chiral O1/n2: band(3e-3<w<0.3) mean 0.2687 sd 0.0123 n=7; omega range of finite points 9.77e-06..6.70e-01 (4.84 decades); ratio min/max over all finite points 0.244/0.335
+L=24 O2/sqrt(n1 n2): band mean 0.3175 sd 0.0186; omega 7.23e-05..6.35e-01 (3.94 decades); min/max 0.295/0.383
+L=24 o1: omega 8.16e-07..6.61e-01 = 5.91 decades; prof 3.93e-03..1.17e-02
+L=24 o2: omega 2.71e-07..6.35e-01 = 6.37 decades; prof 5.32e-03..1.39e-02
+L=24 n1: omega 8.52e-06..6.73e-01 = 4.90 decades; prof 1.45e-02..4.88e-02
+L=24 n2: omega 3.25e-05..7.33e-01 = 4.35 decades; prof 1.01e-02..4.39e-02
+  chiral ratio L=24 in [0.001,0.01): n=4 mean 0.253
+  chiral ratio L=24 in [0.01,0.1): n=3 mean 0.269
+  chiral ratio L=24 in [0.1,1): n=4 mean 0.306
+  chiral ratio L=24 in [1,10): n=0 mean nan

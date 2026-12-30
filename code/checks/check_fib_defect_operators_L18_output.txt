@@ -1,0 +1,324 @@
+  H sparse loop: 0.0s, raw nnz = 27342
+
+================ L = 14 ================
+
+--- channel W- -> (1): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  5 D=  43  strength 2.5853e-02  Gamma 1.4149  r4 2.856  cellGamma 1.4049  cell r4 2.707
+   k= 2 m= 10 D=  44  strength 4.1531e-02  Gamma 1.6278  r4 4.189  cellGamma 1.5230  cell r4 3.363
+   k= 3 m= 15 D=  43  strength 7.4004e-02  Gamma 1.5271  r4 3.030  cellGamma 1.5006  cell r4 3.100
+   k= 4 m= 20 D=  44  strength 5.8762e-02  Gamma 1.6580  r4 4.464  cellGamma 1.6537  cell r4 4.557
+   k= 5 m= 25 D=  43  strength 4.9814e-02  Gamma 1.6051  r4 4.272  cellGamma 1.4167  cell r4 2.818
+   k= 6 m= 30 D=  44  strength 2.3807e-02  Gamma 1.3661  r4 2.745  cellGamma 1.3470  cell r4 2.598
+   k= 8 m= 40 D=  44  strength 2.7491e-02  Gamma 1.4109  r4 2.899  cellGamma 1.3615  cell r4 2.485
+   k= 9 m= 45 D=  43  strength 5.4782e-02  Gamma 1.5299  r4 3.168  cellGamma 1.4181  cell r4 2.702
+   k=10 m= 50 D=  44  strength 6.8156e-02  Gamma 1.5352  r4 3.180  cellGamma 1.5276  cell r4 3.188
+   k=11 m= 55 D=  43  strength 6.4197e-02  Gamma 1.4663  r4 2.846  cellGamma 1.4324  cell r4 2.634
+   k=12 m= 60 D=  44  strength 3.9997e-02  Gamma 1.6669  r4 4.559  cellGamma 1.6389  cell r4 4.990
+   k=13 m= 65 D=  43  strength 2.2359e-02  Gamma 1.3492  r4 2.295  cellGamma 1.3493  cell r4 2.294
+   per-block means over 12 blocks: Gamma 1.5131 +- 0.0323 (sd 0.112) | r4 3.3753 +- 0.2235 (sd 0.774) | cell Gamma 1.4645 +- 0.0304 (sd 0.105) | cell r4 3.1196 +- 0.2409 (sd 0.834)
+                   pooled naive (raw): Gamma 1.5833  r4 3.980
+        pooled, blocks rms-normalized: Gamma 1.5074  r4 3.375
+     pooled, blocks cell-standardized: Gamma 1.4594  r4 3.120
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.275/0.131 over 6 pairs (correlation 0.9089); max/min strength over k = 3.31, argmax k = 3
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.156, 2:1.038, 3:1.153, 4:0.862, 5:0.909, 6:0.866
+   (for scale: mean relative difference between neighbours k, k+1 = 0.410)
+
+--- channel W+ -> (1): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  5 D=  15  strength 1.1352e-02  Gamma 1.5528  r4 3.055  cellGamma 1.5528  cell r4 3.055
+   k= 2 m= 10 D=  18  strength 3.1876e-02  Gamma 1.6337  r4 3.501  cellGamma 1.6337  cell r4 3.501
+   k= 3 m= 15 D=  15  strength 1.0660e-01  Gamma 1.6416  r4 3.161  cellGamma 1.6416  cell r4 3.161
+   k= 4 m= 20 D=  18  strength 1.0725e-01  Gamma 1.6283  r4 3.022  cellGamma 1.6283  cell r4 3.022
+   k= 5 m= 25 D=  15  strength 2.2238e-02  Gamma 1.6152  r4 3.305  cellGamma 1.6152  cell r4 3.305
+   k= 6 m= 30 D=  18  strength 8.8320e-03  Gamma 1.6051  r4 3.331  cellGamma 1.6051  cell r4 3.331
+   k= 8 m= 40 D=  18  strength 1.7484e-02  Gamma 1.6051  r4 3.331  cellGamma 1.6051  cell r4 3.331
+   k= 9 m= 45 D=  15  strength 3.5043e-02  Gamma 1.6152  r4 3.305  cellGamma 1.6152  cell r4 3.305
+   k=10 m= 50 D=  18  strength 1.2411e-01  Gamma 1.6283  r4 3.022  cellGamma 1.6283  cell r4 3.022
+   k=11 m= 55 D=  15  strength 9.2109e-02  Gamma 1.6416  r4 3.161  cellGamma 1.6416  cell r4 3.161
+   k=12 m= 60 D=  18  strength 2.0228e-02  Gamma 1.6337  r4 3.501  cellGamma 1.6337  cell r4 3.501
+   k=13 m= 65 D=  15  strength 5.7343e-03  Gamma 1.5528  r4 3.055  cellGamma 1.5528  cell r4 3.055
+   per-block means over 12 blocks: Gamma 1.6128 +- 0.0088 (sd 0.031) | r4 3.2289 +- 0.0504 (sd 0.175) | cell Gamma 1.6128 +- 0.0088 (sd 0.031) | cell r4 3.2289 +- 0.0504 (sd 0.175)
+                   pooled naive (raw): Gamma 2.0032  r4 5.502
+        pooled, blocks rms-normalized: Gamma 1.6130  r4 3.232
+     pooled, blocks cell-standardized: Gamma 1.6130  r4 3.232
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.425/0.224 over 6 pairs (correlation 0.9738); max/min strength over k = 21.64, argmax k = 10
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.980, 2:1.576, 3:1.157, 4:0.864, 5:0.635, 6:0.505
+   (for scale: mean relative difference between neighbours k, k+1 = 0.869)
+
+--- channel W- -> (2): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  7 D=  43  strength 1.6585e-02  Gamma 1.6040  r4 3.467  cellGamma 1.6040  cell r4 3.467
+   k= 2 m= 12 D=  44  strength 3.8985e-02  Gamma 1.7159  r4 4.104  cellGamma 1.7159  cell r4 4.104
+   k= 3 m= 17 D=  43  strength 1.1025e-01  Gamma 1.7901  r4 4.766  cellGamma 1.7901  cell r4 4.766
+   k= 4 m= 22 D=  44  strength 5.2675e-02  Gamma 1.6198  r4 3.950  cellGamma 1.6198  cell r4 3.950
+   k= 5 m= 27 D=  43  strength 2.5415e-02  Gamma 1.4273  r4 2.842  cellGamma 1.4273  cell r4 2.842
+   k= 6 m= 32 D=  44  strength 1.1124e-02  Gamma 1.4069  r4 2.690  cellGamma 1.4069  cell r4 2.690
+   k= 8 m= 42 D=  44  strength 2.1785e-02  Gamma 1.6206  r4 3.379  cellGamma 1.6206  cell r4 3.379
+   k= 9 m= 47 D=  43  strength 4.1180e-02  Gamma 1.6951  r4 4.835  cellGamma 1.6951  cell r4 4.835
+   k=10 m= 52 D=  44  strength 1.0849e-01  Gamma 1.7875  r4 5.498  cellGamma 1.7875  cell r4 5.498
+   k=11 m= 57 D=  43  strength 6.3121e-02  Gamma 1.7001  r4 3.804  cellGamma 1.7001  cell r4 3.804
+   k=12 m= 62 D=  44  strength 2.0073e-02  Gamma 1.4517  r4 2.770  cellGamma 1.4517  cell r4 2.770
+   k=13 m= 67 D=  43  strength 1.0843e-02  Gamma 1.4240  r4 2.685  cellGamma 1.4240  cell r4 2.685
+   per-block means over 12 blocks: Gamma 1.6036 +- 0.0412 (sd 0.143) | r4 3.7325 +- 0.2709 (sd 0.939) | cell Gamma 1.6036 +- 0.0412 (sd 0.143) | cell r4 3.7325 +- 0.2709 (sd 0.939)
+                   pooled naive (raw): Gamma 1.8906  r4 7.482
+        pooled, blocks rms-normalized: Gamma 1.5948  r4 3.733
+     pooled, blocks cell-standardized: Gamma 1.5948  r4 3.733
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.271/0.130 over 6 pairs (correlation 0.9884); max/min strength over k = 10.17, argmax k = 3
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.530, 2:1.942, 3:1.747, 4:0.486, 5:0.617, 6:0.511
+   (for scale: mean relative difference between neighbours k, k+1 = 0.762)
+
+--- channel W+ -> (2): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  7 D=  15  strength 1.7095e-02  Gamma 1.5943  r4 3.083  cellGamma 1.5943  cell r4 3.083
+   k= 2 m= 12 D=  18  strength 2.3610e-02  Gamma 2.1269  r4 6.746  cellGamma 2.1269  cell r4 6.746
+   k= 3 m= 17 D=  15  strength 2.1364e-02  Gamma 1.7562  r4 3.889  cellGamma 1.7562  cell r4 3.889
+   k= 4 m= 22 D=  18  strength 2.4522e-02  Gamma 2.0326  r4 5.279  cellGamma 2.0326  cell r4 5.279
+   k= 5 m= 27 D=  15  strength 2.5399e-02  Gamma 1.8134  r4 3.897  cellGamma 1.8134  cell r4 3.897
+   k= 6 m= 32 D=  18  strength 1.9920e-02  Gamma 1.5520  r4 2.672  cellGamma 1.5520  cell r4 2.672
+   k= 8 m= 42 D=  18  strength 1.8494e-02  Gamma 1.5643  r4 3.174  cellGamma 1.5643  cell r4 3.174
+   k= 9 m= 47 D=  15  strength 2.4342e-02  Gamma 1.6540  r4 3.120  cellGamma 1.6540  cell r4 3.120
+   k=10 m= 52 D=  18  strength 2.6537e-02  Gamma 1.5240  r4 2.789  cellGamma 1.5240  cell r4 2.789
+   k=11 m= 57 D=  15  strength 2.0347e-02  Gamma 1.8805  r4 4.831  cellGamma 1.8805  cell r4 4.831
+   k=12 m= 62 D=  18  strength 2.6967e-02  Gamma 1.7819  r4 4.688  cellGamma 1.7819  cell r4 4.688
+   k=13 m= 67 D=  15  strength 1.3775e-02  Gamma 1.5193  r4 2.835  cellGamma 1.5193  cell r4 2.835
+   per-block means over 12 blocks: Gamma 1.7333 +- 0.0585 (sd 0.203) | r4 3.9168 +- 0.3606 (sd 1.249) | cell Gamma 1.7333 +- 0.0585 (sd 0.203) | cell r4 3.9168 +- 0.3606 (sd 1.249)
+                   pooled naive (raw): Gamma 1.7413  r4 4.256
+        pooled, blocks rms-normalized: Gamma 1.7183  r4 3.923
+     pooled, blocks cell-standardized: Gamma 1.7183  r4 3.923
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.365/0.156 over 6 pairs (correlation 0.5913); max/min strength over k = 1.96, argmax k = 12
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.241, 2:0.876, 3:1.050, 4:0.924, 5:1.043, 6:1.077
+   (for scale: mean relative difference between neighbours k, k+1 = 0.239)
+
+--- channel W- -> (3): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  8 D=  43  strength 2.4714e-02  Gamma 1.2966  r4 2.061  cellGamma 1.2966  cell r4 2.061
+   k= 2 m= 13 D=  44  strength 4.8497e-02  Gamma 1.4949  r4 3.000  cellGamma 1.4949  cell r4 3.000
+   k= 3 m= 18 D=  43  strength 1.1369e-01  Gamma 1.6267  r4 3.857  cellGamma 1.6267  cell r4 3.857
+   k= 4 m= 23 D=  44  strength 6.0118e-02  Gamma 1.6863  r4 4.698  cellGamma 1.6863  cell r4 4.698
+   k= 5 m= 28 D=  43  strength 2.5201e-02  Gamma 1.6149  r4 3.506  cellGamma 1.6149  cell r4 3.506
+   k= 6 m= 33 D=  44  strength 1.5479e-02  Gamma 1.6527  r4 4.073  cellGamma 1.6527  cell r4 4.073
+   k= 8 m= 43 D=  44  strength 2.3484e-02  Gamma 1.3099  r4 2.258  cellGamma 1.3099  cell r4 2.258
+   k= 9 m= 48 D=  43  strength 5.1048e-02  Gamma 1.5257  r4 3.513  cellGamma 1.5257  cell r4 3.513
+   k=10 m= 53 D=  44  strength 1.0161e-01  Gamma 1.7062  r4 4.214  cellGamma 1.7062  cell r4 4.214
+   k=11 m= 58 D=  43  strength 4.6201e-02  Gamma 1.5260  r4 3.279  cellGamma 1.5260  cell r4 3.279
+   k=12 m= 63 D=  44  strength 2.2978e-02  Gamma 1.7573  r4 4.682  cellGamma 1.7573  cell r4 4.682
+   k=13 m= 68 D=  43  strength 1.5011e-02  Gamma 1.6546  r4 4.192  cellGamma 1.6546  cell r4 4.192
+   per-block means over 12 blocks: Gamma 1.5710 +- 0.0425 (sd 0.147) | r4 3.6111 +- 0.2468 (sd 0.855) | cell Gamma 1.5710 +- 0.0425 (sd 0.147) | cell r4 3.6111 +- 0.2468 (sd 0.855)
+                   pooled naive (raw): Gamma 1.7593  r4 5.724
+        pooled, blocks rms-normalized: Gamma 1.5619  r4 3.619
+     pooled, blocks cell-standardized: Gamma 1.5619  r4 3.619
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.262/0.100 over 6 pairs (correlation 0.9887); max/min strength over k = 7.57, argmax k = 3
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.646, 2:2.111, 3:2.461, 4:0.592, 5:0.494, 6:0.659
+   (for scale: mean relative difference between neighbours k, k+1 = 0.661)
+
+--- channel W+ -> (3): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  8 D=  15  strength 1.2525e-02  Gamma 1.8158  r4 4.364  cellGamma 1.8158  cell r4 4.364
+   k= 2 m= 13 D=  18  strength 1.6239e-02  Gamma 2.1177  r4 7.528  cellGamma 2.1177  cell r4 7.528
+   k= 3 m= 18 D=  15  strength 1.0827e-02  Gamma 1.7362  r4 5.717  cellGamma 1.7362  cell r4 5.717
+   k= 4 m= 23 D=  18  strength 2.0414e-02  Gamma 2.1864  r4 6.301  cellGamma 2.1864  cell r4 6.301
+   k= 5 m= 28 D=  15  strength 1.6584e-02  Gamma 1.7112  r4 2.951  cellGamma 1.7112  cell r4 2.951
+   k= 6 m= 33 D=  18  strength 1.4883e-02  Gamma 1.5203  r4 2.631  cellGamma 1.5203  cell r4 2.631
+   k= 8 m= 43 D=  18  strength 1.6071e-02  Gamma 1.7612  r4 3.933  cellGamma 1.7612  cell r4 3.933
+   k= 9 m= 48 D=  15  strength 1.1755e-02  Gamma 2.0063  r4 7.176  cellGamma 2.0063  cell r4 7.176
+   k=10 m= 53 D=  18  strength 1.8940e-02  Gamma 1.6779  r4 3.275  cellGamma 1.6779  cell r4 3.275
+   k=11 m= 58 D=  15  strength 1.9068e-02  Gamma 2.1445  r4 5.618  cellGamma 2.1445  cell r4 5.618
+   k=12 m= 63 D=  18  strength 1.4380e-02  Gamma 1.7149  r4 3.423  cellGamma 1.7149  cell r4 3.423
+   k=13 m= 68 D=  15  strength 1.1513e-02  Gamma 1.6440  r4 3.194  cellGamma 1.6440  cell r4 3.194
+   per-block means over 12 blocks: Gamma 1.8364 +- 0.0636 (sd 0.220) | r4 4.6759 +- 0.4964 (sd 1.720) | cell Gamma 1.8364 +- 0.0636 (sd 0.220) | cell r4 4.6759 +- 0.4964 (sd 1.720)
+                   pooled naive (raw): Gamma 1.8423  r4 4.922
+        pooled, blocks rms-normalized: Gamma 1.8177  r4 4.661
+     pooled, blocks cell-standardized: Gamma 1.8177  r4 4.661
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.545/0.263 over 6 pairs (correlation -0.0371); max/min strength over k = 1.89, argmax k = 4
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.088, 2:1.129, 3:0.568, 4:1.078, 5:1.411, 6:0.926
+   (for scale: mean relative difference between neighbours k, k+1 = 0.287)
+[L=14: 4s]
+  H sparse loop: 0.0s, raw nnz = 81808
+
+================ L = 16 ================
+
+--- channel W- -> (1): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  5 D=  99  strength 2.2668e-02  Gamma 1.3528  r4 2.703  cellGamma 1.3319  cell r4 2.406
+   k= 2 m= 10 D= 100  strength 3.2115e-02  Gamma 1.4158  r4 3.046  cellGamma 1.3516  cell r4 2.467
+   k= 3 m= 15 D=  99  strength 4.8310e-02  Gamma 1.4981  r4 3.110  cellGamma 1.4118  cell r4 2.665
+   k= 4 m= 20 D= 101  strength 5.5505e-02  Gamma 1.5025  r4 3.897  cellGamma 1.4623  cell r4 3.460
+   k= 5 m= 25 D=  99  strength 3.6329e-02  Gamma 1.4865  r4 3.129  cellGamma 1.4016  cell r4 2.602
+   k= 6 m= 30 D= 100  strength 2.8690e-02  Gamma 1.4418  r4 3.002  cellGamma 1.3984  cell r4 2.706
+   k= 7 m= 35 D=  99  strength 1.8933e-02  Gamma 1.3717  r4 2.642  cellGamma 1.3522  cell r4 2.492
+   k= 9 m= 45 D=  99  strength 2.0640e-02  Gamma 1.3656  r4 2.592  cellGamma 1.3459  cell r4 2.433
+   k=10 m= 50 D= 100  strength 3.1635e-02  Gamma 1.4013  r4 2.845  cellGamma 1.3687  cell r4 2.627
+   k=11 m= 55 D=  99  strength 4.5250e-02  Gamma 1.5329  r4 3.844  cellGamma 1.4284  cell r4 3.028
+   k=12 m= 60 D= 101  strength 6.0018e-02  Gamma 1.4799  r4 3.354  cellGamma 1.4420  cell r4 2.909
+   k=13 m= 65 D=  99  strength 4.6120e-02  Gamma 1.5492  r4 3.551  cellGamma 1.4224  cell r4 2.714
+   k=14 m= 70 D= 100  strength 2.9351e-02  Gamma 1.4277  r4 3.230  cellGamma 1.3816  cell r4 2.755
+   k=15 m= 75 D=  99  strength 2.0668e-02  Gamma 1.3387  r4 2.371  cellGamma 1.3273  cell r4 2.312
+   per-block means over 14 blocks: Gamma 1.4403 +- 0.0184 (sd 0.069) | r4 3.0939 +- 0.1220 (sd 0.456) | cell Gamma 1.3876 +- 0.0114 (sd 0.043) | cell r4 2.6841 +- 0.0795 (sd 0.298)
+                   pooled naive (raw): Gamma 1.4968  r4 3.779
+        pooled, blocks rms-normalized: Gamma 1.4380  r4 3.094
+     pooled, blocks cell-standardized: Gamma 1.3867  r4 2.684
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.237/0.086 over 7 pairs (correlation 0.9559); max/min strength over k = 3.17, argmax k = 12
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.097, 2:1.094, 3:1.048, 4:0.925, 5:0.803, 6:0.907, 7:0.917
+   (for scale: mean relative difference between neighbours k, k+1 = 0.338)
+
+--- channel W+ -> (1): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  5 D=  36  strength 9.8770e-03  Gamma 1.7058  r4 3.636  cellGamma 1.6388  cell r4 3.357
+   k= 2 m= 10 D=  40  strength 2.0342e-02  Gamma 1.6360  r4 3.477  cellGamma 1.5881  cell r4 3.157
+   k= 3 m= 15 D=  36  strength 5.3125e-02  Gamma 1.6999  r4 4.189  cellGamma 1.6554  cell r4 3.792
+   k= 4 m= 20 D=  40  strength 8.9965e-02  Gamma 1.7768  r4 4.067  cellGamma 1.6493  cell r4 3.739
+   k= 5 m= 25 D=  36  strength 4.1760e-02  Gamma 1.6551  r4 3.655  cellGamma 1.5920  cell r4 3.116
+   k= 6 m= 30 D=  40  strength 1.2523e-02  Gamma 1.7174  r4 3.942  cellGamma 1.6789  cell r4 3.589
+   k= 7 m= 35 D=  36  strength 5.7024e-03  Gamma 1.7474  r4 4.417  cellGamma 1.6157  cell r4 3.473
+   k= 9 m= 45 D=  36  strength 1.1170e-02  Gamma 1.7474  r4 4.417  cellGamma 1.6157  cell r4 3.473
+   k=10 m= 50 D=  40  strength 2.1343e-02  Gamma 1.7174  r4 3.942  cellGamma 1.6789  cell r4 3.589
+   k=11 m= 55 D=  36  strength 5.4089e-02  Gamma 1.6551  r4 3.655  cellGamma 1.5920  cell r4 3.116
+   k=12 m= 60 D=  40  strength 8.9965e-02  Gamma 1.7768  r4 4.067  cellGamma 1.6493  cell r4 3.739
+   k=13 m= 65 D=  36  strength 4.1015e-02  Gamma 1.6999  r4 4.189  cellGamma 1.6554  cell r4 3.792
+   k=14 m= 70 D=  40  strength 1.1936e-02  Gamma 1.6360  r4 3.477  cellGamma 1.5881  cell r4 3.157
+   k=15 m= 75 D=  36  strength 5.0421e-03  Gamma 1.7058  r4 3.636  cellGamma 1.6388  cell r4 3.357
+   per-block means over 14 blocks: Gamma 1.7055 +- 0.0126 (sd 0.047) | r4 3.9118 +- 0.0870 (sd 0.325) | cell Gamma 1.6312 +- 0.0087 (sd 0.033) | cell r4 3.4605 +- 0.0684 (sd 0.256)
+                   pooled naive (raw): Gamma 2.0616  r4 6.911
+        pooled, blocks rms-normalized: Gamma 1.7048  r4 3.908
+     pooled, blocks cell-standardized: Gamma 1.6311  r4 3.462
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.123/0.054 over 7 pairs (correlation 0.9996); max/min strength over k = 17.84, argmax k = 4
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.959, 2:1.704, 3:1.295, 4:1.000, 5:0.772, 6:0.587, 7:0.510
+   (for scale: mean relative difference between neighbours k, k+1 = 0.776)
+
+--- channel W- -> (2): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  7 D=  99  strength 1.3953e-02  Gamma 1.7121  r4 4.063  cellGamma 1.6559  cell r4 3.662
+   k= 2 m= 12 D= 100  strength 2.6857e-02  Gamma 1.6680  r4 4.083  cellGamma 1.6021  cell r4 3.391
+   k= 3 m= 17 D=  99  strength 6.5269e-02  Gamma 1.7167  r4 3.770  cellGamma 1.5979  cell r4 3.208
+   k= 4 m= 22 D= 101  strength 7.7059e-02  Gamma 1.7043  r4 3.907  cellGamma 1.5875  cell r4 3.222
+   k= 5 m= 27 D=  99  strength 3.2116e-02  Gamma 1.5924  r4 3.409  cellGamma 1.5091  cell r4 2.971
+   k= 6 m= 32 D= 100  strength 1.3870e-02  Gamma 1.4075  r4 2.883  cellGamma 1.3912  cell r4 2.802
+   k= 7 m= 37 D=  99  strength 9.2563e-03  Gamma 1.3938  r4 2.570  cellGamma 1.3621  cell r4 2.514
+   k= 9 m= 47 D=  99  strength 1.4426e-02  Gamma 1.6469  r4 3.608  cellGamma 1.5942  cell r4 3.316
+   k=10 m= 52 D= 100  strength 2.8148e-02  Gamma 1.6762  r4 3.885  cellGamma 1.6214  cell r4 3.421
+   k=11 m= 57 D=  99  strength 5.7328e-02  Gamma 1.6893  r4 3.730  cellGamma 1.6008  cell r4 3.243
+   k=12 m= 62 D= 101  strength 7.9851e-02  Gamma 1.6711  r4 4.456  cellGamma 1.5681  cell r4 3.532
+   k=13 m= 67 D=  99  strength 3.1419e-02  Gamma 1.5399  r4 3.663  cellGamma 1.4785  cell r4 3.081
+   k=14 m= 72 D= 100  strength 1.4777e-02  Gamma 1.3843  r4 2.652  cellGamma 1.3576  cell r4 2.550
+   k=15 m= 77 D=  99  strength 9.8384e-03  Gamma 1.3692  r4 2.501  cellGamma 1.3457  cell r4 2.473
+   per-block means over 14 blocks: Gamma 1.5837 +- 0.0365 (sd 0.136) | r4 3.5129 +- 0.1661 (sd 0.621) | cell Gamma 1.5194 +- 0.0297 (sd 0.111) | cell r4 3.0990 +- 0.1029 (sd 0.385)
+                   pooled naive (raw): Gamma 1.8284  r4 5.977
+        pooled, blocks rms-normalized: Gamma 1.5751  r4 3.509
+     pooled, blocks cell-standardized: Gamma 1.5135  r4 3.098
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.130/0.056 over 7 pairs (correlation 0.9918); max/min strength over k = 8.63, argmax k = 12
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.418, 2:1.817, 3:2.077, 4:0.965, 5:0.560, 6:0.493, 7:0.642
+   (for scale: mean relative difference between neighbours k, k+1 = 0.608)
+
+--- channel W+ -> (2): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  7 D=  36  strength 1.4128e-02  Gamma 1.6954  r4 4.564  cellGamma 1.6864  cell r4 4.333
+   k= 2 m= 12 D=  40  strength 1.9089e-02  Gamma 1.8605  r4 4.066  cellGamma 1.7557  cell r4 4.243
+   k= 3 m= 17 D=  36  strength 1.8324e-02  Gamma 2.2672  r4 9.767  cellGamma 2.1881  cell r4 8.060
+   k= 4 m= 22 D=  40  strength 1.7773e-02  Gamma 1.7242  r4 4.256  cellGamma 1.7200  cell r4 4.332
+   k= 5 m= 27 D=  36  strength 2.3353e-02  Gamma 2.3304  r4 9.313  cellGamma 2.3035  cell r4 8.908
+   k= 6 m= 32 D=  40  strength 1.5726e-02  Gamma 1.7094  r4 3.848  cellGamma 1.6881  cell r4 3.796
+   k= 7 m= 37 D=  36  strength 1.2556e-02  Gamma 1.6734  r4 3.904  cellGamma 1.6431  cell r4 3.677
+   k= 9 m= 47 D=  36  strength 1.3694e-02  Gamma 1.6650  r4 3.967  cellGamma 1.6512  cell r4 3.941
+   k=10 m= 52 D=  40  strength 2.3734e-02  Gamma 1.9598  r4 5.712  cellGamma 1.8057  cell r4 4.808
+   k=11 m= 57 D=  36  strength 2.0040e-02  Gamma 1.9166  r4 5.611  cellGamma 1.9051  cell r4 5.385
+   k=12 m= 62 D=  40  strength 1.7087e-02  Gamma 1.7434  r4 4.237  cellGamma 1.7254  cell r4 4.132
+   k=13 m= 67 D=  36  strength 1.9793e-02  Gamma 2.3532  r4 9.063  cellGamma 2.3258  cell r4 9.580
+   k=14 m= 72 D=  40  strength 1.5947e-02  Gamma 1.6098  r4 3.337  cellGamma 1.5743  cell r4 3.122
+   k=15 m= 77 D=  36  strength 1.3537e-02  Gamma 1.6518  r4 3.529  cellGamma 1.6317  cell r4 3.331
+   per-block means over 14 blocks: Gamma 1.8686 +- 0.0704 (sd 0.264) | r4 5.3695 +- 0.6091 (sd 2.279) | cell Gamma 1.8289 +- 0.0682 (sd 0.255) | cell r4 5.1177 +- 0.5667 (sd 2.121)
+                   pooled naive (raw): Gamma 1.8740  r4 6.024
+        pooled, blocks rms-normalized: Gamma 1.8435  r4 5.350
+     pooled, blocks cell-standardized: Gamma 1.8049  r4 5.099
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.217/0.090 over 7 pairs (correlation 0.7641); max/min strength over k = 1.89, argmax k = 10
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.044, 2:1.197, 3:0.926, 4:1.040, 5:1.165, 6:0.663, 7:0.917
+   (for scale: mean relative difference between neighbours k, k+1 = 0.220)
+
+--- channel W- -> (3): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  8 D=  99  strength 1.9140e-02  Gamma 1.3412  r4 2.465  cellGamma 1.3153  cell r4 2.305
+   k= 2 m= 13 D= 100  strength 3.5587e-02  Gamma 1.5052  r4 3.706  cellGamma 1.4097  cell r4 2.878
+   k= 3 m= 18 D=  99  strength 7.4457e-02  Gamma 1.5648  r4 3.687  cellGamma 1.4920  cell r4 3.248
+   k= 4 m= 23 D= 101  strength 8.8109e-02  Gamma 1.6585  r4 4.000  cellGamma 1.5669  cell r4 3.439
+   k= 5 m= 28 D=  99  strength 3.5118e-02  Gamma 1.6108  r4 3.716  cellGamma 1.5261  cell r4 3.122
+   k= 6 m= 33 D= 100  strength 1.6459e-02  Gamma 1.6827  r4 4.050  cellGamma 1.6532  cell r4 3.605
+   k= 7 m= 38 D=  99  strength 1.1739e-02  Gamma 1.5760  r4 3.638  cellGamma 1.5412  cell r4 3.360
+   k= 9 m= 48 D=  99  strength 1.6976e-02  Gamma 1.3929  r4 2.807  cellGamma 1.3555  cell r4 2.448
+   k=10 m= 53 D= 100  strength 3.1974e-02  Gamma 1.4807  r4 3.207  cellGamma 1.4243  cell r4 2.861
+   k=11 m= 58 D=  99  strength 6.9227e-02  Gamma 1.6056  r4 3.580  cellGamma 1.5145  cell r4 3.211
+   k=12 m= 63 D= 101  strength 7.8524e-02  Gamma 1.6917  r4 4.306  cellGamma 1.5666  cell r4 3.501
+   k=13 m= 68 D=  99  strength 3.5927e-02  Gamma 1.6540  r4 4.096  cellGamma 1.5434  cell r4 3.237
+   k=14 m= 73 D= 100  strength 1.5891e-02  Gamma 1.7258  r4 4.258  cellGamma 1.6677  cell r4 3.589
+   k=15 m= 78 D=  99  strength 1.2672e-02  Gamma 1.5163  r4 3.166  cellGamma 1.4896  cell r4 2.958
+   per-block means over 14 blocks: Gamma 1.5719 +- 0.0304 (sd 0.114) | r4 3.6202 +- 0.1450 (sd 0.543) | cell Gamma 1.5047 +- 0.0271 (sd 0.101) | cell r4 3.1260 +- 0.1065 (sd 0.398)
+                   pooled naive (raw): Gamma 1.7675  r4 5.601
+        pooled, blocks rms-normalized: Gamma 1.5673  r4 3.629
+     pooled, blocks cell-standardized: Gamma 1.5010  r4 3.131
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.120/0.078 over 7 pairs (correlation 0.9978); max/min strength over k = 7.51, argmax k = 4
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.510, 2:2.240, 3:2.072, 4:1.122, 5:0.507, 6:0.515, 7:0.692
+   (for scale: mean relative difference between neighbours k, k+1 = 0.551)
+
+--- channel W+ -> (3): per momentum block (source k, partner twisted m, dim of source block, strength, Gamma, r4, cell-standardized Gamma, r4)
+   k= 1 m=  8 D=  36  strength 9.1512e-03  Gamma 1.6947  r4 3.802  cellGamma 1.6796  cell r4 3.731
+   k= 2 m= 13 D=  40  strength 1.5835e-02  Gamma 1.9565  r4 5.600  cellGamma 1.7467  cell r4 3.874
+   k= 3 m= 18 D=  36  strength 1.3157e-02  Gamma 2.1634  r4 7.856  cellGamma 2.0915  cell r4 6.401
+   k= 4 m= 23 D=  40  strength 1.2107e-02  Gamma 1.6921  r4 3.985  cellGamma 1.6851  cell r4 3.877
+   k= 5 m= 28 D=  36  strength 1.5426e-02  Gamma 2.0569  r4 5.918  cellGamma 2.0496  cell r4 6.394
+   k= 6 m= 33 D=  40  strength 1.0405e-02  Gamma 1.7048  r4 3.692  cellGamma 1.6853  cell r4 3.693
+   k= 7 m= 38 D=  36  strength 8.6301e-03  Gamma 1.7019  r4 3.945  cellGamma 1.6912  cell r4 3.895
+   k= 9 m= 48 D=  36  strength 8.6850e-03  Gamma 1.7127  r4 3.732  cellGamma 1.6945  cell r4 3.601
+   k=10 m= 53 D=  40  strength 1.3749e-02  Gamma 2.0614  r4 7.835  cellGamma 1.8177  cell r4 5.021
+   k=11 m= 58 D=  36  strength 1.3468e-02  Gamma 1.9006  r4 5.210  cellGamma 1.8960  cell r4 5.111
+   k=12 m= 63 D=  40  strength 1.0427e-02  Gamma 1.7366  r4 4.049  cellGamma 1.7029  cell r4 3.733
+   k=13 m= 68 D=  36  strength 1.2853e-02  Gamma 2.2771  r4 8.527  cellGamma 2.2379  cell r4 9.109
+   k=14 m= 73 D=  40  strength 1.0751e-02  Gamma 1.7179  r4 4.484  cellGamma 1.6913  cell r4 4.340
+   k=15 m= 78 D=  36  strength 8.8444e-03  Gamma 1.6487  r4 3.335  cellGamma 1.6335  cell r4 3.308
+   per-block means over 14 blocks: Gamma 1.8589 +- 0.0556 (sd 0.208) | r4 5.1407 +- 0.4714 (sd 1.764) | cell Gamma 1.8073 +- 0.0505 (sd 0.189) | cell r4 4.7204 +- 0.4299 (sd 1.609)
+                   pooled naive (raw): Gamma 1.8704  r4 5.734
+        pooled, blocks rms-normalized: Gamma 1.8407  r4 5.126
+     pooled, blocks cell-standardized: Gamma 1.7892  r4 4.674
+   strength(k) vs strength(k+L/2): max/mean relative difference 0.182/0.086 over 7 pairs (correlation 0.9208); max/min strength over k = 1.83, argmax k = 2
+   asymmetry strength(k)/strength(L-k=-k), k=1..L/2-1: 1:1.035, 2:1.473, 3:1.024, 4:1.161, 5:1.145, 6:0.757, 7:0.994
+   (for scale: mean relative difference between neighbours k, k+1 = 0.244)
+[L=16: 54s]
+
+
+######## Part 3: eth_gamma_doublet_direct.run(L) (cell-standardized direct Gamma, r4) ########
+  H sparse loop: 0.0s, raw nnz = 81808
+
+===== L=16  (14 blocks, 24s) =====
+    single cap w_a: Gamma_direct = 1.5958   r4 = 3.164
+    single cap w_b: Gamma_direct = 1.5967   r4 = 3.149
+    DOUBLET (proj): Gamma_direct = 1.5015   r4 = 2.937
+    bare (1,1,1,1): Gamma_direct = 1.3734   r4 = 2.541
+        calib REAL: Gamma = 1.5600   (anchor)
+        calib CPLX: Gamma = 1.2672   (anchor)
+[L=16: 77s]
+  H sparse loop: 0.0s, raw nnz = 240948
+
+===== L=18  (16 blocks, 2046s) =====
+    single cap w_a: Gamma_direct = 1.6006   r4 = 3.280
+    single cap w_b: Gamma_direct = 1.5990   r4 = 3.258
+    DOUBLET (proj): Gamma_direct = 1.5027   r4 = 3.063
+    bare (1,1,1,1): Gamma_direct = 1.3778   r4 = 2.607
+        calib REAL: Gamma = 1.5676   (anchor)
+        calib CPLX: Gamma = 1.2710   (anchor)
+[L=18: 2124s]
+
+
+######## Part 4: stored per-channel pair arrays (eth_step3_boundary_L*.npz) ########
+
+================ stored data, L = 14 ================
+  W+ -> (1): 12 blocks | per-block Gamma 1.6128 +- 0.0088 (sd 0.031), r4 3.229 +- 0.050 | pooled naive Gamma 2.0032 r4 5.502 | pooled rms-normalized Gamma 1.6130 r4 3.232 | strength max/min over k 21.64 | max rel. diff of strength_k vs Part 1: 3.4e-14
+  W- -> (1): 12 blocks | per-block Gamma 1.5131 +- 0.0323 (sd 0.112), r4 3.375 +- 0.224 | pooled naive Gamma 1.5833 r4 3.980 | pooled rms-normalized Gamma 1.5074 r4 3.375 | strength max/min over k 3.31 | max rel. diff of strength_k vs Part 1: 1.2e-14
+  W+ -> (2): 12 blocks | per-block Gamma 1.7333 +- 0.0585 (sd 0.203), r4 3.917 +- 0.361 | pooled naive Gamma 1.7413 r4 4.256 | pooled rms-normalized Gamma 1.7183 r4 3.923 | strength max/min over k 1.96 | max rel. diff of strength_k vs Part 1: 8.7e-15
+  W- -> (2): 12 blocks | per-block Gamma 1.6036 +- 0.0412 (sd 0.143), r4 3.733 +- 0.271 | pooled naive Gamma 1.8906 r4 7.482 | pooled rms-normalized Gamma 1.5948 r4 3.733 | strength max/min over k 10.17 | max rel. diff of strength_k vs Part 1: 4.5e-15
+  W+ -> (3): 12 blocks | per-block Gamma 1.8364 +- 0.0636 (sd 0.220), r4 4.676 +- 0.496 | pooled naive Gamma 1.8423 r4 4.922 | pooled rms-normalized Gamma 1.8177 r4 4.661 | strength max/min over k 1.89 | max rel. diff of strength_k vs Part 1: 7.6e-15
+  W- -> (3): 12 blocks | per-block Gamma 1.5710 +- 0.0425 (sd 0.147), r4 3.611 +- 0.247 | pooled naive Gamma 1.7593 r4 5.724 | pooled rms-normalized Gamma 1.5619 r4 3.619 | strength max/min over k 7.57 | max rel. diff of strength_k vs Part 1: 6.0e-15
+
+================ stored data, L = 16 ================
+  W+ -> (1): 14 blocks | per-block Gamma 1.7055 +- 0.0126 (sd 0.047), r4 3.912 +- 0.087 | pooled naive Gamma 2.0616 r4 6.911 | pooled rms-normalized Gamma 1.7048 r4 3.908 | strength max/min over k 17.84 | max rel. diff of strength_k vs Part 1: 5.6e-15
+  W- -> (1): 14 blocks | per-block Gamma 1.4403 +- 0.0184 (sd 0.069), r4 3.094 +- 0.122 | pooled naive Gamma 1.4968 r4 3.779 | pooled rms-normalized Gamma 1.4380 r4 3.094 | strength max/min over k 3.17 | max rel. diff of strength_k vs Part 1: 5.8e-15
+  W+ -> (2): 14 blocks | per-block Gamma 1.8686 +- 0.0704 (sd 0.264), r4 5.370 +- 0.609 | pooled naive Gamma 1.8740 r4 6.024 | pooled rms-normalized Gamma 1.8435 r4 5.350 | strength max/min over k 1.89 | max rel. diff of strength_k vs Part 1: 7.7e-15
+  W- -> (2): 14 blocks | per-block Gamma 1.5837 +- 0.0365 (sd 0.136), r4 3.513 +- 0.166 | pooled naive Gamma 1.8284 r4 5.977 | pooled rms-normalized Gamma 1.5751 r4 3.509 | strength max/min over k 8.63 | max rel. diff of strength_k vs Part 1: 6.6e-15
+  W+ -> (3): 14 blocks | per-block Gamma 1.8589 +- 0.0556 (sd 0.208), r4 5.141 +- 0.471 | pooled naive Gamma 1.8704 r4 5.734 | pooled rms-normalized Gamma 1.8407 r4 5.126 | strength max/min over k 1.83 | max rel. diff of strength_k vs Part 1: 1.5e-14
+  W- -> (3): 14 blocks | per-block Gamma 1.5719 +- 0.0304 (sd 0.114), r4 3.620 +- 0.145 | pooled naive Gamma 1.7675 r4 5.601 | pooled rms-normalized Gamma 1.5673 r4 3.629 | strength max/min over k 7.51 | max rel. diff of strength_k vs Part 1: 1.1e-14
+
+================ stored data, L = 18 ================
+  W+ -> (1): 16 blocks | per-block Gamma 1.7290 +- 0.0167 (sd 0.067), r4 4.157 +- 0.144 | pooled naive Gamma 2.1600 r4 8.490 | pooled rms-normalized Gamma 1.7271 r4 4.158 | strength max/min over k 19.31
+  W- -> (1): 16 blocks | per-block Gamma 1.4531 +- 0.0267 (sd 0.107), r4 3.130 +- 0.166 | pooled naive Gamma 1.5214 r4 3.941 | pooled rms-normalized Gamma 1.4480 r4 3.132 | strength max/min over k 3.07
+  W+ -> (2): 16 blocks | per-block Gamma 1.8394 +- 0.0605 (sd 0.242), r4 5.035 +- 0.472 | pooled naive Gamma 1.8479 r4 5.673 | pooled rms-normalized Gamma 1.8219 r4 5.059 | strength max/min over k 1.78
+  W- -> (2): 16 blocks | per-block Gamma 1.5830 +- 0.0332 (sd 0.133), r4 3.582 +- 0.155 | pooled naive Gamma 1.8360 r4 6.327 | pooled rms-normalized Gamma 1.5748 r4 3.583 | strength max/min over k 8.74
+  W+ -> (3): 16 blocks | per-block Gamma 1.8289 +- 0.0531 (sd 0.212), r4 4.882 +- 0.434 | pooled naive Gamma 1.8351 r4 5.357 | pooled rms-normalized Gamma 1.8137 r4 4.897 | strength max/min over k 1.67
+  W- -> (3): 16 blocks | per-block Gamma 1.5580 +- 0.0286 (sd 0.114), r4 3.509 +- 0.145 | pooled naive Gamma 1.7364 r4 5.416 | pooled rms-normalized Gamma 1.5517 r4 3.507 | strength max/min over k 7.02
+
+TOTAL runtime 2124s

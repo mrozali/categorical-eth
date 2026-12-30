@@ -1,0 +1,27 @@
+=== <r> per class and size (pooled over blocks, drop=0.05); GOE 0.5307, Poisson 0.3863 ===
+W_+     : L=16: 0.5201(175)  L=18: 0.5247(100)  L=20: 0.5370(63)  L=22: 0.5284(38)  L=24: 0.5288(24)  L=26: 0.5292(14)  L=28: 0.5299(9)  L=30: 0.5312(5)
+W_-     : L=14: 0.5053(179)  L=16: 0.5258(105)  L=18: 0.5300(63)  L=20: 0.5329(39)  L=22: 0.5299(23)  L=24: 0.5312(14)  L=26: 0.5309(9)  L=28: 0.5301(5)  L=30: 0.5303(3)
+W_1     : L=14: 0.5053(179)  L=16: 0.5258(105)  L=18: 0.5300(63)  L=20: 0.5329(39)  L=24: 0.5312(14)  L=26: 0.5309(9)
+W_2,W_3 : L=14: 0.5323(147)  L=16: 0.5085(90)  L=18: 0.5251(53)  L=20: 0.5327(32)  L=24: 0.5305(12)  L=26: 0.5306(8)  L=28: 0.5307(5)
+
+=== Largest-L value per class (Letter Table II cell) ===
+W_+     : L=30  <r> = 0.5312(0.0005)  (215931 pooled ratios)   = 0.5312(5)
+W_-     : L=30  <r> = 0.5303(0.0003)  (565388 pooled ratios)   = 0.5303(3)
+W_1     : L=26  <r> = 0.5309(0.0009)  (81564 pooled ratios)   = 0.5309(9)
+W_2,W_3 : L=28  <r> = 0.5307(0.0005)  (285975 pooled ratios)   = 0.5307(5)
+Table II Fibonacci cell: range of the four = 0.5303 .. 0.5312  (Table II: 0.530--0.531)
+Paper text (Letter, Level statistics): 0.5312(5) and 0.5303(3) for W_+, W_- at L=30, 0.5309(9) for W_1 at L=26 and 0.5307(5) for the chiral pair at L=28
+Largest block dimension at L=30 (longest E array of the untwisted L=30 banks): 44890   (Table II: largest block 4.5e4)
+
+=== L=22 sector 1, parity ===
+unresolved (self-conjugate blocks left unresolved, r_s1 of twisted_sparse_L22.npz): <r> = 0.5202(0.0016), 25753 ratios   [Letter: 0.5202]
+resolved (generic banked W_- blocks k=1..10 + parity-resolved k=0, L/2 blocks of eth_s1selfconj_L22.npz): <r> = 0.5301(0.0021), 14037 ratios   [Letter: 0.5301(21)]
+chiral pair at L=22 (twisted_sparse_L22.npz r_s2): <r> = 0.5319(0.0020), 15907 ratios
+
+=== Isospectrality W_- <-> W_1 level by level (Fig. B of eth_fig_sectorstats.py) ===
+L=18: max |Delta E| over matched blocks = 1.95e-14   [Letter: within 1e-13]
+L=20: max |Delta E| over matched blocks = 9.77e-15   [Letter: within 1e-13]
+
+=== Diagonal fluctuation exponent of O_c, untwisted W_-, from the stored cache _diagfluct_cache_v2.npz (as eth_fig_diagfluct.py) ===
+chaotic (lambda=1.25, L=14..30, 9 sizes): D_b^-0.494      [Letter: fitted exponent -0.48 for O_c pooled over the sectors, see check_fib_diag_exponent]
+integrable (lambda=0, L=14..24, 6 sizes): D_b^-0.137     [Letter: D_b^-0.14]

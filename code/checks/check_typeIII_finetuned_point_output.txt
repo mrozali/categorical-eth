@@ -1,0 +1,400 @@
+
+=== L=8  (h,J,K)=(1.0, 1.0, 1.0)   tol_E=1e-09 tol_gap=1e-09
+eps  q  m   k/pi  p      D  #E=-4 #gaps<tol  #other cluster sizes      min|E+4|
+  1  1  0  0.000  1     12      0         0       0 []                 9.4e-01
+  1  1  0  0.000 -1      4      1         0       0 []                 4.4e-16
+  1 -1  0  0.000  1     12      0         0       0 []                 9.4e-01
+  1 -1  0  0.000 -1      4      1         0       0 []                 1.3e-15
+  1  1  1  0.500 None     16      0         0       0 []                 4.0e-01
+  1 -1  1  0.500 None     16      0         0       0 []                 4.0e-01
+  1  1  2  1.000  1     12      0         0       0 []                 5.5e-02
+  1  1  2  1.000 -1      4      0         0       0 []                 1.3e+00
+  1 -1  2  1.000  1     12      0         0       0 []                 5.5e-02
+  1 -1  2  1.000 -1      4      0         0       0 []                 1.3e+00
+ -1  1  0  0.250 None     16      0         0       0 []                 2.7e-02
+ -1 -1  0  0.250 None     16      0         0       0 []                 2.7e-02
+ -1  1  1  0.750 None     16      0         0       0 []                 5.6e-01
+ -1 -1  1  0.750 None     16      0         0       0 []                 5.6e-01
+  -- merged over parity at fixed (eps, q, k):
+     eps=-1 q=-1 m=0: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=1: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=0: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=1: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=0: D=16 #E=-4 1 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=1: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=2: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=0: D=16 #E=-4 1 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=1: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=2: D=16 #E=-4 0 #other-degenerate-gaps 0
+  SUMMARY L=8 (1.0, 1.0, 1.0): blocks 14, blocks with levels at E=-4: 2, total levels at -4: 2 (q=+1: 1, q=-1: 1), total degenerate gaps outside -4: 0, blocks with any degenerate gap: 0
+     eps=+1, q=+1 blocks: levels at -4 per block [0, 1, 0, 0, 0]
+     eps=-1, q=+1 blocks: levels at -4 per block [0, 0]
+  (0.0 s)
+
+=== L=8  (h,J,K)=(1.0, 1.0, 0.5)   tol_E=1e-09 tol_gap=1e-09
+eps  q  m   k/pi  p      D  #E=-4 #gaps<tol  #other cluster sizes      min|E+4|
+  1  1  0  0.000  1     12      0         0       0 []                 1.5e-01
+  1  1  0  0.000 -1      4      0         0       0 []                 1.1e+00
+  1 -1  0  0.000  1     12      0         0       0 []                 1.5e-01
+  1 -1  0  0.000 -1      4      0         0       0 []                 1.1e+00
+  1  1  1  0.500 None     16      0         0       0 []                 1.8e-01
+  1 -1  1  0.500 None     16      0         0       0 []                 1.8e-01
+  1  1  2  1.000  1     12      0         0       0 []                 1.5e-01
+  1  1  2  1.000 -1      4      0         0       0 []                 9.1e-01
+  1 -1  2  1.000  1     12      0         0       0 []                 1.5e-01
+  1 -1  2  1.000 -1      4      0         0       0 []                 9.1e-01
+ -1  1  0  0.250 None     16      0         0       0 []                 5.9e-01
+ -1 -1  0  0.250 None     16      0         0       0 []                 5.9e-01
+ -1  1  1  0.750 None     16      0         0       0 []                 4.6e-01
+ -1 -1  1  0.750 None     16      0         0       0 []                 4.6e-01
+  -- merged over parity at fixed (eps, q, k):
+     eps=-1 q=-1 m=0: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=1: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=0: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=1: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=0: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=1: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=2: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=0: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=1: D=16 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=2: D=16 #E=-4 0 #other-degenerate-gaps 0
+  SUMMARY L=8 (1.0, 1.0, 0.5): blocks 14, blocks with levels at E=-4: 0, total levels at -4: 0 (q=+1: 0, q=-1: 0), total degenerate gaps outside -4: 0, blocks with any degenerate gap: 0
+     eps=+1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0, 0]
+     eps=-1, q=+1 blocks: levels at -4 per block [0, 0]
+  (0.0 s)
+
+=== L=10  (h,J,K)=(1.0, 1.0, 1.0)   tol_E=1e-09 tol_gap=1e-09
+eps  q  m   k/pi  p      D  #E=-4 #gaps<tol  #other cluster sizes      min|E+4|
+  1  1  0  0.000  1     34      0         0       0 []                 1.5e-01
+  1  1  0  0.000 -1     18      0         0       0 []                 1.2e-01
+  1 -1  0  0.000  1     34      0         0       0 []                 1.5e-01
+  1 -1  0  0.000 -1     18      0         0       0 []                 1.2e-01
+  1  1  1  0.400 None     51      0         0       0 []                 2.6e-01
+  1 -1  1  0.400 None     51      0         0       0 []                 2.6e-01
+  1  1  2  0.800 None     51      0         0       0 []                 5.8e-02
+  1 -1  2  0.800 None     51      0         0       0 []                 5.8e-02
+ -1  1  0  0.200 None     51      0         0       0 []                 1.8e-02
+ -1 -1  0  0.200 None     51      0         0       0 []                 1.8e-02
+ -1  1  1  0.600 None     51      0         0       0 []                 1.2e-01
+ -1 -1  1  0.600 None     51      0         0       0 []                 1.2e-01
+ -1  1  2  1.000  1     34      0         0       0 []                 6.6e-02
+ -1  1  2  1.000 -1     18      0         0       0 []                 2.8e-01
+ -1 -1  2  1.000  1     34      0         0       0 []                 6.6e-02
+ -1 -1  2  1.000 -1     18      0         0       0 []                 2.8e-01
+  -- merged over parity at fixed (eps, q, k):
+     eps=-1 q=-1 m=0: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=1: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=2: D=52 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=0: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=1: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=2: D=52 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=0: D=52 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=1: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=2: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=0: D=52 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=1: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=2: D=51 #E=-4 0 #other-degenerate-gaps 0
+  SUMMARY L=10 (1.0, 1.0, 1.0): blocks 16, blocks with levels at E=-4: 0, total levels at -4: 0 (q=+1: 0, q=-1: 0), total degenerate gaps outside -4: 0, blocks with any degenerate gap: 0
+     eps=+1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0]
+     eps=-1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0]
+  (0.0 s)
+
+=== L=10  (h,J,K)=(1.0, 1.0, 0.5)   tol_E=1e-09 tol_gap=1e-09
+eps  q  m   k/pi  p      D  #E=-4 #gaps<tol  #other cluster sizes      min|E+4|
+  1  1  0  0.000  1     34      0         0       0 []                 1.7e-01
+  1  1  0  0.000 -1     18      0         0       0 []                 3.7e-01
+  1 -1  0  0.000  1     34      0         0       0 []                 1.7e-01
+  1 -1  0  0.000 -1     18      0         0       0 []                 3.7e-01
+  1  1  1  0.400 None     51      0         0       0 []                 6.4e-03
+  1 -1  1  0.400 None     51      0         0       0 []                 6.4e-03
+  1  1  2  0.800 None     51      0         0       0 []                 1.1e-01
+  1 -1  2  0.800 None     51      0         0       0 []                 1.1e-01
+ -1  1  0  0.200 None     51      0         0       0 []                 7.8e-02
+ -1 -1  0  0.200 None     51      0         0       0 []                 7.8e-02
+ -1  1  1  0.600 None     51      0         0       0 []                 7.7e-02
+ -1 -1  1  0.600 None     51      0         0       0 []                 7.7e-02
+ -1  1  2  1.000  1     34      0         0       0 []                 4.8e-03
+ -1  1  2  1.000 -1     18      0         0       0 []                 2.0e-01
+ -1 -1  2  1.000  1     34      0         0       0 []                 4.8e-03
+ -1 -1  2  1.000 -1     18      0         0       0 []                 2.0e-01
+  -- merged over parity at fixed (eps, q, k):
+     eps=-1 q=-1 m=0: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=1: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=2: D=52 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=0: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=1: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=2: D=52 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=0: D=52 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=1: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=2: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=0: D=52 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=1: D=51 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=2: D=51 #E=-4 0 #other-degenerate-gaps 0
+  SUMMARY L=10 (1.0, 1.0, 0.5): blocks 16, blocks with levels at E=-4: 0, total levels at -4: 0 (q=+1: 0, q=-1: 0), total degenerate gaps outside -4: 0, blocks with any degenerate gap: 0
+     eps=+1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0]
+     eps=-1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0]
+  (0.0 s)
+
+=== L=12  (h,J,K)=(1.0, 1.0, 1.0)   tol_E=1e-09 tol_gap=1e-09
+eps  q  m   k/pi  p      D  #E=-4 #gaps<tol  #other cluster sizes      min|E+4|
+  1  1  0  0.000  1    102      1         0       0 []                 3.6e-15
+  1  1  0  0.000 -1     70      3         2       0 [3]                0.0e+00
+  1 -1  0  0.000  1    102      1         0       0 []                 8.9e-16
+  1 -1  0  0.000 -1     70      3         2       0 [3]                3.6e-15
+  1  1  1  0.333 None    170      6         5       0 [6]                0.0e+00
+  1 -1  1  0.333 None    170      6         5       0 [6]                8.9e-16
+  1  1  2  0.667 None    170      4         3       0 [4]                0.0e+00
+  1 -1  2  0.667 None    170      4         3       0 [4]                8.9e-16
+  1  1  3  1.000  1    102      3         2       0 [3]                0.0e+00
+  1  1  3  1.000 -1     70      3         2       0 [3]                8.9e-16
+  1 -1  3  1.000  1    102      3         2       0 [3]                8.9e-16
+  1 -1  3  1.000 -1     70      3         2       0 [3]                8.9e-16
+ -1  1  0  0.167 None    170      0         0       0 []                 3.0e-03
+ -1 -1  0  0.167 None    170      0         0       0 []                 3.0e-03
+ -1  1  1  0.500 None    172      0         0       0 []                 5.9e-02
+ -1 -1  1  0.500 None    172      0         0       0 []                 5.9e-02
+ -1  1  2  0.833 None    170      0         0       0 []                 3.3e-03
+ -1 -1  2  0.833 None    170      0         0       0 []                 3.3e-03
+  -- merged over parity at fixed (eps, q, k):
+     eps=-1 q=-1 m=0: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=1: D=172 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=2: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=0: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=1: D=172 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=2: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=0: D=172 #E=-4 4 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=1: D=170 #E=-4 6 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=2: D=170 #E=-4 4 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=3: D=172 #E=-4 6 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=0: D=172 #E=-4 4 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=1: D=170 #E=-4 6 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=2: D=170 #E=-4 4 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=3: D=172 #E=-4 6 #other-degenerate-gaps 0
+  SUMMARY L=12 (1.0, 1.0, 1.0): blocks 18, blocks with levels at E=-4: 12, total levels at -4: 40 (q=+1: 20, q=-1: 20), total degenerate gaps outside -4: 0, blocks with any degenerate gap: 10
+     eps=+1, q=+1 blocks: levels at -4 per block [1, 3, 6, 4, 3, 3]
+     eps=-1, q=+1 blocks: levels at -4 per block [0, 0, 0]
+  (0.0 s)
+
+=== L=12  (h,J,K)=(1.0, 1.0, 0.5)   tol_E=1e-09 tol_gap=1e-09
+eps  q  m   k/pi  p      D  #E=-4 #gaps<tol  #other cluster sizes      min|E+4|
+  1  1  0  0.000  1    102      0         0       0 []                 2.0e-02
+  1  1  0  0.000 -1     70      0         0       0 []                 4.6e-02
+  1 -1  0  0.000  1    102      0         0       0 []                 2.0e-02
+  1 -1  0  0.000 -1     70      0         0       0 []                 4.6e-02
+  1  1  1  0.333 None    170      0         0       0 []                 2.7e-02
+  1 -1  1  0.333 None    170      0         0       0 []                 2.7e-02
+  1  1  2  0.667 None    170      0         0       0 []                 1.1e-02
+  1 -1  2  0.667 None    170      0         0       0 []                 1.1e-02
+  1  1  3  1.000  1    102      0         0       0 []                 7.4e-02
+  1  1  3  1.000 -1     70      0         0       0 []                 7.1e-02
+  1 -1  3  1.000  1    102      0         0       0 []                 7.4e-02
+  1 -1  3  1.000 -1     70      0         0       0 []                 7.1e-02
+ -1  1  0  0.167 None    170      0         0       0 []                 4.9e-02
+ -1 -1  0  0.167 None    170      0         0       0 []                 4.9e-02
+ -1  1  1  0.500 None    172      0         0       0 []                 6.1e-02
+ -1 -1  1  0.500 None    172      0         0       0 []                 6.1e-02
+ -1  1  2  0.833 None    170      0         0       0 []                 1.1e-02
+ -1 -1  2  0.833 None    170      0         0       0 []                 1.1e-02
+  -- merged over parity at fixed (eps, q, k):
+     eps=-1 q=-1 m=0: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=1: D=172 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=2: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=0: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=1: D=172 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=2: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=0: D=172 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=1: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=2: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=3: D=172 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=0: D=172 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=1: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=2: D=170 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=3: D=172 #E=-4 0 #other-degenerate-gaps 0
+  SUMMARY L=12 (1.0, 1.0, 0.5): blocks 18, blocks with levels at E=-4: 0, total levels at -4: 0 (q=+1: 0, q=-1: 0), total degenerate gaps outside -4: 0, blocks with any degenerate gap: 0
+     eps=+1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0, 0, 0]
+     eps=-1, q=+1 blocks: levels at -4 per block [0, 0, 0]
+  (0.0 s)
+
+=== L=14  (h,J,K)=(1.0, 1.0, 1.0)   tol_E=1e-09 tol_gap=1e-09
+eps  q  m   k/pi  p      D  #E=-4 #gaps<tol  #other cluster sizes      min|E+4|
+  1  1  0  0.000  1    325      0         0       0 []                 3.3e-02
+  1  1  0  0.000 -1    261      0         0       0 []                 6.7e-02
+  1 -1  0  0.000  1    325      0         0       0 []                 3.3e-02
+  1 -1  0  0.000 -1    261      0         0       0 []                 6.7e-02
+  1  1  1  0.286 None    585      0         0       0 []                 1.7e-02
+  1 -1  1  0.286 None    585      0         0       0 []                 1.7e-02
+  1  1  2  0.571 None    585      0         0       0 []                 2.4e-03
+  1 -1  2  0.571 None    585      0         0       0 []                 2.4e-03
+  1  1  3  0.857 None    585      0         0       0 []                 1.1e-03
+  1 -1  3  0.857 None    585      0         0       0 []                 1.1e-03
+ -1  1  0  0.143 None    585      0         0       0 []                 1.0e-02
+ -1 -1  0  0.143 None    585      0         0       0 []                 1.0e-02
+ -1  1  1  0.429 None    585      0         0       0 []                 8.6e-03
+ -1 -1  1  0.429 None    585      0         0       0 []                 8.6e-03
+ -1  1  2  0.714 None    585      0         0       0 []                 1.7e-02
+ -1 -1  2  0.714 None    585      0         0       0 []                 1.7e-02
+ -1  1  3  1.000  1    325      0         0       0 []                 1.6e-02
+ -1  1  3  1.000 -1    261      0         0       0 []                 2.0e-02
+ -1 -1  3  1.000  1    325      0         0       0 []                 1.6e-02
+ -1 -1  3  1.000 -1    261      0         0       0 []                 2.0e-02
+  -- merged over parity at fixed (eps, q, k):
+     eps=-1 q=-1 m=0: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=1: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=2: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=3: D=586 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=0: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=1: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=2: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=3: D=586 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=0: D=586 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=1: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=2: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=3: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=0: D=586 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=1: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=2: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=3: D=585 #E=-4 0 #other-degenerate-gaps 0
+  SUMMARY L=14 (1.0, 1.0, 1.0): blocks 20, blocks with levels at E=-4: 0, total levels at -4: 0 (q=+1: 0, q=-1: 0), total degenerate gaps outside -4: 0, blocks with any degenerate gap: 0
+     eps=+1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0, 0]
+     eps=-1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0, 0]
+  (0.3 s)
+
+=== L=14  (h,J,K)=(1.0, 1.0, 0.5)   tol_E=1e-09 tol_gap=1e-09
+eps  q  m   k/pi  p      D  #E=-4 #gaps<tol  #other cluster sizes      min|E+4|
+  1  1  0  0.000  1    325      0         0       0 []                 3.9e-03
+  1  1  0  0.000 -1    261      0         0       0 []                 1.8e-02
+  1 -1  0  0.000  1    325      0         0       0 []                 3.9e-03
+  1 -1  0  0.000 -1    261      0         0       0 []                 1.8e-02
+  1  1  1  0.286 None    585      0         0       0 []                 2.6e-04
+  1 -1  1  0.286 None    585      0         0       0 []                 2.6e-04
+  1  1  2  0.571 None    585      0         0       0 []                 1.2e-02
+  1 -1  2  0.571 None    585      0         0       0 []                 1.2e-02
+  1  1  3  0.857 None    585      0         0       0 []                 3.4e-03
+  1 -1  3  0.857 None    585      0         0       0 []                 3.4e-03
+ -1  1  0  0.143 None    585      0         0       0 []                 5.8e-04
+ -1 -1  0  0.143 None    585      0         0       0 []                 5.8e-04
+ -1  1  1  0.429 None    585      0         0       0 []                 4.6e-03
+ -1 -1  1  0.429 None    585      0         0       0 []                 4.6e-03
+ -1  1  2  0.714 None    585      0         0       0 []                 7.0e-03
+ -1 -1  2  0.714 None    585      0         0       0 []                 7.0e-03
+ -1  1  3  1.000  1    325      0         0       0 []                 3.1e-03
+ -1  1  3  1.000 -1    261      0         0       0 []                 1.3e-02
+ -1 -1  3  1.000  1    325      0         0       0 []                 3.1e-03
+ -1 -1  3  1.000 -1    261      0         0       0 []                 1.3e-02
+  -- merged over parity at fixed (eps, q, k):
+     eps=-1 q=-1 m=0: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=1: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=2: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=3: D=586 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=0: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=1: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=2: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=3: D=586 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=0: D=586 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=1: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=2: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=3: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=0: D=586 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=1: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=2: D=585 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=3: D=585 #E=-4 0 #other-degenerate-gaps 0
+  SUMMARY L=14 (1.0, 1.0, 0.5): blocks 20, blocks with levels at E=-4: 0, total levels at -4: 0 (q=+1: 0, q=-1: 0), total degenerate gaps outside -4: 0, blocks with any degenerate gap: 0
+     eps=+1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0, 0]
+     eps=-1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0, 0]
+  (0.3 s)
+
+=== L=16  (h,J,K)=(1.0, 1.0, 1.0)   tol_E=1e-09 tol_gap=1e-09
+eps  q  m   k/pi  p      D  #E=-4 #gaps<tol  #other cluster sizes      min|E+4|
+  1  1  0  0.000  1   1088      0         0       0 []                 3.9e-04
+  1  1  0  0.000 -1    960      0         0       0 []                 1.5e-02
+  1 -1  0  0.000  1   1088      0         0       0 []                 3.9e-04
+  1 -1  0  0.000 -1    960      0         0       0 []                 1.5e-02
+  1  1  1  0.250 None   2048      0         0       0 []                 1.5e-03
+  1 -1  1  0.250 None   2048      0         0       0 []                 1.5e-03
+  1  1  2  0.500 None   2048      0         0       0 []                 4.6e-03
+  1 -1  2  0.500 None   2048      0         0       0 []                 4.6e-03
+  1  1  3  0.750 None   2048      0         0       0 []                 2.1e-03
+  1 -1  3  0.750 None   2048      0         0       0 []                 2.1e-03
+  1  1  4  1.000  1   1088      0         0       0 []                 7.9e-03
+  1  1  4  1.000 -1    960      0         0       0 []                 1.0e-02
+  1 -1  4  1.000  1   1088      0         0       0 []                 7.9e-03
+  1 -1  4  1.000 -1    960      0         0       0 []                 1.0e-02
+ -1  1  0  0.125 None   2048      0         0       0 []                 1.4e-03
+ -1 -1  0  0.125 None   2048      0         0       0 []                 1.4e-03
+ -1  1  1  0.375 None   2048      0         0       0 []                 1.0e-03
+ -1 -1  1  0.375 None   2048      0         0       0 []                 1.0e-03
+ -1  1  2  0.625 None   2048      0         0       0 []                 1.5e-03
+ -1 -1  2  0.625 None   2048      0         0       0 []                 1.5e-03
+ -1  1  3  0.875 None   2048      0         0       0 []                 2.3e-03
+ -1 -1  3  0.875 None   2048      0         0       0 []                 2.3e-03
+  -- merged over parity at fixed (eps, q, k):
+     eps=-1 q=-1 m=0: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=1: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=2: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=3: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=0: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=1: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=2: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=3: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=0: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=1: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=2: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=3: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=4: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=0: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=1: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=2: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=3: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=4: D=2048 #E=-4 0 #other-degenerate-gaps 0
+  SUMMARY L=16 (1.0, 1.0, 1.0): blocks 22, blocks with levels at E=-4: 0, total levels at -4: 0 (q=+1: 0, q=-1: 0), total degenerate gaps outside -4: 0, blocks with any degenerate gap: 0
+     eps=+1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0, 0, 0, 0]
+     eps=-1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0]
+  (15.0 s)
+
+=== L=16  (h,J,K)=(1.0, 1.0, 0.5)   tol_E=1e-09 tol_gap=1e-09
+eps  q  m   k/pi  p      D  #E=-4 #gaps<tol  #other cluster sizes      min|E+4|
+  1  1  0  0.000  1   1088      0         0       0 []                 5.5e-03
+  1  1  0  0.000 -1    960      0         0       0 []                 2.1e-02
+  1 -1  0  0.000  1   1088      0         0       0 []                 5.5e-03
+  1 -1  0  0.000 -1    960      0         0       0 []                 2.1e-02
+  1  1  1  0.250 None   2048      0         0       0 []                 2.1e-03
+  1 -1  1  0.250 None   2048      0         0       0 []                 2.1e-03
+  1  1  2  0.500 None   2048      0         0       0 []                 7.2e-03
+  1 -1  2  0.500 None   2048      0         0       0 []                 7.2e-03
+  1  1  3  0.750 None   2048      0         0       0 []                 7.6e-03
+  1 -1  3  0.750 None   2048      0         0       0 []                 7.6e-03
+  1  1  4  1.000  1   1088      0         0       0 []                 4.1e-03
+  1  1  4  1.000 -1    960      0         0       0 []                 1.7e-02
+  1 -1  4  1.000  1   1088      0         0       0 []                 4.1e-03
+  1 -1  4  1.000 -1    960      0         0       0 []                 1.7e-02
+ -1  1  0  0.125 None   2048      0         0       0 []                 1.0e-03
+ -1 -1  0  0.125 None   2048      0         0       0 []                 1.0e-03
+ -1  1  1  0.375 None   2048      0         0       0 []                 1.6e-03
+ -1 -1  1  0.375 None   2048      0         0       0 []                 1.6e-03
+ -1  1  2  0.625 None   2048      0         0       0 []                 2.4e-03
+ -1 -1  2  0.625 None   2048      0         0       0 []                 2.4e-03
+ -1  1  3  0.875 None   2048      0         0       0 []                 1.8e-03
+ -1 -1  3  0.875 None   2048      0         0       0 []                 1.8e-03
+  -- merged over parity at fixed (eps, q, k):
+     eps=-1 q=-1 m=0: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=1: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=2: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=-1 m=3: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=0: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=1: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=2: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=-1 q=+1 m=3: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=0: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=1: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=2: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=3: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=-1 m=4: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=0: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=1: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=2: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=3: D=2048 #E=-4 0 #other-degenerate-gaps 0
+     eps=+1 q=+1 m=4: D=2048 #E=-4 0 #other-degenerate-gaps 0
+  SUMMARY L=16 (1.0, 1.0, 0.5): blocks 22, blocks with levels at E=-4: 0, total levels at -4: 0 (q=+1: 0, q=-1: 0), total degenerate gaps outside -4: 0, blocks with any degenerate gap: 0
+     eps=+1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0, 0, 0, 0]
+     eps=-1, q=+1 blocks: levels at -4 per block [0, 0, 0, 0]
+  (13.8 s)

@@ -1,0 +1,4 @@
+L 14 blocks 14 {'nmatched': 12.0, 'E': 1.1e-14, 'eps|diag': 3.6e-14, 'eps|om': 1.6e-14, 'eps|o2': 3.3e-15, 'c2|diag': 4.3e-14, 'c2|om': 1.6e-14, 'c2|o2': 3.3e-15, 'j|diag': 5.3e-14, 'j|om': 1.6e-14, 'j|o2': 4.6e-15}
+L 16 blocks 16 {'nmatched': 14.0, 'E': 1e-14, 'eps|diag': 2.1e-13, 'eps|om': 1.5e-14, 'eps|o2': 1.5e-14, 'c2|diag': 1.8e-13, 'c2|om': 1.5e-14, 'c2|o2': 8.1e-15, 'j|diag': 2.1e-13, 'j|om': 1.5e-14, 'j|o2': 9.2e-15}
+L 18 blocks 18 {'nmatched': 16.0, 'E': 2e-14, 'eps|diag': 3.2e-13, 'eps|om': 3e-14, 'eps|o2': 1.4e-14, 'c2|diag': 2.8e-13, 'c2|om': 3e-14, 'c2|o2': 1.2e-14, 'j|diag': 4.2e-13, 'j|om': 3e-14, 'j|o2': 9.1e-15}
+L 20 blocks 20 {'nmatched': 18.0, 'E': 1.3e-14, 'eps|diag': 7.4e-13, 'eps|om': 1.8e-14, 'eps|o2': 1.9e-14, 'c2|diag': 5.3e-13, 'c2|om': 1.8e-14, 'c2|o2': 1.4e-14, 'j|diag': 1.4e-12, 'j|om': 1.8e-14, 'j|o2': 3.3e-14}

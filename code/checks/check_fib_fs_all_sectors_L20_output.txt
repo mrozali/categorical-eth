@@ -1,0 +1,72 @@
+  H sparse loop: 0.0s, raw nnz = 81808
+  H sparse loop: 0.0s, raw nnz = 81808
+  H sparse loop: 0.0s, raw nnz = 42768
+[L=16 lam=1.25 done, 6s]
+  H sparse loop: 0.0s, raw nnz = 42768
+  H sparse loop: 0.0s, raw nnz = 81808
+  H sparse loop: 0.0s, raw nnz = 42768
+[L=16 lam=0.0 done, 11s]
+  H sparse loop: 0.0s, raw nnz = 240948
+  H sparse loop: 0.0s, raw nnz = 240948
+  H sparse loop: 0.0s, raw nnz = 125964
+[L=18 lam=1.25 done, 45s]
+  H sparse loop: 0.0s, raw nnz = 125964
+  H sparse loop: 0.0s, raw nnz = 240948
+  H sparse loop: 0.0s, raw nnz = 125964
+[L=18 lam=0.0 done, 76s]
+  H sparse loop: 0.0s, raw nnz = 700900
+  H sparse loop: 0.0s, raw nnz = 700900
+  H sparse loop: 0.0s, raw nnz = 366420
+[L=20 lam=1.25 done, 448s]
+  H sparse loop: 0.0s, raw nnz = 366420
+  H sparse loop: 0.0s, raw nnz = 700900
+  H sparse loop: 0.0s, raw nnz = 366420
+[L=20 lam=0.0 done, 746s]
+
+===== lambda = 1.25:  median g and mean D_b (central half, all block levels as denominators) =====
+sector   L #blk  D_b mean  D_b med   #lev #excl |  med g phys    g/D_b ratio to W- |  med g rand    g/D_b ratio to W-
+    W-  16    7      99.6       99    350     0 |        1369   13.750       1.000 |   1.819e+04  182.688       1.000
+    W+  16    7      37.7       36    132     0 |         257    6.813       0.188 |        2525   66.958       0.139
+    W1  16    7      99.6       99    350     0 |        1369   13.750       1.000 |   1.842e+04  184.969       1.012
+    W2  16   16      61.7       62    496     0 |       768.3   12.454       0.561 |        6970  112.989       0.383
+    W3  16   16      61.7       62    496     0 |       768.3   12.454       0.561 |        6512  105.570       0.358
+    W-  18    8     232.1      232    929     0 |        4093   17.634       1.000 |   8.672e+04  373.579       1.000
+    W+  18    8      88.5       89    354     0 |       976.3   11.032       0.239 |   1.245e+04  140.709       0.144
+    W1  18    8     232.1      232    929     0 |        4093   17.634       1.000 |   8.065e+04  347.427       0.930
+    W2  18   18     143.6      143   1290     0 |        2266   15.786       0.554 |   3.193e+04  222.428       0.368
+    W-  20    9     547.0      546   2460     0 |   1.215e+04   22.220       1.000 |   4.207e+05  769.136       1.000
+    W+  20    9     208.4      205    935     0 |        3682   17.664       0.303 |   5.938e+04  284.881       0.141
+    W1  20    9     547.0      546   2460     0 |   1.215e+04   22.220       1.000 |   4.193e+05  766.584       0.997
+    W2  20   20     338.2      338   3380     0 |        7119   21.048       0.586 |   1.625e+05  480.270       0.386
+  local exponent d ln(median g)/d ln(D_b) between consecutive L (g ~ D_b^p; p=1 is the ETH statement for a
+  perturbation of fixed norm. The unit-variance random V of the scripts has p=2 expected, p-1 = fixed-norm value):
+    W-: L16->18: phys   1.29  rand   1.85 | L18->20: phys   1.27  rand   1.84
+    W+: L16->18: phys   1.56  rand   1.87 | L18->20: phys   1.55  rand   1.82
+    W1: L16->18: phys   1.29  rand   1.74 | L18->20: phys   1.27  rand   1.92
+    W2: L16->18: phys   1.28  rand   1.80 | L18->20: phys   1.34  rand   1.90
+  (nonfinite g before exclusion, median without exclusion:)
+
+===== lambda = 0.0:  median g and mean D_b (central half, all block levels as denominators) =====
+sector   L #blk  D_b mean  D_b med   #lev #excl |  med g phys    g/D_b ratio to W- |  med g rand    g/D_b ratio to W-
+    W-  16    7      99.6       99    350     0 |      0.1858    0.002       1.000 |        2264   22.739       1.000
+    W+  16    7      37.7       36    132     0 |      0.1606    0.004       0.864 |       278.5    7.384       0.123
+    W1  16    7      99.6       99    350     0 |      0.1858    0.002       1.000 |        2422   24.326       1.070
+    W2  16   16      61.7       62    496     0 |      0.1728    0.003       0.930 |       817.6   13.253       0.361
+    W3  16   16      61.7       62    496     0 |      0.1728    0.003       0.930 |       790.3   12.812       0.349
+    W-  18    8     232.1      232    929     0 |      0.2213    0.001       1.000 |   1.321e+04   56.896       1.000
+    W+  18    8      88.5       89    354     0 |       0.218    0.002       0.985 |        1440   16.276       0.109
+    W1  18    8     232.1      232    929     0 |      0.2213    0.001       1.000 |   1.319e+04   56.828       0.999
+    W2  18   18     143.6      143   1290     0 |      0.2141    0.001       0.967 |        4298   29.936       0.325
+    W-  20    9     547.0      546   2460     0 |      0.2637    0.000       1.000 |   6.682e+04  122.157       1.000
+    W+  20    9     208.4      205    935     0 |      0.2559    0.001       0.970 |        8784   42.141       0.131
+    W1  20    9     547.0      546   2460     0 |      0.2637    0.000       1.000 |   6.606e+04  120.775       0.989
+    W2  20   20     338.2      338   3380     0 |      0.2599    0.001       0.985 |   2.472e+04   73.094       0.370
+  local exponent d ln(median g)/d ln(D_b) between consecutive L (g ~ D_b^p; p=1 is the ETH statement for a
+  perturbation of fixed norm. The unit-variance random V of the scripts has p=2 expected, p-1 = fixed-norm value):
+    W-: L16->18: phys   0.21  rand   2.08 | L18->20: phys   0.20  rand   1.89
+    W+: L16->18: phys   0.36  rand   1.93 | L18->20: phys   0.19  rand   2.11
+    W1: L16->18: phys   0.21  rand   2.00 | L18->20: phys   0.20  rand   1.88
+    W2: L16->18: phys   0.25  rand   1.96 | L18->20: phys   0.23  rand   2.04
+  (nonfinite g before exclusion, median without exclusion:)
+
+TOTAL runtime 746s

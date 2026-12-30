@@ -1,0 +1,52 @@
+A  algebra
+PASS caps are left eigenvectors of Q: 6.1e-16
+PASS v/(d d') are right eigenvectors of Q: 3.1e-16
+     the caps themselves as right eigenvectors, |Q v - theta v|/|v|: 0.453, 0.410, 0.444, 0.444
+PASS Q is unitary in the normalized junctions: 6.3e-16
+PASS G G^* = 1 and G Q^* G^-1 = Q^-1: 8.0e-16
+PASS G z^* = R_tau z, -z for (tau,1), (1,tau), G b^* = a: 1.1e-15
+PASS a and b have charge (tau,tau): 5.0e-16
+     constant of the tan(p/2) law: 0.9204 exp(i pi 0.100000)
+     weights of the equal-weight dressing on the two (tau,tau) caps: 0.53, 1.42
+
+=== L = 6
+PASS B  T_tw D(a) T^-1 = D(b): 8.7e-17
+PASS B  ratio of the two (tau,tau) operators = constant * tan(p/2), 24 pairs of blocks: 4.8e-15
+PASS C  phases -p/2, 3 pi/10, pi/2 of the three charges: 1.0e-14
+PASS D  largest q of an operator of definite charge or a single cap: <basis-dependent 1.5e-08 +- 1e-06>
+     two (tau,tau) caps  median q 0.104, share of (tau,tau), (tau,1), (1,tau) in the squared elements 0.892, 0.057, 0.036
+     equal weight        median q 0.403, share of (tau,tau), (tau,1), (1,tau) in the squared elements 0.309, 0.411, 0.271
+
+=== L = 8
+PASS B  T_tw D(a) T^-1 = D(b): 8.7e-17
+PASS B  ratio of the two (tau,tau) operators = constant * tan(p/2), 48 pairs of blocks: 5.0e-15
+PASS C  phases -p/2, 3 pi/10, pi/2 of the three charges: 2.4e-14
+PASS D  largest q of an operator of definite charge or a single cap: <basis-dependent 1.5e-08 +- 1e-06>
+     two (tau,tau) caps  median q 0.195, share of (tau,tau), (tau,1), (1,tau) in the squared elements 0.896, 0.056, 0.036
+     equal weight        median q 0.586, share of (tau,tau), (tau,1), (1,tau) in the squared elements 0.314, 0.412, 0.272
+
+=== L = 10
+PASS B  T_tw D(a) T^-1 = D(b): 8.7e-17
+PASS B  ratio of the two (tau,tau) operators = constant * tan(p/2), 80 pairs of blocks: 6.6e-15
+PASS C  phases -p/2, 3 pi/10, pi/2 of the three charges: 9.5e-14
+PASS D  largest q of an operator of definite charge or a single cap: <basis-dependent 1.5e-08 +- 1e-06>
+     two (tau,tau) caps  median q 0.195, share of (tau,tau), (tau,1), (1,tau) in the squared elements 0.902, 0.056, 0.036
+     equal weight        median q 0.580, share of (tau,tau), (tau,1), (1,tau) in the squared elements 0.315, 0.412, 0.272
+
+=== L = 12
+PASS B  T_tw D(a) T^-1 = D(b): 8.7e-17
+PASS B  ratio of the two (tau,tau) operators = constant * tan(p/2), 120 pairs of blocks: 1.5e-14
+PASS C  phases -p/2, 3 pi/10, pi/2 of the three charges: 8.1e-14
+PASS D  largest q of an operator of definite charge or a single cap: <basis-dependent 1.5e-08 +- 1e-06>
+     two (tau,tau) caps  median q 0.202, share of (tau,tau), (tau,1), (1,tau) in the squared elements 0.907, 0.056, 0.036
+     equal weight        median q 0.594, share of (tau,tau), (tau,1), (1,tau) in the squared elements 0.316, 0.412, 0.272
+
+=== L = 14
+PASS B  T_tw D(a) T^-1 = D(b): 8.7e-17
+PASS B  ratio of the two (tau,tau) operators = constant * tan(p/2), 168 pairs of blocks: 3.5e-14
+PASS C  phases -p/2, 3 pi/10, pi/2 of the three charges: 4.1e-13
+PASS D  largest q of an operator of definite charge or a single cap: <basis-dependent 1.3e-08 +- 1e-06>
+     two (tau,tau) caps  median q 0.197, share of (tau,tau), (tau,1), (1,tau) in the squared elements 0.907, 0.056, 0.036
+     equal weight        median q 0.587, share of (tau,tau), (tau,1), (1,tau) in the squared elements 0.316, 0.412, 0.272
+
+ALL PASS

@@ -1,0 +1,24 @@
+L    F2_u (transfer)    F2_t (stored)     ratio_a(L, r=2)   stored 6-digit RATIO_A_KNOWN
+8        1.717355734      1.044171581   1.644706          1.644706   (diff +4.5e-07)
+10       3.571738786      2.195400763   1.626919          1.626919   (diff -1.9e-07)
+12       7.781887784      4.797031388   1.622230          1.622230   (diff -9.3e-08)
+14      17.458489975     10.772158344   1.620705          1.620705   (diff -8.5e-08)
+16      39.991840729     24.686326933   1.620000          1.620000   (diff -3.6e-07)
+18      93.065988139     57.463304408   1.619573          1.619573   (diff -4.9e-07)
+20     219.284662755    135.421296140   1.619278          (stored L20 ratio_a 1.619278; from b8_t1_result.json, not recomputed)
+
+Sequence (r=2): L=8: 1.6447  L=10: 1.6269  L=12: 1.6222  L=14: 1.6207  L=16: 1.6200  L=18: 1.6196  L=20: 1.6193
+monotonically decreasing over L=8..20: True ; over L=12..20: True
+Paper text: 1.6222 at L=12, here 1.6222   |  1.6193 at L=20, here 1.6193
+PASS monotone decrease over L=12..20
+PASS 1.6222 at L=12 (4 digits)
+PASS 1.6193 at L=20 (4 digits)
+PASS all values above the golden ratio
+local exponents -dln(r-phi)/dlnL between consecutive L: 8-10: 4.93  10-12: 4.11  12-14: 2.93  14-16: 2.30  16-18: 2.08  18-20: 2.02
+local exponent between L=16 and 20 (three points L=16,18,20): 2.05; consecutive 16-18 2.08, 18-20 2.02
+PASS local exponents at L=16,18,20 in [1.8, 2.3]
+fit r = c + a/L^2 + b/L^3 on L>=14 (c free): c = 1.618383, a = 0.134, b = 4.487, max residual 5.3e-06
+fit r = phi + a/L^2 + b/L^3 on L>=14 (phi fixed): a = 0.420, b = 1.420, residuals +1.0e-05 -2.2e-05 -1.6e-06 +1.6e-05, max 2.2e-05
+PASS fit r = phi + a/L^2 + b/L^3 on L>=14: max residual < 5e-5
+
+ALL PASS

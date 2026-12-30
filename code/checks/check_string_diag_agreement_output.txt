@@ -1,0 +1,9 @@
+L=16: sd2/so2  W+ = 3.3098 (sd2=5.684e-03, so2=1.717e-03)   W- = 1.8627 (sd2=2.395e-03, so2=1.286e-03)
+   script 8 bins, quartile window: max|W- - W+| = 3.02e-02, max as % of binned-curve range = 65.217%, nbins used 8, signs of diff: -+++---+
+   50 bins, central 80% (b8_t3 convention, min count 5): max|W- - W+| = 1.04e-01, max as % of binned-curve range = 49.592%, nbins used 27, signs of diff: ++-+++++++-++-++-------++--
+L=22: sd2/so2  W+ = 2.0864 (sd2=4.114e-04, so2=1.972e-04)   W- = 2.0619 (sd2=2.164e-04, so2=1.050e-04)
+   script 8 bins, quartile window: max|W- - W+| = 4.81e-03, max as % of binned-curve range = 22.846%, nbins used 8, signs of diff: --+-+--+
+   50 bins, central 80% (b8_t3 convention, min count 5): max|W- - W+| = 1.28e-02, max as % of binned-curve range = 22.143%, nbins used 50, signs of diff: ++-++--++++----+---++---+++----+--+++-+--+++-+----
+L=24: sd2/so2  W+ = 1.9813 (sd2=1.597e-04, so2=8.059e-05)   W- = 1.9603 (sd2=8.278e-05, so2=4.223e-05)
+   script 8 bins, quartile window: max|W- - W+| = 1.49e-03, max as % of binned-curve range = 7.734%, nbins used 8, signs of diff: +---+++-
+   50 bins, central 80% (b8_t3 convention, min count 5): max|W- - W+| = 3.93e-03, max as % of binned-curve range = 7.288%, nbins used 50, signs of diff: -+-+-+++--++++--------++++-+++++-+-+-+++++-++--++-

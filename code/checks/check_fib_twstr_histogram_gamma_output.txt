@@ -1,0 +1,15 @@
+pi/2 = 1.5708
+eth_twstr_figdata_L22: o1  Gamma(histogram) = 1.5711   (histogram norm 1.0000, 355610 entries in hist_n)
+eth_twstr_figdata_L22: n2  Gamma(histogram) = 1.5864   (histogram norm 1.0000, 177367 entries in hist_n)
+eth_twstr_figdata_L24: o1  Gamma(histogram) = 1.5743   (histogram norm 1.0000, 720000 entries in hist_n)
+eth_twstr_figdata_L24: n2  Gamma(histogram) = 1.5779   (histogram norm 1.0000, 360000 entries in hist_n)
+eth_twstr_figdata_L26: o1  Gamma(histogram) = 1.5704   (histogram norm 1.0000, 390000 entries in hist_n)
+eth_twstr_figdata_L26: n2  Gamma(histogram) = 1.5723   (histogram norm 1.0000, 390000 entries in hist_n)
+
+O_1 at L=26: Gamma = 1.5704, rounded 1.570. Letter: 1.570 (agree at the quoted precision)
+
+Cross-sector W_+ <-> W_-, l=6 (Letter: Gamma_{+-} ~ 1.57 at L=28):
+eth_string_figdata_L24_r6: Gamma_+-(histogram) = 1.5752   (histogram norm 1.0000)
+eth_string_figdata_L28_r6: Gamma_+-(histogram) = 1.5702   (histogram norm 1.0000)
+
+Note: the histogram estimate is binned (50 bins to ~4.8 rms). The value from the raw pairs at L=26 was 1.5725 (not recomputable from the tree), 0.002 above the histogram value.

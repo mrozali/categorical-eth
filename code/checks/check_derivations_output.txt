@@ -1,0 +1,13 @@
+1. I_k = {2: sqrt(-2 + 2*sqrt(5))/2, 1: 0, 0: 1}
+   conj(R1)^2 == exp(2 pi i/5): True   -R_tau == conj(R1)^2: True
+   X = 1.51639018796274 + 6.7762635780344e-21*I  closed form = 1.51639018796274  equal: True
+2. q=0.0: Gamma formula 1.57080  Monte Carlo 1.57173
+2. q=0.25: Gamma formula 1.45149  Monte Carlo 1.45154
+2. q=0.5: Gamma formula 1.33876  Monte Carlo 1.33850
+2. q=1.0: Gamma formula 1.27324  Monte Carlo 1.27356
+   limits pi/2=1.57080 4/pi=1.27324
+3. c^2 closed form = 0.05055920798671033
+4. exp((S_e2-S_e1)/2) -> sqrt(2)   exp((S_sgn-S_e1)/2) -> 1
+   isotopy (d_a/d_b)^(1/2) ratios, target (t,+) d=3: (e,2)/(e,1) = sqrt(2)  (e,sgn)/(e,1) = 1
+5. (phi^-1/2)^2 = phi^-1: True
+6. periodic dims == F_{L-1}+F_{L+1}: True

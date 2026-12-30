@@ -1,0 +1,39 @@
+=== A. stored arrays (sample A, O = zz, central 50% window)
+  L      D     Nw  plateau O_x (summary)  O_x from partner_Ox2  neutral mean Onn^2  diff (Ox-neutral)  rel diff   C0(Ox)  plateau/C0
+ 12    102     51       8.2826750953e-03      8.2826750953e-03    8.2826750953e-03           0.00e+00   0.0e+00   0.1710   4.844e-02
+      variant: neutral plateau from zz_diag_central^2 = 8.2826750953e-03 (diff to Ox 0.00e+00); Ox_partner array == Onn: max|diff| = 0.00e+00
+      stored C_Ox(t) mean over t in (1044,3162) = 7.7060e-03  (plateau 8.2827e-03, ratio 0.930)
+ 14    325    162       4.5596104128e-03      4.5596104128e-03    4.5596104128e-03           0.00e+00   0.0e+00   0.1353   3.370e-02
+      variant: neutral plateau from zz_diag_central^2 = 4.5596104128e-03 (diff to Ox 0.00e+00); Ox_partner array == Onn: max|diff| = 0.00e+00
+      stored C_Ox(t) mean over t in (1044,3162) = 4.4482e-03  (plateau 4.5596e-03, ratio 0.976)
+ 16   1088    544       3.1298206123e-03      3.1298206123e-03    3.1298206123e-03          -4.34e-19  -1.4e-16   0.1162   2.693e-02
+      variant: neutral plateau from zz_diag_central^2 = 3.1298206123e-03 (diff to Ox 0.00e+00); Ox_partner array == Onn: max|diff| = 0.00e+00
+      stored C_Ox(t) mean over t in (1044,3162) = 3.1607e-03  (plateau 3.1298e-03, ratio 1.010)
+ 18   3771   1886       2.2913320850e-03      2.2913320850e-03    2.2913320850e-03           0.00e+00   0.0e+00   0.1010   2.268e-02
+      variant: neutral plateau from zz_diag_central^2 = 2.2913320850e-03 (diff to Ox 0.00e+00); Ox_partner array == Onn: max|diff| = 0.00e+00
+      stored C_Ox(t) mean over t in (1044,3162) = 2.2694e-03  (plateau 2.2913e-03, ratio 0.990)
+ 20  13364   6682       2.0256064533e-03      2.0256064533e-03    2.0256064533e-03          -4.34e-19  -2.1e-16   0.0897   2.258e-02
+      variant: neutral plateau from zz_diag_central^2 = 2.0256064533e-03 (diff to Ox 0.00e+00); Ox_partner array == Onn: max|diff| = 0.00e+00
+      stored C_Ox(t) mean over t in (1044,3162) = 2.0151e-03  (plateau 2.0256e-03, ratio 0.995)
+ 22  48175  24088       1.8066895664e-03      1.8066895664e-03    1.8066895664e-03           0.00e+00   0.0e+00   0.0809   2.233e-02
+      variant: neutral plateau from zz_diag_central^2 = 1.8066895664e-03 (diff to Ox 0.00e+00); Ox_partner array == Onn: max|diff| = 0.00e+00
+      stored C_Ox(t) mean over t in (1044,3162) = 1.8059e-03  (plateau 1.8067e-03, ratio 1.000)
+
+=== B. dense recomputation with full-space operators (independent of stored arrays and of W = c U)
+  L      D  plateau neutral      plateau O_x       diff  stored O_x plateau  C0 neutral      C0 O_x  max||Mn|-|Mx|| E pair dev
+ 12    102 8.2826750953e-03 8.2826750953e-03   -1.6e-17    8.2826750953e-03     0.17098     0.17098         2.1e-14    1.8e-14
+ 14    325 4.5596104128e-03 4.5596104128e-03    4.3e-18    4.5596104128e-03     0.13532     0.13532         8.5e-13    1.4e-14
+ 16   1088 3.1298206123e-03 3.1298206123e-03   -3.0e-18    3.1298206123e-03     0.11624     0.11624         1.1e-13    1.6e-14
+
+=== C. Z_1 plateau (sample A, window-averaged <-,n|Z_1|+,n>^2) times block dimension D
+L=12 D=   102 plateau_Z1=6.41991e-03 (from Z1_partner^2: 6.41991e-03)  plateau*D = 0.6548   plateau*2^(L-2) = 6.5740   D/2^(L-2) = 0.0996
+L=14 D=   325 plateau_Z1=2.41079e-03 (from Z1_partner^2: 2.41079e-03)  plateau*D = 0.7835   plateau*2^(L-2) = 9.8746   D/2^(L-2) = 0.0793
+L=16 D=  1088 plateau_Z1=6.95936e-04 (from Z1_partner^2: 6.95936e-04)  plateau*D = 0.7572   plateau*2^(L-2) = 11.4022   D/2^(L-2) = 0.0664
+L=18 D=  3771 plateau_Z1=1.95181e-04 (from Z1_partner^2: 1.95181e-04)  plateau*D = 0.7360   plateau*2^(L-2) = 12.7914   D/2^(L-2) = 0.0575
+L=20 D= 13364 plateau_Z1=4.88394e-05 (from Z1_partner^2: 4.88394e-05)  plateau*D = 0.6527   plateau*2^(L-2) = 12.8030   D/2^(L-2) = 0.0510
+L=22 D= 48175 plateau_Z1=1.24710e-05 (from Z1_partner^2: 1.24710e-05)  plateau*D = 0.6008   plateau*2^(L-2) = 13.0768   D/2^(L-2) = 0.0459
+slope d ln(plateau_Z1)/d ln D, L>=12: -1.024   (1/D would be -1)
+slope d ln(plateau_Z1)/d ln D, L>=14: -1.054   (1/D would be -1)
+slope against ln 2^(L-2), L>=12: -0.911
+
+total run time 4.1 s

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata from this file."
+title: "Categorical eigenstate thermalization"
+type: software
+authors:
+  - family-names: "Jensen"
+    given-names: "Kristan"
+  - family-names: "Pal"
+    given-names: "Sridip"
+  - family-names: "Rozali"
+    given-names: "Moshe"
+version: "1.0.0"
+doi: 10.5281/zenodo.25774284
+license: CC-BY-4.0
+repository-code: "https://github.com/mrozali/categorical-eth"
+abstract: "We formulate the eigenstate thermalization hypothesis (ETH) for 1+1-dimensional systems with a categorical symmetry. Matrix elements must be resolved by representations of the tube algebra, or equivalently by objects of the Drinfeld center, since resolving them by conserved charges alone can lead to apparent violations of the ETH. We present a categorical Wigner-Eckart theorem that splits matrix elements into Clebsch-Gordan coefficients and reduced matrix elements, which we propose obey the ETH. We test this in chains with non-abelian, anomalous, and non-invertible symmetry, and give evidence that the smooth part of the reduced matrix elements of local operators is nearly the same in every symmetry sector."
+keywords:
+  - "eigenstate thermalization hypothesis"
+  - "non-invertible symmetry"
+  - "fusion category"
+  - "tube algebra"
+  - "Fibonacci anyon chain"
+  - "exact diagonalization"
+preferred-citation:
+  type: report
+  title: "Categorical eigenstate thermalization"
+  authors:
+    - family-names: "Jensen"
+      given-names: "Kristan"
+    - family-names: "Pal"
+      given-names: "Sridip"
+    - family-names: "Rozali"
+      given-names: "Moshe"
+  year: 2026
+  notes: "Version 1.0.0 of the repository mrozali/categorical-eth."

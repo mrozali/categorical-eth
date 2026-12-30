@@ -1,0 +1,11 @@
+
+--- periodic chain, L = 8
+max |[H, eta_odd]| = 0.0e+00,  |[H, eta_even]| = 0.0e+00,  |[H, eta_CZ]| = 0.0e+00
+generators commute: |[eta_odd, eta_CZ]| = 0.0e+00
+
+--- eta_even-twisted chain
+max |[H_tw, eta_odd]| = 0.0e+00,  |[H_tw, eta_even]| = 0.0e+00,  |[H_tw, eta_CZ Z_1]| = 0.0e+00
+anticommutator |{eta_odd, eta_CZ Z_1}| = 0.0e+00
+256 levels: max splitting within the doublets 1.1e-13
+twisted chain: 80 distinct levels, 0 of odd multiplicity (multiplicities {2: 32, 4: 48})
+periodic chain: 109 distinct levels, 26 of odd multiplicity

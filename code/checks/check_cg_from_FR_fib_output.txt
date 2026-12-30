@@ -1,0 +1,9 @@
+W_+ -> W_-  C = 1.000000000000+0.000000000000i  |C| = 1.000000000000  arg/pi = +0.000000   paper: C = 1.000000000000+0.000000000000i   deviation 0.0e+00
+W_2 -> W_3  C = -0.636009824757+0.462088185915i  |C| = 0.786151377757  arg/pi = +0.800000   paper: C = -0.636009824757+0.462088185915i   deviation 0.0e+00
+   sum before the isotopy factor -0.500000000000+0.363271264003i, phi^-2 e^(-4 pi i/5) + phi^-1 e^(3 pi i/5) = -0.500000000000+0.363271264003i, e^(4 pi i/5)/phi = -0.500000000000+0.363271264003i
+W_- -> W_-  C = -0.309016994375-0.951056516295i  |C| = 1.000000000000  arg/pi = -0.600000   paper: |C| = 1.000000000000   deviation 1.1e-16
+W_- -> W_+  C = -0.809016994375+0.587785252292i  |C| = 1.000000000000  arg/pi = +0.800000   paper: |C| = 1.000000000000   deviation 1.1e-16
+largest deviation from the values of the note: 1.1e-16
+RESULT: PASS
+Letter (S47), W+ to W-: C = 1.000000000000; W- to W+: arg(C)/pi = -0.800000
+Table S3: 125 entries including 75 zeros, maximum absolute error 4.4e-16

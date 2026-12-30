@@ -1,0 +1,150 @@
+L = 8, staggered couplings (odd, even): h (1.0, 0.9) J (1.0, 1.15) K (0.5, 0.4)
+1. D4 chain: max |[H,a]|, |[H,z]|, |[H,c]| = 0.0 0.0 0.0
+   a^2, c^2, z^2 = 1: 0.0 0.0 0.0 | c a c^-1 = a z: 0.0 | (ac)^2 = z: 0.0
+   type-III level degeneracies by twist (t_odd,t_even,t_CZ): {(0, 0, 0): [1, 2, 5], (0, 0, 1): [2, 4], (0, 1, 0): [2, 4], (0, 1, 1): [2, 4], (1, 0, 0): [2, 4], (1, 0, 1): [2, 4], (1, 1, 0): [2, 4], (1, 1, 1): [4]}
+2. type-III twist (t_odd,t_even,t_CZ)  <->  D4 twists {k, kz}, k = a^t_even c^t_CZ, at z = (-1)^t_odd
+   (0, 0, 0) <-> {1, z}, z = +1 : True
+   (0, 0, 1) <-> {c, cz}, z = +1 : True
+   (0, 1, 0) <-> {a, az}, z = +1 : True
+   (0, 1, 1) <-> {ac, acz}, z = +1 : True
+   (1, 0, 0) <-> {1, z}, z = -1 : True
+   (1, 0, 1) <-> {c, cz}, z = -1 : True
+   (1, 1, 0) <-> {a, az}, z = -1 : True
+   (1, 1, 1) <-> {ac, acz}, z = -1 : True
+3. D4 dictionary (on-site twists): twist a^t_even z^{(1-eta_odd)/2}, z = (-1)^t_odd, a = eta_even : True
+     III (t_odd,t_even | eta_odd,eta_even) = (0,0 | +1,+1) -> D4 (twist, z, a) [('1', 1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,0 | +1,-1) -> D4 (twist, z, a) [('1', 1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,0 | -1,+1) -> D4 (twist, z, a) [('z', 1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,0 | -1,-1) -> D4 (twist, z, a) [('z', 1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,1 | +1,+1) -> D4 (twist, z, a) [('a', 1, 1), ('az', 1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,1 | +1,-1) -> D4 (twist, z, a) [('a', 1, -1), ('az', 1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,1 | -1,+1) -> D4 (twist, z, a) [('a', 1, 1), ('az', 1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,1 | -1,-1) -> D4 (twist, z, a) [('a', 1, -1), ('az', 1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,0 | +1,+1) -> D4 (twist, z, a) [('1', -1, 1), ('1', -1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,0 | +1,-1) -> D4 (twist, z, a) [('1', -1, 1), ('1', -1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,0 | -1,+1) -> D4 (twist, z, a) [('z', -1, 1), ('z', -1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,0 | -1,-1) -> D4 (twist, z, a) [('z', -1, 1), ('z', -1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,1 | +1,+1) -> D4 (twist, z, a) [('a', -1, 1), ('az', -1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,1 | +1,-1) -> D4 (twist, z, a) [('a', -1, -1), ('az', -1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,1 | -1,+1) -> D4 (twist, z, a) [('a', -1, -1), ('az', -1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,1 | -1,-1) -> D4 (twist, z, a) [('a', -1, 1), ('az', -1, -1)]
+4. KT dictionary: charges unchanged, t_odd -> t_odd + (1-eta_even)/2, t_even -> t_even + (1-eta_odd)/2 : True
+     III (0,0 | +1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, 1, 1)]
+     III (0,0 | +1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(1, 0, 1, -1)]
+     III (0,0 | -1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 1, -1, 1)]
+     III (0,0 | -1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(1, 1, -1, -1)]
+     III (0,1 | +1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, -1, 1), (0, 1, 1, 1)]
+     III (0,1 | +1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(1, 0, -1, -1), (1, 1, 1, -1)]
+     III (0,1 | -1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, -1, 1), (0, 1, 1, 1)]
+     III (0,1 | -1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(1, 0, -1, -1), (1, 1, 1, -1)]
+     III (1,0 | +1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, 1, -1), (1, 0, 1, 1)]
+     III (1,0 | +1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, 1, -1), (1, 0, 1, 1)]
+     III (1,0 | -1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 1, -1, -1), (1, 1, -1, 1)]
+     III (1,0 | -1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 1, -1, -1), (1, 1, -1, 1)]
+     III (1,1 | +1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, -1, -1), (1, 1, 1, 1)]
+     III (1,1 | +1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 1, 1, -1), (1, 0, -1, 1)]
+     III (1,1 | -1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 1, 1, -1), (1, 0, -1, 1)]
+     III (1,1 | -1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, -1, -1), (1, 1, 1, 1)]
+5. D4 chain: sectors (class of the twist, irrep of the centralizer)
+   [1] x A1           dim    36, degeneracies [1, 2]
+   [1] x A2           dim    28, degeneracies [1, 2]
+   [1] x B1           dim    28, degeneracies [1, 2]
+   [1] x B2           dim    36, degeneracies [1, 2, 3]
+   [1] x E            dim   128, degeneracies [2, 4]
+   [z] x A1           dim    36, degeneracies [1, 2]
+   [z] x A2           dim    28, degeneracies [1, 2]
+   [z] x B1           dim    28, degeneracies [1, 2]
+   [z] x B2           dim    36, degeneracies [1, 2]
+   [z] x E            dim   128, degeneracies [4]
+   [a] x z=+1,a=+1    dim    64, degeneracies [1, 2], isospectral in the az-twisted chain with ['z=+1,a=+1']
+   [a] x z=+1,a=-1    dim    64, degeneracies [2], isospectral in the az-twisted chain with ['z=+1,a=-1']
+   [a] x z=-1,a=+1    dim    64, degeneracies [1, 2], isospectral in the az-twisted chain with ['z=-1,a=-1']
+   [a] x z=-1,a=-1    dim    64, degeneracies [2], isospectral in the az-twisted chain with ['z=-1,a=+1']
+   [c] x z=+1,c=+1    dim    72, degeneracies [1, 2], isospectral in the cz-twisted chain with ['z=+1,c=+1']
+   [c] x z=+1,c=-1    dim    56, degeneracies [2], isospectral in the cz-twisted chain with ['z=+1,c=-1']
+   [c] x z=-1,c=+1    dim    64, degeneracies [1, 2], isospectral in the cz-twisted chain with ['z=-1,c=-1']
+   [c] x z=-1,c=-1    dim    64, degeneracies [2], isospectral in the cz-twisted chain with ['z=-1,c=+1']
+   [ac] x ac=-1        dim    64, degeneracies [2], isospectral in the acz-twisted chain with ['ac=-1']
+   [ac] x ac=-i        dim    64, degeneracies [1], isospectral in the acz-twisted chain with ['ac=i', 'ac=-i']
+   [ac] x ac=1         dim    64, degeneracies [1, 2], isospectral in the acz-twisted chain with ['ac=1']
+   [ac] x ac=i         dim    64, degeneracies [1], isospectral in the acz-twisted chain with ['ac=i', 'ac=-i']
+   22 sectors, total dimension 2048 = 8 x 4^(L/2) = 2048
+6. max |U(c) H_a U(c)^-1 - H_az| = 0.0
+7. max |V H_S V - H_Rep| (V the cluster entangler) = 0.0
+8. D = T D_e D_o on the KT dual: max |[D, H_Rep]| = 6.662621145410746e-16 | |D^2 - (1 + eta_e + eta_o + eta_e eta_o)| = 6.611934599881868e-16
+   |D X_j - Z_{j-1} Z_{j+1} D| (j = 1, 2) = 1.1127349116528065e-18 1.1127349116528065e-18 | |eta_e D - D| = 0.0
+L = 10, staggered couplings (odd, even): h (1.0, 0.9) J (1.0, 1.15) K (0.5, 0.4)
+1. D4 chain: max |[H,a]|, |[H,z]|, |[H,c]| = 0.0 0.0 0.0
+   a^2, c^2, z^2 = 1: 0.0 0.0 0.0 | c a c^-1 = a z: 0.0 | (ac)^2 = z: 0.0
+   type-III level degeneracies by twist (t_odd,t_even,t_CZ): {(0, 0, 0): [1, 2], (0, 0, 1): [2, 4], (0, 1, 0): [2, 4], (0, 1, 1): [2, 4], (1, 0, 0): [2, 4], (1, 0, 1): [2, 4], (1, 1, 0): [2, 4], (1, 1, 1): [4]}
+2. type-III twist (t_odd,t_even,t_CZ)  <->  D4 twists {k, kz}, k = a^t_even c^t_CZ, at z = (-1)^t_odd
+   (0, 0, 0) <-> {1, z}, z = +1 : True
+   (0, 0, 1) <-> {c, cz}, z = +1 : True
+   (0, 1, 0) <-> {a, az}, z = +1 : True
+   (0, 1, 1) <-> {ac, acz}, z = +1 : True
+   (1, 0, 0) <-> {1, z}, z = -1 : True
+   (1, 0, 1) <-> {c, cz}, z = -1 : True
+   (1, 1, 0) <-> {a, az}, z = -1 : True
+   (1, 1, 1) <-> {ac, acz}, z = -1 : True
+3. D4 dictionary (on-site twists): twist a^t_even z^{(1-eta_odd)/2}, z = (-1)^t_odd, a = eta_even : True
+     III (t_odd,t_even | eta_odd,eta_even) = (0,0 | +1,+1) -> D4 (twist, z, a) [('1', 1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,0 | +1,-1) -> D4 (twist, z, a) [('1', 1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,0 | -1,+1) -> D4 (twist, z, a) [('z', 1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,0 | -1,-1) -> D4 (twist, z, a) [('z', 1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,1 | +1,+1) -> D4 (twist, z, a) [('a', 1, 1), ('az', 1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,1 | +1,-1) -> D4 (twist, z, a) [('a', 1, -1), ('az', 1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,1 | -1,+1) -> D4 (twist, z, a) [('a', 1, 1), ('az', 1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (0,1 | -1,-1) -> D4 (twist, z, a) [('a', 1, -1), ('az', 1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,0 | +1,+1) -> D4 (twist, z, a) [('1', -1, 1), ('1', -1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,0 | +1,-1) -> D4 (twist, z, a) [('1', -1, 1), ('1', -1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,0 | -1,+1) -> D4 (twist, z, a) [('z', -1, 1), ('z', -1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,0 | -1,-1) -> D4 (twist, z, a) [('z', -1, 1), ('z', -1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,1 | +1,+1) -> D4 (twist, z, a) [('a', -1, 1), ('az', -1, -1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,1 | +1,-1) -> D4 (twist, z, a) [('a', -1, -1), ('az', -1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,1 | -1,+1) -> D4 (twist, z, a) [('a', -1, -1), ('az', -1, 1)]
+     III (t_odd,t_even | eta_odd,eta_even) = (1,1 | -1,-1) -> D4 (twist, z, a) [('a', -1, 1), ('az', -1, -1)]
+4. KT dictionary: charges unchanged, t_odd -> t_odd + (1-eta_even)/2, t_even -> t_even + (1-eta_odd)/2 : True
+     III (0,0 | +1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, 1, 1)]
+     III (0,0 | +1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(1, 0, 1, -1)]
+     III (0,0 | -1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 1, -1, 1)]
+     III (0,0 | -1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(1, 1, -1, -1)]
+     III (0,1 | +1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, -1, 1), (0, 1, 1, 1)]
+     III (0,1 | +1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(1, 0, -1, -1), (1, 1, 1, -1)]
+     III (0,1 | -1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, -1, 1), (0, 1, 1, 1)]
+     III (0,1 | -1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(1, 0, -1, -1), (1, 1, 1, -1)]
+     III (1,0 | +1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, 1, -1), (1, 0, 1, 1)]
+     III (1,0 | +1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, 1, -1), (1, 0, 1, 1)]
+     III (1,0 | -1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 1, -1, -1), (1, 1, -1, 1)]
+     III (1,0 | -1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 1, -1, -1), (1, 1, -1, 1)]
+     III (1,1 | +1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, -1, -1), (1, 1, 1, 1)]
+     III (1,1 | +1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 1, 1, -1), (1, 0, -1, 1)]
+     III (1,1 | -1,+1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 1, 1, -1), (1, 0, -1, 1)]
+     III (1,1 | -1,-1) -> Rep (t_odd,t_even,eta_odd,eta_even) [(0, 0, -1, -1), (1, 1, 1, 1)]
+5. D4 chain: sectors (class of the twist, irrep of the centralizer)
+   [1] x A1           dim   136, degeneracies [1, 2]
+   [1] x A2           dim   120, degeneracies [1, 2]
+   [1] x B1           dim   120, degeneracies [1, 2]
+   [1] x B2           dim   136, degeneracies [1, 2]
+   [1] x E            dim   512, degeneracies [2, 4]
+   [z] x A1           dim   136, degeneracies [1, 2]
+   [z] x A2           dim   120, degeneracies [1, 2]
+   [z] x B1           dim   120, degeneracies [1, 2]
+   [z] x B2           dim   136, degeneracies [1, 2]
+   [z] x E            dim   512, degeneracies [2, 4]
+   [a] x z=+1,a=+1    dim   256, degeneracies [1, 2], isospectral in the az-twisted chain with ['z=+1,a=+1']
+   [a] x z=+1,a=-1    dim   256, degeneracies [1, 2], isospectral in the az-twisted chain with ['z=+1,a=-1']
+   [a] x z=-1,a=+1    dim   256, degeneracies [1, 2], isospectral in the az-twisted chain with ['z=-1,a=-1']
+   [a] x z=-1,a=-1    dim   256, degeneracies [1, 2], isospectral in the az-twisted chain with ['z=-1,a=+1']
+   [c] x z=+1,c=+1    dim   272, degeneracies [1, 2], isospectral in the cz-twisted chain with ['z=+1,c=+1']
+   [c] x z=+1,c=-1    dim   240, degeneracies [1, 2], isospectral in the cz-twisted chain with ['z=+1,c=-1']
+   [c] x z=-1,c=+1    dim   256, degeneracies [1, 2], isospectral in the cz-twisted chain with ['z=-1,c=-1']
+   [c] x z=-1,c=-1    dim   256, degeneracies [1, 2], isospectral in the cz-twisted chain with ['z=-1,c=+1']
+   [ac] x ac=-1        dim   256, degeneracies [1, 2], isospectral in the acz-twisted chain with ['ac=-1']
+   [ac] x ac=-i        dim   256, degeneracies [1], isospectral in the acz-twisted chain with ['ac=i', 'ac=-i']
+   [ac] x ac=1         dim   256, degeneracies [1, 2], isospectral in the acz-twisted chain with ['ac=1']
+   [ac] x ac=i         dim   256, degeneracies [1], isospectral in the acz-twisted chain with ['ac=i', 'ac=-i']
+   22 sectors, total dimension 8192 = 8 x 4^(L/2) = 8192
+6. max |U(c) H_a U(c)^-1 - H_az| = 0.0
+7. max |V H_S V - H_Rep| (V the cluster entangler) = 0.0
+8. D = T D_e D_o on the KT dual: max |[D, H_Rep]| = 5.551538883044149e-16 | |D^2 - (1 + eta_e + eta_o + eta_e eta_o)| = 6.698196880187562e-16
+   |D X_j - Z_{j-1} Z_{j+1} D| (j = 1, 2) = 1.0161774852602128e-18 0.0 | |eta_e D - D| = 0.0

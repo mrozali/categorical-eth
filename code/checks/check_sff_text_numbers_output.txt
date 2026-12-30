@@ -1,0 +1,43 @@
+bins: 40 on tau in [0, 3], width 0.0750
+PASS bin width 0.075
+
+s3: in-sector curves, largest deviation from GOE, in standard errors, chi^2 per bin
+   e1    0.0412   2.55   1.24
+   esgn  0.0434   2.33   1.22
+   e2    0.0233   2.91   1.02
+   tp    0.0253   2.68   1.28
+   tm    0.0251   2.53   1.29
+   c1    0.0391   3.25   1.26
+   cxi   0.0257   2.48   1.23
+PASS s3: largest deviation 0.043 rounds to 0.04
+PASS s3: chi^2 per bin below 1.5 in every sector
+s3: pairs with unrelated spectra, mean over 0.1 < t/t_H < 0.8, its standard error, paired blocks
+   s3/e1xesgn     +0.0007   0.0026   9
+   s3/e2xc1       -0.0016   0.0021   9
+   s3/tpxtm       +0.0021   0.0017   6
+   s3/c1xcxi      +0.0026   0.0020   7
+PASS s3: |mean| at most 3e-3
+PASS s3: |mean| below 1.5 standard errors
+   related pair s3/e2xe2b      largest level difference 1.8e-12
+   related pair s3/cxixcxi2    largest level difference 1.4e-12
+PASS s3: related pairs agree to 2e-12
+
+fib: in-sector curves, largest deviation from GOE, in standard errors, chi^2 per bin
+   W+    0.0604   2.77   1.45
+   W-    0.0355   2.46   1.12
+   W1    0.0355   2.46   1.12
+   W2    0.0260   2.09   0.84
+   W3    0.0260   2.09   0.84
+PASS fib: largest deviation 0.060 rounds to 0.06
+PASS fib: chi^2 per bin below 1.5 in every sector
+fib: pairs with unrelated spectra, mean over 0.1 < t/t_H < 0.8, its standard error, paired blocks
+   fib/W+xW-      +0.0004   0.0025   12
+   fib/W1xW2      -0.0029   0.0023   12
+PASS fib: |mean| at most 3e-3
+PASS fib: |mean| below 1.5 standard errors
+   related pair fib/W-xW1      largest level difference 1.1e-14
+   related pair fib/W2xW3      largest level difference 6.5e-14
+PASS fib: related pairs agree to 1e-13
+PASS paired blocks of the four S_3 pairs: 9, 9, 6, 7
+
+ALL PASS

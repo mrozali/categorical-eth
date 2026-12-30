@@ -1,0 +1,271 @@
+
+=== L = 6: Mat_2 identity (untwisted W- vs twisted sector 1) ===
+  H sparse loop: 0.0s, raw nnz = 252
+    tw(1, m= 0) <-> untw(k=0): dim 3, max|dE| = 6.7e-16  |eps|: 2.2e-16  |c2|: 2.9e-16  |j|: 1.7e-17
+    tw(1, m= 5) <-> untw(k=<basis-dependent>): dim 2, max|dE| = 8.9e-16  |eps|: 4.4e-16  |c2|: 9.7e-17  |j|: 2.2e-16
+    tw(1, m=10) <-> untw(k=<basis-dependent>): dim 2, max|dE| = 8.9e-16  |eps|: 2.1e-16  |c2|: 5.6e-17  |j|: 1.7e-16
+    tw(1, m=15) <-> untw(k=3): dim 2, max|dE| = 4.4e-16  |eps|: 1.4e-16  |c2|: 5.6e-16  |j|: 1.6e-17
+    tw(1, m=20) <-> untw(k=<basis-dependent>): dim 2, max|dE| = 3.3e-16  |eps|: 2.8e-17  |c2|: 2.8e-17  |j|: 5.6e-17
+    tw(1, m=25) <-> untw(k=<basis-dependent>): dim 2, max|dE| = 1.6e-15  |eps|: 1.1e-16  |c2|: 6.9e-17  |j|: 2.8e-16
+  WORST over blocks: max|dE| = 1.6e-15, |eps|: 4.4e-16, |c2|: 5.6e-16, |j|: 2.8e-16
+--- chiral pair: sector (2, m) vs (3, 5L - m) ---
+    tw(2, m= 2) <-> tw(3, m=28): dim 1, max|dE| = 4.4e-16  |eps|: 5.6e-17  |c2|: 6.9e-18  |j|: 0.0e+00
+    tw(2, m= 7) <-> tw(3, m=23): dim 2, max|dE| = 6.7e-16  |eps|: 1.1e-16  |c2|: 6.9e-17  |j|: 1.4e-16
+    tw(2, m=12) <-> tw(3, m=18): dim 1, max|dE| = 3.3e-16  |eps|: 5.6e-17  |c2|: 1.4e-17  |j|: 2.8e-17
+    tw(2, m=17) <-> tw(3, m=13): dim 2, max|dE| = 8.9e-16  |eps|: 3.9e-16  |c2|: 1.1e-16  |j|: 1.4e-16
+    tw(2, m=22) <-> tw(3, m= 8): dim 1, max|dE| = 6.7e-16  |eps|: 2.2e-16  |c2|: 1.1e-16  |j|: 3.1e-17
+    tw(2, m=27) <-> tw(3, m= 3): dim 1, max|dE| = 8.9e-16  |eps|: 1.1e-16  |c2|: 1.7e-16  |j|: 1.1e-16
+  WORST chiral pair: |eps|: 3.9e-16, |c2|: 1.7e-16, |j|: 1.4e-16
+
+--- L = 6: signed-diagonal parity test (sector (2,m) vs (3,5L-m)), as check_mat2_chiral_pairing.py ---
+  eps: same-sign dev 2.2e-16, opposite-sign dev 1.2e+00
+  c2: same-sign dev 1.9e-16, opposite-sign dev 5.4e-01
+  j: same-sign dev 5.4e-01, opposite-sign dev 5.0e-16
+  [L=6 wall time 0 s]
+
+=== L = 8: Mat_2 identity (untwisted W- vs twisted sector 1) ===
+  H sparse loop: 0.0s, raw nnz = 872
+    tw(1, m= 0) <-> untw(k=0): dim 5, max|dE| = 2.2e-15  |eps|: 8.9e-16  |c2|: 1.1e-15  |j|: 1.3e-17
+    tw(1, m= 5) <-> untw(k=<basis-dependent>): dim 4, max|dE| = 6.7e-16  |eps|: 1.7e-15  |c2|: 1.6e-15  |j|: 2.9e-15
+    tw(1, m=10) <-> untw(k=<basis-dependent>): dim 4, max|dE| = 1.3e-15  |eps|: 6.1e-16  |c2|: 3.3e-16  |j|: 5.7e-16
+    tw(1, m=15) <-> untw(k=<basis-dependent>): dim 4, max|dE| = 6.7e-16  |eps|: 8.9e-16  |c2|: 3.6e-16  |j|: 4.7e-16
+    tw(1, m=20) <-> untw(k=4): dim 5, max|dE| = 1.1e-15  |eps|: 1.1e-15  |c2|: 1.1e-15  |j|: 1.1e-15
+    tw(1, m=25) <-> untw(k=<basis-dependent>): dim 4, max|dE| = 1.1e-15  |eps|: 1.1e-15  |c2|: 1.1e-15  |j|: 1.3e-15
+    tw(1, m=30) <-> untw(k=<basis-dependent>): dim 4, max|dE| = 3.6e-15  |eps|: 7.8e-16  |c2|: 1.6e-15  |j|: 2.1e-15
+    tw(1, m=35) <-> untw(k=<basis-dependent>): dim 4, max|dE| = 8.9e-16  |eps|: 2.4e-15  |c2|: 2.5e-15  |j|: 1.9e-15
+  WORST over blocks: max|dE| = 3.6e-15, |eps|: 2.4e-15, |c2|: 2.5e-15, |j|: 2.9e-15
+--- chiral pair: sector (2, m) vs (3, 5L - m) ---
+    tw(2, m= 2) <-> tw(3, m=38): dim 2, max|dE| = 4.4e-16  |eps|: 2.2e-16  |c2|: 8.3e-17  |j|: 2.8e-17
+    tw(2, m= 7) <-> tw(3, m=33): dim 3, max|dE| = 1.3e-15  |eps|: 6.7e-16  |c2|: 2.8e-16  |j|: 2.0e-16
+    tw(2, m=12) <-> tw(3, m=28): dim 3, max|dE| = 4.4e-16  |eps|: 5.0e-16  |c2|: 3.1e-16  |j|: 2.8e-16
+    tw(2, m=17) <-> tw(3, m=23): dim 3, max|dE| = 1.3e-15  |eps|: 2.2e-16  |c2|: 1.2e-16  |j|: 6.9e-17
+    tw(2, m=22) <-> tw(3, m=18): dim 2, max|dE| = 1.3e-15  |eps|: 6.7e-16  |c2|: 6.1e-16  |j|: 2.0e-16
+    tw(2, m=27) <-> tw(3, m=13): dim 3, max|dE| = 1.6e-15  |eps|: 1.3e-15  |c2|: 1.2e-15  |j|: 2.8e-15
+    tw(2, m=32) <-> tw(3, m= 8): dim 2, max|dE| = 1.6e-15  |eps|: 7.2e-16  |c2|: 6.1e-16  |j|: 3.1e-16
+    tw(2, m=37) <-> tw(3, m= 3): dim 3, max|dE| = 1.1e-15  |eps|: 1.0e-15  |c2|: 6.2e-16  |j|: 5.3e-16
+  WORST chiral pair: |eps|: 1.3e-15, |c2|: 1.2e-15, |j|: 2.8e-15
+
+--- L = 8: signed-diagonal parity test (sector (2,m) vs (3,5L-m)), as check_mat2_chiral_pairing.py ---
+  eps: same-sign dev 8.9e-16, opposite-sign dev 1.2e+00
+  c2: same-sign dev 7.8e-16, opposite-sign dev 7.0e-01
+  j: same-sign dev 3.7e-01, opposite-sign dev 1.0e-15
+  [L=8 wall time 0 s]
+
+=== L = 10: Mat_2 identity (untwisted W- vs twisted sector 1) ===
+  H sparse loop: 0.0s, raw nnz = 2850
+    tw(1, m= 0) <-> untw(k=0): dim 10, max|dE| = 2.2e-15  |eps|: 4.2e-15  |c2|: 5.5e-15  |j|: 4.4e-15
+    tw(1, m= 5) <-> untw(k=<basis-dependent>): dim 8, max|dE| = 2.2e-15  |eps|: 7.5e-15  |c2|: 6.9e-15  |j|: 8.9e-15
+    tw(1, m=10) <-> untw(k=<basis-dependent>): dim 9, max|dE| = 1.8e-15  |eps|: 2.6e-15  |c2|: 2.2e-15  |j|: 1.9e-15
+    tw(1, m=15) <-> untw(k=<basis-dependent>): dim 9, max|dE| = 2.2e-15  |eps|: 1.4e-15  |c2|: 2.1e-15  |j|: 2.2e-15
+    tw(1, m=20) <-> untw(k=<basis-dependent>): dim 9, max|dE| = 1.8e-15  |eps|: 2.2e-15  |c2|: 1.9e-15  |j|: 3.2e-15
+    tw(1, m=25) <-> untw(k=5): dim 9, max|dE| = 5.8e-15  |eps|: 4.4e-15  |c2|: 5.7e-15  |j|: 3.9e-15
+    tw(1, m=30) <-> untw(k=<basis-dependent>): dim 9, max|dE| = 2.7e-15  |eps|: 1.3e-15  |c2|: 1.1e-15  |j|: 1.2e-15
+    tw(1, m=35) <-> untw(k=<basis-dependent>): dim 9, max|dE| = 2.7e-15  |eps|: 1.2e-15  |c2|: 9.4e-16  |j|: 1.5e-15
+    tw(1, m=40) <-> untw(k=<basis-dependent>): dim 9, max|dE| = 2.2e-15  |eps|: 3.4e-15  |c2|: 2.3e-15  |j|: 2.0e-15
+    tw(1, m=45) <-> untw(k=<basis-dependent>): dim 8, max|dE| = 3.1e-15  |eps|: 3.7e-15  |c2|: 3.9e-15  |j|: 5.8e-15
+  WORST over blocks: max|dE| = 5.8e-15, |eps|: 7.5e-15, |c2|: 6.9e-15, |j|: 8.9e-15
+--- chiral pair: sector (2, m) vs (3, 5L - m) ---
+    tw(2, m= 2) <-> tw(3, m=48): dim 5, max|dE| = 2.2e-15  |eps|: 7.8e-16  |c2|: 7.4e-16  |j|: 3.2e-16
+    tw(2, m= 7) <-> tw(3, m=43): dim 6, max|dE| = 2.2e-15  |eps|: 1.3e-15  |c2|: 9.5e-16  |j|: 1.4e-15
+    tw(2, m=12) <-> tw(3, m=38): dim 5, max|dE| = 2.4e-15  |eps|: 1.6e-15  |c2|: 2.5e-15  |j|: 5.9e-16
+    tw(2, m=17) <-> tw(3, m=33): dim 6, max|dE| = 3.6e-15  |eps|: 1.3e-15  |c2|: 6.9e-16  |j|: 9.6e-16
+    tw(2, m=22) <-> tw(3, m=28): dim 5, max|dE| = 1.8e-15  |eps|: 1.6e-15  |c2|: 1.8e-15  |j|: 1.2e-15
+    tw(2, m=27) <-> tw(3, m=23): dim 6, max|dE| = 3.1e-15  |eps|: 7.3e-15  |c2|: 8.5e-15  |j|: 3.6e-15
+    tw(2, m=32) <-> tw(3, m=18): dim 5, max|dE| = 3.6e-15  |eps|: 4.3e-15  |c2|: 2.5e-15  |j|: 2.1e-15
+    tw(2, m=37) <-> tw(3, m=13): dim 6, max|dE| = 8.9e-16  |eps|: 1.4e-15  |c2|: 1.9e-15  |j|: 2.9e-15
+    tw(2, m=42) <-> tw(3, m= 8): dim 5, max|dE| = 1.8e-15  |eps|: 2.9e-15  |c2|: 2.6e-15  |j|: 1.8e-15
+    tw(2, m=47) <-> tw(3, m= 3): dim 6, max|dE| = 2.0e-15  |eps|: 2.8e-15  |c2|: 3.1e-15  |j|: 2.0e-15
+  WORST chiral pair: |eps|: 7.3e-15, |c2|: 8.5e-15, |j|: 3.6e-15
+
+--- L = 10: signed-diagonal parity test (sector (2,m) vs (3,5L-m)), as check_mat2_chiral_pairing.py ---
+  eps: same-sign dev 3.1e-15, opposite-sign dev 1.1e+00
+  c2: same-sign dev 3.5e-15, opposite-sign dev 6.6e-01
+  j: same-sign dev 4.4e-01, opposite-sign dev 3.2e-15
+  [L=10 wall time 0 s]
+
+=== L = 12: Mat_2 identity (untwisted W- vs twisted sector 1) ===
+  H sparse loop: 0.0s, raw nnz = 8952
+    tw(1, m= 0) <-> untw(k=0): dim 21, max|dE| = 4.4e-15  |eps|: 5.1e-15  |c2|: 6.8e-15  |j|: 5.3e-15
+    tw(1, m= 5) <-> untw(k=<basis-dependent>): dim 19, max|dE| = 3.1e-15  |eps|: 9.7e-15  |c2|: 1.1e-14  |j|: 1.1e-14
+    tw(1, m=10) <-> untw(k=<basis-dependent>): dim 19, max|dE| = 5.8e-15  |eps|: 6.1e-15  |c2|: 5.4e-15  |j|: 4.7e-15
+    tw(1, m=15) <-> untw(k=<basis-dependent>): dim 19, max|dE| = 3.6e-15  |eps|: 9.0e-15  |c2|: 1.0e-14  |j|: 5.8e-15
+    tw(1, m=20) <-> untw(k=<basis-dependent>): dim 20, max|dE| = 5.3e-15  |eps|: 4.4e-15  |c2|: 2.7e-15  |j|: 4.5e-15
+    tw(1, m=25) <-> untw(k=<basis-dependent>): dim 19, max|dE| = 3.1e-15  |eps|: 8.4e-15  |c2|: 1.1e-14  |j|: 9.0e-15
+    tw(1, m=30) <-> untw(k=6): dim 20, max|dE| = 4.4e-15  |eps|: 1.1e-14  |c2|: 2.2e-14  |j|: 1.4e-14
+    tw(1, m=35) <-> untw(k=<basis-dependent>): dim 19, max|dE| = 4.4e-15  |eps|: 1.1e-14  |c2|: 1.1e-14  |j|: 1.0e-14
+    tw(1, m=40) <-> untw(k=<basis-dependent>): dim 20, max|dE| = 4.7e-15  |eps|: 4.2e-15  |c2|: 2.7e-15  |j|: 4.5e-15
+    tw(1, m=45) <-> untw(k=<basis-dependent>): dim 19, max|dE| = 3.6e-15  |eps|: 8.3e-15  |c2|: 6.1e-15  |j|: 7.3e-15
+    tw(1, m=50) <-> untw(k=<basis-dependent>): dim 19, max|dE| = 3.6e-15  |eps|: 5.1e-15  |c2|: 5.3e-15  |j|: 3.9e-15
+    tw(1, m=55) <-> untw(k=<basis-dependent>): dim 19, max|dE| = 5.3e-15  |eps|: 7.0e-15  |c2|: 5.2e-15  |j|: 7.3e-15
+  WORST over blocks: max|dE| = 5.8e-15, |eps|: 1.1e-14, |c2|: 2.2e-14, |j|: 1.4e-14
+--- chiral pair: sector (2, m) vs (3, 5L - m) ---
+    tw(2, m= 2) <-> tw(3, m=58): dim 11, max|dE| = 2.2e-15  |eps|: 1.3e-15  |c2|: 2.2e-15  |j|: 3.2e-15
+    tw(2, m= 7) <-> tw(3, m=53): dim 13, max|dE| = 7.1e-15  |eps|: 6.3e-15  |c2|: 3.7e-15  |j|: 5.1e-15
+    tw(2, m=12) <-> tw(3, m=48): dim 11, max|dE| = 4.4e-15  |eps|: 2.7e-15  |c2|: 3.6e-15  |j|: 5.2e-15
+    tw(2, m=17) <-> tw(3, m=43): dim 13, max|dE| = 5.8e-15  |eps|: 2.0e-14  |c2|: 1.8e-14  |j|: 2.7e-14
+    tw(2, m=22) <-> tw(3, m=38): dim 11, max|dE| = 4.9e-15  |eps|: 2.5e-15  |c2|: 3.1e-15  |j|: 2.5e-15
+    tw(2, m=27) <-> tw(3, m=33): dim 12, max|dE| = 4.9e-15  |eps|: 8.5e-15  |c2|: 1.3e-14  |j|: 1.0e-14
+    tw(2, m=32) <-> tw(3, m=28): dim 12, max|dE| = 7.5e-15  |eps|: 3.1e-15  |c2|: 2.9e-15  |j|: 1.1e-14
+    tw(2, m=37) <-> tw(3, m=23): dim 13, max|dE| = 4.4e-15  |eps|: 7.9e-15  |c2|: 1.1e-14  |j|: 2.1e-14
+    tw(2, m=42) <-> tw(3, m=18): dim 11, max|dE| = 3.6e-15  |eps|: 1.5e-14  |c2|: 1.6e-14  |j|: 9.4e-15
+    tw(2, m=47) <-> tw(3, m=13): dim 13, max|dE| = 2.7e-15  |eps|: 3.1e-15  |c2|: 3.2e-15  |j|: 2.8e-15
+    tw(2, m=52) <-> tw(3, m= 8): dim 12, max|dE| = 5.3e-15  |eps|: 5.8e-15  |c2|: 5.6e-15  |j|: 3.3e-15
+    tw(2, m=57) <-> tw(3, m= 3): dim 12, max|dE| = 4.4e-15  |eps|: 5.0e-15  |c2|: 5.7e-15  |j|: 5.7e-15
+  WORST chiral pair: |eps|: 2.0e-14, |c2|: 1.8e-14, |j|: 2.7e-14
+
+--- L = 12: signed-diagonal parity test (sector (2,m) vs (3,5L-m)), as check_mat2_chiral_pairing.py ---
+  eps: same-sign dev 8.7e-15, opposite-sign dev 1.1e+00
+  c2: same-sign dev 8.6e-15, opposite-sign dev 6.9e-01
+  j: same-sign dev 3.6e-01, opposite-sign dev 8.0e-15
+  [L=12 wall time 0 s]
+
+=== L = 14: Mat_2 identity (untwisted W- vs twisted sector 1) ===
+  H sparse loop: 0.0s, raw nnz = 27342
+    tw(1, m= 0) <-> untw(k=0): dim 45, max|dE| = 5.8e-15  |eps|: 2.7e-14  |c2|: 2.2e-14  |j|: 1.6e-14
+    tw(1, m= 5) <-> untw(k=<basis-dependent>): dim 43, max|dE| = 5.3e-15  |eps|: 4.7e-14  |c2|: 4.4e-14  |j|: 7.0e-14
+    tw(1, m=10) <-> untw(k=<basis-dependent>): dim 44, max|dE| = 3.1e-15  |eps|: 8.8e-15  |c2|: 8.8e-15  |j|: 1.6e-14
+    tw(1, m=15) <-> untw(k=<basis-dependent>): dim 43, max|dE| = 4.4e-15  |eps|: 1.9e-14  |c2|: 1.5e-14  |j|: 4.1e-14
+    tw(1, m=20) <-> untw(k=<basis-dependent>): dim 44, max|dE| = 5.8e-15  |eps|: 3.8e-14  |c2|: 2.6e-14  |j|: 3.1e-14
+    tw(1, m=25) <-> untw(k=<basis-dependent>): dim 43, max|dE| = 3.6e-15  |eps|: 1.4e-14  |c2|: 1.2e-14  |j|: 1.1e-14
+    tw(1, m=30) <-> untw(k=<basis-dependent>): dim 44, max|dE| = 4.4e-15  |eps|: 1.1e-13  |c2|: 8.8e-14  |j|: 6.2e-14
+    tw(1, m=35) <-> untw(k=7): dim 43, max|dE| = 6.2e-15  |eps|: 1.3e-13  |c2|: 1.1e-13  |j|: 1.3e-13
+    tw(1, m=40) <-> untw(k=<basis-dependent>): dim 44, max|dE| = 8.0e-15  |eps|: 2.0e-13  |c2|: 1.6e-13  |j|: 1.2e-13
+    tw(1, m=45) <-> untw(k=<basis-dependent>): dim 43, max|dE| = 3.6e-15  |eps|: 3.0e-14  |c2|: 1.9e-14  |j|: 3.1e-14
+    tw(1, m=50) <-> untw(k=<basis-dependent>): dim 44, max|dE| = 4.4e-15  |eps|: 1.5e-14  |c2|: 1.1e-14  |j|: 1.3e-14
+    tw(1, m=55) <-> untw(k=<basis-dependent>): dim 43, max|dE| = 4.0e-15  |eps|: 6.4e-14  |c2|: 5.2e-14  |j|: 1.3e-13
+    tw(1, m=60) <-> untw(k=<basis-dependent>): dim 44, max|dE| = 5.3e-15  |eps|: 1.4e-14  |c2|: 1.5e-14  |j|: 1.5e-14
+    tw(1, m=65) <-> untw(k=<basis-dependent>): dim 43, max|dE| = 3.6e-15  |eps|: 1.6e-14  |c2|: 1.5e-14  |j|: 2.4e-14
+  WORST over blocks: max|dE| = 8.0e-15, |eps|: 2.0e-13, |c2|: 1.6e-13, |j|: 1.3e-13
+--- chiral pair: sector (2, m) vs (3, 5L - m) ---
+    tw(2, m= 2) <-> tw(3, m=68): dim 26, max|dE| = 3.6e-15  |eps|: 1.6e-14  |c2|: 1.5e-14  |j|: 1.5e-14
+    tw(2, m= 7) <-> tw(3, m=63): dim 27, max|dE| = 4.4e-15  |eps|: 2.0e-14  |c2|: 1.9e-14  |j|: 9.4e-15
+    tw(2, m=12) <-> tw(3, m=58): dim 26, max|dE| = 6.2e-15  |eps|: 1.4e-14  |c2|: 1.4e-14  |j|: 6.7e-15
+    tw(2, m=17) <-> tw(3, m=53): dim 28, max|dE| = 4.9e-15  |eps|: 1.9e-14  |c2|: 2.1e-14  |j|: 1.7e-14
+    tw(2, m=22) <-> tw(3, m=48): dim 26, max|dE| = 5.8e-15  |eps|: 1.2e-14  |c2|: 8.6e-15  |j|: 1.3e-14
+    tw(2, m=27) <-> tw(3, m=43): dim 28, max|dE| = 4.4e-15  |eps|: 3.1e-14  |c2|: 3.3e-14  |j|: 1.4e-14
+    tw(2, m=32) <-> tw(3, m=38): dim 26, max|dE| = 7.5e-15  |eps|: 1.4e-14  |c2|: 1.5e-14  |j|: 1.3e-14
+    tw(2, m=37) <-> tw(3, m=33): dim 28, max|dE| = 4.4e-15  |eps|: 1.9e-14  |c2|: 2.1e-14  |j|: 1.5e-14
+    tw(2, m=42) <-> tw(3, m=28): dim 26, max|dE| = 5.8e-15  |eps|: 1.6e-14  |c2|: 1.4e-14  |j|: 8.9e-15
+    tw(2, m=47) <-> tw(3, m=23): dim 28, max|dE| = 9.3e-15  |eps|: 5.9e-15  |c2|: 5.9e-15  |j|: 8.1e-15
+    tw(2, m=52) <-> tw(3, m=18): dim 26, max|dE| = 4.9e-15  |eps|: 1.6e-14  |c2|: 1.2e-14  |j|: 1.5e-14
+    tw(2, m=57) <-> tw(3, m=13): dim 28, max|dE| = 7.1e-15  |eps|: 8.7e-15  |c2|: 5.5e-15  |j|: 1.5e-14
+    tw(2, m=62) <-> tw(3, m= 8): dim 26, max|dE| = 4.9e-15  |eps|: 6.8e-15  |c2|: 5.4e-15  |j|: 1.2e-14
+    tw(2, m=67) <-> tw(3, m= 3): dim 28, max|dE| = 3.6e-15  |eps|: 7.8e-15  |c2|: 7.6e-15  |j|: 6.1e-15
+  WORST chiral pair: |eps|: 3.1e-14, |c2|: 3.3e-14, |j|: 1.7e-14
+
+--- L = 14: signed-diagonal parity test (sector (2,m) vs (3,5L-m)), as check_mat2_chiral_pairing.py ---
+  eps: same-sign dev 3.2e-14, opposite-sign dev 1.1e+00
+  c2: same-sign dev 3.5e-14, opposite-sign dev 6.5e-01
+  j: same-sign dev 3.6e-01, opposite-sign dev 2.2e-14
+  [L=14 wall time 2 s]
+
+=== L = 16: Mat_2 identity (untwisted W- vs twisted sector 1) ===
+  H sparse loop: 0.0s, raw nnz = 81808
+    tw(1, m= 0) <-> untw(k=0): dim 102, max|dE| = 7.1e-15  |eps|: 1.3e-13  |c2|: 1.7e-13  |j|: 8.1e-14
+    tw(1, m= 5) <-> untw(k=<basis-dependent>): dim 99, max|dE| = 8.9e-15  |eps|: 6.1e-14  |c2|: 5.4e-14  |j|: 5.1e-14
+    tw(1, m=10) <-> untw(k=<basis-dependent>): dim 100, max|dE| = 4.4e-15  |eps|: 6.6e-14  |c2|: 4.5e-14  |j|: 4.9e-14
+    tw(1, m=15) <-> untw(k=<basis-dependent>): dim 99, max|dE| = 5.3e-15  |eps|: 2.2e-13  |c2|: 1.9e-13  |j|: 2.1e-13
+    tw(1, m=20) <-> untw(k=<basis-dependent>): dim 101, max|dE| = 4.9e-15  |eps|: 6.4e-14  |c2|: 4.9e-14  |j|: 7.1e-14
+    tw(1, m=25) <-> untw(k=<basis-dependent>): dim 99, max|dE| = 5.3e-15  |eps|: 2.6e-14  |c2|: 2.8e-14  |j|: 3.5e-14
+    tw(1, m=30) <-> untw(k=<basis-dependent>): dim 100, max|dE| = 4.9e-15  |eps|: 8.9e-14  |c2|: 1.1e-13  |j|: 5.4e-14
+    tw(1, m=35) <-> untw(k=<basis-dependent>): dim 99, max|dE| = 5.8e-15  |eps|: 3.1e-14  |c2|: 2.6e-14  |j|: 3.2e-14
+    tw(1, m=40) <-> untw(k=8): dim 101, max|dE| = 6.7e-15  |eps|: 8.8e-14  |c2|: 1.1e-13  |j|: 8.4e-14
+    tw(1, m=45) <-> untw(k=<basis-dependent>): dim 99, max|dE| = 7.1e-15  |eps|: 8.1e-14  |c2|: 4.8e-14  |j|: 2.7e-14
+    tw(1, m=50) <-> untw(k=<basis-dependent>): dim 100, max|dE| = 6.2e-15  |eps|: 1.2e-13  |c2|: 1.4e-13  |j|: 3.7e-14
+    tw(1, m=55) <-> untw(k=<basis-dependent>): dim 99, max|dE| = 7.1e-15  |eps|: 7.7e-14  |c2|: 6.9e-14  |j|: 7.9e-14
+    tw(1, m=60) <-> untw(k=<basis-dependent>): dim 101, max|dE| = 6.2e-15  |eps|: 4.4e-14  |c2|: 5.3e-14  |j|: 5.2e-14
+    tw(1, m=65) <-> untw(k=<basis-dependent>): dim 99, max|dE| = 6.2e-15  |eps|: 6.4e-14  |c2|: 3.5e-14  |j|: 4.2e-14
+    tw(1, m=70) <-> untw(k=<basis-dependent>): dim 100, max|dE| = 4.4e-15  |eps|: 5.4e-14  |c2|: 5.1e-14  |j|: 3.3e-14
+    tw(1, m=75) <-> untw(k=<basis-dependent>): dim 99, max|dE| = 4.9e-15  |eps|: 6.0e-14  |c2|: 5.5e-14  |j|: 4.5e-14
+  WORST over blocks: max|dE| = 8.9e-15, |eps|: 2.2e-13, |c2|: 1.9e-13, |j|: 2.1e-13
+--- chiral pair: sector (2, m) vs (3, 5L - m) ---
+    tw(2, m= 2) <-> tw(3, m=78): dim 60, max|dE| = 6.2e-15  |eps|: 1.9e-14  |c2|: 2.0e-14  |j|: 2.0e-14
+    tw(2, m= 7) <-> tw(3, m=73): dim 63, max|dE| = 5.3e-15  |eps|: 6.0e-14  |c2|: 4.9e-14  |j|: 2.8e-14
+    tw(2, m=12) <-> tw(3, m=68): dim 61, max|dE| = 6.2e-15  |eps|: 6.0e-14  |c2|: 5.8e-14  |j|: 5.6e-14
+    tw(2, m=17) <-> tw(3, m=63): dim 63, max|dE| = 5.8e-15  |eps|: 6.4e-14  |c2|: 3.4e-14  |j|: 4.5e-14
+    tw(2, m=22) <-> tw(3, m=58): dim 60, max|dE| = 7.1e-15  |eps|: 3.5e-14  |c2|: 2.9e-14  |j|: 2.8e-14
+    tw(2, m=27) <-> tw(3, m=53): dim 63, max|dE| = 8.9e-15  |eps|: 5.7e-14  |c2|: 4.0e-14  |j|: 4.1e-14
+    tw(2, m=32) <-> tw(3, m=48): dim 61, max|dE| = 6.2e-15  |eps|: 2.0e-14  |c2|: 1.7e-14  |j|: 1.3e-14
+    tw(2, m=37) <-> tw(3, m=43): dim 63, max|dE| = 8.9e-15  |eps|: 1.8e-14  |c2|: 2.2e-14  |j|: 2.4e-14
+    tw(2, m=42) <-> tw(3, m=38): dim 60, max|dE| = 4.9e-15  |eps|: 1.5e-13  |c2|: 1.4e-13  |j|: 8.5e-14
+    tw(2, m=47) <-> tw(3, m=33): dim 63, max|dE| = 8.0e-15  |eps|: 7.7e-14  |c2|: 6.4e-14  |j|: 7.5e-14
+    tw(2, m=52) <-> tw(3, m=28): dim 61, max|dE| = 7.5e-15  |eps|: 5.6e-13  |c2|: 7.6e-13  |j|: 1.9e-13
+    tw(2, m=57) <-> tw(3, m=23): dim 63, max|dE| = 5.8e-15  |eps|: 5.1e-14  |c2|: 4.6e-14  |j|: 4.5e-14
+    tw(2, m=62) <-> tw(3, m=18): dim 60, max|dE| = 4.9e-15  |eps|: 4.5e-14  |c2|: 3.1e-14  |j|: 4.0e-14
+    tw(2, m=67) <-> tw(3, m=13): dim 63, max|dE| = 5.3e-15  |eps|: 1.4e-13  |c2|: 1.3e-13  |j|: 8.3e-14
+    tw(2, m=72) <-> tw(3, m= 8): dim 60, max|dE| = 5.3e-15  |eps|: 1.7e-14  |c2|: 1.7e-14  |j|: 2.8e-14
+    tw(2, m=77) <-> tw(3, m= 3): dim 63, max|dE| = 9.3e-15  |eps|: 2.6e-14  |c2|: 2.7e-14  |j|: 2.4e-14
+  WORST chiral pair: |eps|: 5.6e-13, |c2|: 7.6e-13, |j|: 1.9e-13
+
+--- L = 16: signed-diagonal parity test (sector (2,m) vs (3,5L-m)), as check_mat2_chiral_pairing.py ---
+  eps: same-sign dev 2.3e-13, opposite-sign dev 1.1e+00
+  c2: same-sign dev 1.3e-13, opposite-sign dev 6.5e-01
+  j: same-sign dev 2.9e-01, opposite-sign dev 1.7e-13
+  [L=16 wall time 12 s]
+
+=== L = 18: Mat_2 identity (untwisted W- vs twisted sector 1) ===
+  H sparse loop: 0.0s, raw nnz = 240948
+    tw(1, m= 0) <-> untw(k=0): dim 235, max|dE| = 1.4e-14  |eps|: 1.6e-11  |c2|: 2.4e-11  |j|: 1.3e-11
+    tw(1, m= 5) <-> untw(k=<basis-dependent>): dim 231, max|dE| = 8.9e-15  |eps|: 3.8e-13  |c2|: 3.5e-13  |j|: 2.1e-13
+    tw(1, m=10) <-> untw(k=<basis-dependent>): dim 233, max|dE| = 8.9e-15  |eps|: 7.3e-13  |c2|: 4.5e-13  |j|: 7.8e-13
+    tw(1, m=15) <-> untw(k=<basis-dependent>): dim 231, max|dE| = 8.9e-15  |eps|: 1.5e-13  |c2|: 1.6e-13  |j|: 1.3e-13
+    tw(1, m=20) <-> untw(k=<basis-dependent>): dim 233, max|dE| = 6.2e-15  |eps|: 1.6e-13  |c2|: 1.2e-13  |j|: 1.4e-13
+    tw(1, m=25) <-> untw(k=<basis-dependent>): dim 231, max|dE| = 5.3e-15  |eps|: 7.6e-14  |c2|: 8.4e-14  |j|: 7.2e-14
+    tw(1, m=30) <-> untw(k=<basis-dependent>): dim 234, max|dE| = 1.2e-14  |eps|: 3.6e-13  |c2|: 3.2e-13  |j|: 3.8e-13
+    tw(1, m=35) <-> untw(k=<basis-dependent>): dim 231, max|dE| = 6.2e-15  |eps|: 7.8e-14  |c2|: 5.9e-14  |j|: 6.9e-14
+    tw(1, m=40) <-> untw(k=<basis-dependent>): dim 233, max|dE| = 5.3e-15  |eps|: 2.4e-13  |c2|: 2.8e-13  |j|: 2.6e-13
+    tw(1, m=45) <-> untw(k=9): dim 232, max|dE| = 8.9e-15  |eps|: 7.7e-13  |c2|: 6.0e-13  |j|: 5.2e-12
+    tw(1, m=50) <-> untw(k=<basis-dependent>): dim 233, max|dE| = 1.2e-14  |eps|: 2.8e-13  |c2|: 3.2e-13  |j|: 3.0e-13
+    tw(1, m=55) <-> untw(k=<basis-dependent>): dim 231, max|dE| = 8.9e-15  |eps|: 2.2e-13  |c2|: 2.0e-13  |j|: 1.8e-13
+    tw(1, m=60) <-> untw(k=<basis-dependent>): dim 234, max|dE| = 9.8e-15  |eps|: 3.6e-13  |c2|: 3.0e-13  |j|: 2.7e-13
+    tw(1, m=65) <-> untw(k=<basis-dependent>): dim 231, max|dE| = 8.0e-15  |eps|: 1.1e-13  |c2|: 1.2e-13  |j|: 5.2e-14
+    tw(1, m=70) <-> untw(k=<basis-dependent>): dim 233, max|dE| = 8.0e-15  |eps|: 1.3e-13  |c2|: 1.1e-13  |j|: 1.3e-13
+    tw(1, m=75) <-> untw(k=<basis-dependent>): dim 231, max|dE| = 7.1e-15  |eps|: 2.3e-13  |c2|: 2.5e-13  |j|: 3.1e-13
+    tw(1, m=80) <-> untw(k=<basis-dependent>): dim 233, max|dE| = 9.8e-15  |eps|: 3.4e-13  |c2|: 2.1e-13  |j|: 3.5e-13
+    tw(1, m=85) <-> untw(k=<basis-dependent>): dim 231, max|dE| = 8.0e-15  |eps|: 5.8e-13  |c2|: 5.4e-13  |j|: 3.0e-13
+  WORST over blocks: max|dE| = 1.4e-14, |eps|: 1.6e-11, |c2|: 2.4e-11, |j|: 1.3e-11
+--- chiral pair: sector (2, m) vs (3, 5L - m) ---
+    tw(2, m= 2) <-> tw(3, m=88): dim 142, max|dE| = 9.8e-15  |eps|: 1.8e-13  |c2|: 1.1e-13  |j|: 8.0e-14
+    tw(2, m= 7) <-> tw(3, m=83): dim 146, max|dE| = 1.1e-14  |eps|: 1.2e-13  |c2|: 7.0e-14  |j|: 1.3e-13
+    tw(2, m=12) <-> tw(3, m=78): dim 141, max|dE| = 8.9e-15  |eps|: 1.0e-13  |c2|: 8.9e-14  |j|: 6.8e-14
+    tw(2, m=17) <-> tw(3, m=73): dim 146, max|dE| = 8.0e-15  |eps|: 7.7e-14  |c2|: 9.5e-14  |j|: 9.7e-14
+    tw(2, m=22) <-> tw(3, m=68): dim 142, max|dE| = 7.1e-15  |eps|: 8.5e-14  |c2|: 7.6e-14  |j|: 7.5e-14
+    tw(2, m=27) <-> tw(3, m=63): dim 145, max|dE| = 1.1e-14  |eps|: 1.1e-13  |c2|: 9.9e-14  |j|: 7.4e-14
+    tw(2, m=32) <-> tw(3, m=58): dim 142, max|dE| = 9.8e-15  |eps|: 1.0e-13  |c2|: 8.2e-14  |j|: 5.0e-14
+    tw(2, m=37) <-> tw(3, m=53): dim 146, max|dE| = 8.0e-15  |eps|: 1.8e-13  |c2|: 1.8e-13  |j|: 3.3e-13
+    tw(2, m=42) <-> tw(3, m=48): dim 141, max|dE| = 9.8e-15  |eps|: 9.8e-14  |c2|: 8.8e-14  |j|: 9.1e-14
+    tw(2, m=47) <-> tw(3, m=43): dim 146, max|dE| = 7.1e-15  |eps|: 9.5e-14  |c2|: 7.2e-14  |j|: 7.0e-14
+    tw(2, m=52) <-> tw(3, m=38): dim 142, max|dE| = 5.8e-15  |eps|: 2.1e-13  |c2|: 2.7e-13  |j|: 1.2e-13
+    tw(2, m=57) <-> tw(3, m=33): dim 144, max|dE| = 8.0e-15  |eps|: 1.4e-13  |c2|: 1.0e-13  |j|: 9.8e-14
+    tw(2, m=62) <-> tw(3, m=28): dim 142, max|dE| = 1.2e-14  |eps|: 2.0e-13  |c2|: 1.9e-13  |j|: 1.7e-13
+    tw(2, m=67) <-> tw(3, m=23): dim 146, max|dE| = 1.1e-14  |eps|: 1.1e-13  |c2|: 6.0e-14  |j|: 6.2e-14
+    tw(2, m=72) <-> tw(3, m=18): dim 141, max|dE| = 7.1e-15  |eps|: 7.6e-14  |c2|: 7.3e-14  |j|: 7.1e-14
+    tw(2, m=77) <-> tw(3, m=13): dim 146, max|dE| = 1.2e-14  |eps|: 2.4e-13  |c2|: 1.7e-13  |j|: 2.8e-13
+    tw(2, m=82) <-> tw(3, m= 8): dim 142, max|dE| = 1.2e-14  |eps|: 5.9e-14  |c2|: 4.6e-14  |j|: 4.8e-14
+    tw(2, m=87) <-> tw(3, m= 3): dim 144, max|dE| = 1.2e-14  |eps|: 1.2e-13  |c2|: 1.8e-13  |j|: 2.3e-13
+  WORST chiral pair: |eps|: 2.4e-13, |c2|: 2.7e-13, |j|: 3.3e-13
+
+--- L = 18: signed-diagonal parity test (sector (2,m) vs (3,5L-m)), as check_mat2_chiral_pairing.py ---
+  eps: same-sign dev 4.1e-13, opposite-sign dev 1.0e+00
+  c2: same-sign dev 1.6e-13, opposite-sign dev 5.4e-01
+  j: same-sign dev 2.4e-01, opposite-sign dev 1.4e-13
+  [L=18 wall time 90 s]
+
+
+==== TABLE: worst residual per L and per observable ====
+Untwisted W_- vs twisted sector 1 (identity |O_tw| = |O_untw|, max over blocks and matrix elements)
+  L   max|dE|     |eps|      |c2|       |j|   |  chiral pair (2,m)-(3,5L-m):      |eps|      |c2|       |j|   | parity: eps same-sign, c2 same-sign, j opposite-sign
+  6   1.6e-15   4.4e-16   5.6e-16   2.8e-16   |                                  3.9e-16   1.7e-16   1.4e-16   | 2.2e-16  1.9e-16  5.0e-16
+  8   3.6e-15   2.4e-15   2.5e-15   2.9e-15   |                                  1.3e-15   1.2e-15   2.8e-15   | 8.9e-16  7.8e-16  1.0e-15
+ 10   5.8e-15   7.5e-15   6.9e-15   8.9e-15   |                                  7.3e-15   8.5e-15   3.6e-15   | 3.1e-15  3.5e-15  3.2e-15
+ 12   5.8e-15   1.1e-14   2.2e-14   1.4e-14   |                                  2.0e-14   1.8e-14   2.7e-14   | 8.7e-15  8.6e-15  8.0e-15
+ 14   8.0e-15   2.0e-13   1.6e-13   1.3e-13   |                                  3.1e-14   3.3e-14   1.7e-14   | 3.2e-14  3.5e-14  2.2e-14
+ 16   8.9e-15   2.2e-13   1.9e-13   2.1e-13   |                                  5.6e-13   7.6e-13   1.9e-13   | 2.3e-13  1.3e-13  1.7e-13
+ 18   1.4e-14   1.6e-11   2.4e-11   1.3e-11   |                                  2.4e-13   2.7e-13   3.3e-13   | 4.1e-13  1.6e-13  1.4e-13
+
+Comparison with the bounds quoted in the Letter:
+  identity, worst over eps/c2/j and L<=12 : 2.2e-14   (quoted 3e-14)
+  identity, worst over eps/c2/j and L<=18 : 2.4e-11   (quoted 3e-11)
+  chiral pair, worst over eps/c2/j, all L : 7.6e-13   (quoted 1e-12)
+  chiral pair, worst over eps/c2/j, L<=12 : 2.7e-14
+Total wall time 104 s

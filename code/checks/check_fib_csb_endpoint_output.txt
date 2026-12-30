@@ -1,0 +1,29 @@
+1/phi^3 = 0.2360679775   (phi^-3 = sqrt5 - 2)
+
+=== csb_dials_L16.json: L=16 lambda=1.25; entries per ell: [Delta, Sigma_d*sqrt(D_b) (stored fluct.), gate W, gate P]
+  family interval: ell, L-ell, Delta_ell, Delta/(1/phi^3)
+    ell=12  L-ell= 4  Delta=0.033860   ratio 0.14343   stored[1]=0.20409  gates 1.6e-14 6.1e-16
+    ell=13  L-ell= 3  Delta=0.053869   ratio 0.22819   stored[1]=0.21446  gates 1.6e-14 7.8e-16
+    ell=14  L-ell= 2  Delta=0.095921   ratio 0.40633   stored[1]=0.28497  gates 3.2e-14 3.3e-15
+    ell=15  L-ell= 1  Delta=0.235178   ratio 0.99623   stored[1]=0.15342  gates 1.1e-14 1.6e-15
+  family braid: ell, L-ell, Delta_ell, Delta/(1/phi^3)
+    ell=10  L-ell= 6  Delta=0.011694   ratio 0.04954   stored[1]=0.20464  gates 1.7e-14 8.3e-16
+    ell=11  L-ell= 5  Delta=0.014678   ratio 0.06218   stored[1]=0.22334  gates 2.0e-14 1.5e-15
+    ell=12  L-ell= 4  Delta=0.007642   ratio 0.03237   stored[1]=0.21551  gates 2.4e-14 1.4e-15
+    ell=13  L-ell= 3  Delta=0.011473   ratio 0.04860   stored[1]=0.26985  gates 3.1e-14 1.9e-15
+  ENDPOINT interval Delta_(L-1) = 0.235178 vs 1/phi^3 = 0.236068: difference -0.000890, relative -0.3771%
+   Paper text: endpoint = 1/phi^3 to within 1e-3.  Comparison: |difference| = 8.9e-04, within 1e-3: True
+
+=== csb_dials_L18.json: L=18 lambda=1.25; entries per ell: [Delta, Sigma_d*sqrt(D_b) (stored fluct.), gate W, gate P]
+  family interval: ell, L-ell, Delta_ell, Delta/(1/phi^3)
+    ell=14  L-ell= 4  Delta=0.039667   ratio 0.16803   stored[1]=0.21491  gates 3.8e-14 3.3e-15
+    ell=15  L-ell= 3  Delta=0.062468   ratio 0.26462   stored[1]=0.23632  gates 4.1e-14 1.6e-15
+    ell=16  L-ell= 2  Delta=0.094645   ratio 0.40092   stored[1]=0.32299  gates 6.8e-14 5.1e-15
+    ell=17  L-ell= 1  Delta=0.236394   ratio 1.00138   stored[1]=0.17526  gates 3.8e-14 1.2e-14
+  family braid: ell, L-ell, Delta_ell, Delta/(1/phi^3)
+    ell=12  L-ell= 6  Delta=0.006812   ratio 0.02886   stored[1]=0.23048  gates 3.7e-14 1.4e-15
+    ell=13  L-ell= 5  Delta=0.010391   ratio 0.04402   stored[1]=0.23335  gates 4.6e-14 2.0e-15
+    ell=14  L-ell= 4  Delta=0.008387   ratio 0.03553   stored[1]=0.23694  gates 5.3e-14 3.0e-15
+    ell=15  L-ell= 3  Delta=0.008380   ratio 0.03550   stored[1]=0.30330  gates 6.8e-14 3.7e-15
+  ENDPOINT interval Delta_(L-1) = 0.236394 vs 1/phi^3 = 0.236068: difference +0.000326, relative +0.1382%
+   Paper text: endpoint = 1/phi^3 to within 1e-3.  Comparison: |difference| = 3.3e-04, within 1e-3: True

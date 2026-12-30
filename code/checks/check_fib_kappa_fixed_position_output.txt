@@ -1,0 +1,13 @@
+L= 6: dimensions of (W_+, W_-, W_2, W_3) = (5, 13, 8, 8), kappa ratio minus phi: fixed position -1.5195e-01, definite momentum +6.4211e-02
+L= 8: dimensions of (W_+, W_-, W_2, W_3) = (13, 34, 21, 21), kappa ratio minus phi: fixed position -2.3214e-02, definite momentum +2.2951e-02
+L=10: dimensions of (W_+, W_-, W_2, W_3) = (34, 89, 55, 55), kappa ratio minus phi: fixed position -3.4102e-03, definite momentum +8.3472e-03
+L=12: dimensions of (W_+, W_-, W_2, W_3) = (89, 233, 144, 144), kappa ratio minus phi: fixed position -4.9804e-04, definite momentum +4.1177e-03
+L=14: dimensions of (W_+, W_-, W_2, W_3) = (233, 610, 377, 377), kappa ratio minus phi: fixed position -7.2673e-05, definite momentum +2.6595e-03
+L=8 to 10: the deviation falls by 6.807 at fixed position (phi^4 = 6.854), by 2.750 at definite momentum ((L'/L)^2 = 1.562)
+L=10 to 12: the deviation falls by 6.847 at fixed position (phi^4 = 6.854), by 2.027 at definite momentum ((L'/L)^2 = 1.440)
+L=12 to 14: the deviation falls by 6.853 at fixed position (phi^4 = 6.854), by 1.548 at definite momentum ((L'/L)^2 = 1.361)
+PASS fixed position: falls as phi^(-2L), factor within 2% of phi^4 for L >= 10
+PASS fixed position: below 1e-4 at L=14
+PASS definite momentum: falls slowly, by less than 2.1 per step for L >= 10, and is above 1e-3 at L=14
+
+ALL PASS

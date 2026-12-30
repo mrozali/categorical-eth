@@ -1,0 +1,143 @@
+42 entries.  columns: L, family, observable, N, max|z|, sqrt(2 ln N), excess, max_resid
+  L=16  tw    c2   N=    2260  max|z|=2.908  env=3.930  excess=-1.022  max_resid=0.1637
+  L=16  tw    eps  N=    2260  max|z|=2.749  env=3.930  excess=-1.182  max_resid=0.1540
+  L=16  tw    j    N=    2260  max|z|=2.651  env=3.930  excess=-1.279  max_resid=0.1191
+  L=16  untw  c2   N=     495  max|z|=2.690  env=3.523  excess=-0.833  max_resid=0.1100
+  L=16  untw  eps  N=     495  max|z|=2.700  env=3.523  excess=-0.822  max_resid=0.1102
+  L=16  untw  j    N=     495  max|z|=2.513  env=3.523  excess=-1.009  max_resid=0.1154
+  L=18  tw    c2   N=    6618  max|z|=2.897  env=4.195  excess=-1.298  max_resid=0.1150
+  L=18  tw    eps  N=    6618  max|z|=2.953  env=4.195  excess=-1.242  max_resid=0.1069
+  L=18  tw    j    N=    6618  max|z|=2.875  env=4.195  excess=-1.320  max_resid=0.1000
+  L=18  untw  c2   N=    1901  max|z|=2.752  env=3.886  excess=-1.134  max_resid=0.1015
+  L=18  untw  eps  N=    1901  max|z|=2.953  env=3.886  excess=-0.933  max_resid=0.1220
+  L=18  untw  j    N=    1901  max|z|=2.875  env=3.886  excess=-1.011  max_resid=0.1308
+  L=20  tw    c2   N=   18132  max|z|=3.189  env=4.428  excess=-1.240  max_resid=0.0987
+  L=20  tw    eps  N=   18132  max|z|=3.024  env=4.428  excess=-1.405  max_resid=0.1036
+  L=20  tw    j    N=   18132  max|z|=2.970  env=4.428  excess=-1.459  max_resid=0.0820
+  L=20  untw  c2   N=    5259  max|z|=3.189  env=4.139  excess=-0.951  max_resid=0.1118
+  L=20  untw  eps  N=    5259  max|z|=3.024  env=4.139  excess=-1.116  max_resid=0.1088
+  L=20  untw  j    N=    5259  max|z|=2.960  env=4.139  excess=-1.180  max_resid=0.1154
+  L=22  untw  c2   N=   13970  max|z|=4.328  env=4.369  excess=-0.041  max_resid=0.0698
+  L=22  untw  eps  N=   13970  max|z|=4.049  env=4.369  excess=-0.320  max_resid=0.0784
+  L=22  untw  j    N=   13970  max|z|=3.943  env=4.369  excess=-0.426  max_resid=0.0653
+  L=24  tw    c2   N=  125256  max|z|=4.698  env=4.845  excess=-0.148  max_resid=0.0477
+  L=24  tw    eps  N=  125256  max|z|=4.602  env=4.845  excess=-0.243  max_resid=0.0499
+  L=24  tw    j    N=  125256  max|z|=4.454  env=4.845  excess=-0.391  max_resid=0.0429
+  L=24  untw  c2   N=   36839  max|z|=4.483  env=4.586  excess=-0.102  max_resid=0.0477
+  L=24  untw  eps  N=   36839  max|z|=4.602  env=4.586  excess=+0.017  max_resid=0.0498
+  L=24  untw  j    N=   36839  max|z|=4.494  env=4.586  excess=-0.091  max_resid=0.0651
+  L=26  tw    c2   N=  328794  max|z|=6.302  env=5.040  excess=+1.262  max_resid=0.0357
+  L=26  tw    eps  N=  328794  max|z|=5.860  env=5.040  excess=+0.820  max_resid=0.0367
+  L=26  tw    j    N=  328794  max|z|=4.659  env=5.040  excess=-0.381  max_resid=0.0264
+  L=26  untw  c2   N=   97128  max|z|=5.109  env=4.792  excess=+0.316  max_resid=0.0310
+  L=26  untw  eps  N=   97128  max|z|=4.526  env=4.792  excess=-0.266  max_resid=0.0389
+  L=26  untw  j    N=   97128  max|z|=4.453  env=4.792  excess=-0.340  max_resid=0.0283
+  L=28  tw    c2   N=  246355  max|z|=5.490  env=4.983  excess=+0.507  max_resid=0.0213
+  L=28  tw    eps  N=  246355  max|z|=4.455  env=4.983  excess=-0.527  max_resid=0.0198
+  L=28  tw    j    N=  246355  max|z|=4.979  env=4.983  excess=-0.004  max_resid=0.0178
+  L=28  untw  c2   N=  255738  max|z|=5.046  env=4.990  excess=+0.056  max_resid=0.0177
+  L=28  untw  eps  N=  255738  max|z|=4.483  env=4.990  excess=-0.507  max_resid=0.0199
+  L=28  untw  j    N=  255738  max|z|=4.959  env=4.990  excess=-0.031  max_resid=0.0207
+  L=30  untw  c2   N=  672911  max|z|=4.763  env=5.181  excess=-0.418  max_resid=0.0133
+  L=30  untw  eps  N=  672911  max|z|=4.951  env=5.181  excess=-0.230  max_resid=0.0148
+  L=30  untw  j    N=  672911  max|z|=6.163  env=5.181  excess=+0.982  max_resid=0.0144
+
+Entries above the envelope (excess > 0): 7 of 42
+Largest excess overall: +1.262 at L=26 tw c2
+Largest excess over L=24-30 (Letter and note: at most 1.3): +1.262  (26,tw,c2), next: +0.982 (L=30 untw j), +0.820 (L=26 tw eps)
+  family untw, L=24-30: largest excess +0.982 (L=30 j), N=672911
+      eps: +0.017 (L=24)
+      c2: +0.316 (L=26)
+      j: +0.982 (L=30)
+  family tw, L=24-30: largest excess +1.262 (L=26 c2), N=328794
+      eps: +0.820 (L=26)
+      c2: +1.262 (L=26)
+      j: -0.004 (L=28)
+
+max_resid (largest absolute deviation of O_nn from the thermal curve) per L, over all families and observables:
+  L=16  min 0.1100  max 0.1637  (6 entries)
+  L=18  min 0.1000  max 0.1308  (6 entries)
+  L=20  min 0.0820  max 0.1154  (6 entries)
+  L=22  min 0.0653  max 0.0784  (3 entries)
+  L=24  min 0.0429  max 0.0651  (6 entries)
+  L=26  min 0.0264  max 0.0389  (6 entries)
+  L=28  min 0.0177  max 0.0213  (6 entries)
+  L=30  min 0.0133  max 0.0148  (3 entries)
+  L=16 untw: 0.1100 - 0.1154
+  L=16 tw  : 0.1191 - 0.1637
+  L=28 untw: 0.0177 - 0.0207
+  L=28 tw  : 0.0178 - 0.0213
+  L=30 untw: 0.0133 - 0.0148
+
+Letter: 0.11--0.16 at L=16, here 0.1100-0.1637, and 0.013--0.015 at L=30, here 0.0133-0.0148
+Over L=28-30 together: 0.0133-0.0213 (note: 0.013--0.021)
+
+PER SIZE: entries above the envelope, largest excess, range of max_resid
+  L=16: 0/6 above, largest excess -0.822, max_resid 0.1100-0.1637
+  L=18: 0/6 above, largest excess -0.933, max_resid 0.1000-0.1308
+  L=20: 0/6 above, largest excess -0.951, max_resid 0.0820-0.1154
+  L=22: 0/3 above, largest excess -0.041, max_resid 0.0653-0.0784
+  L=24: 1/6 above, largest excess +0.017, max_resid 0.0429-0.0651
+  L=26: 3/6 above, largest excess +1.262, max_resid 0.0264-0.0389
+  L=28: 2/6 above, largest excess +0.507, max_resid 0.0177-0.0213
+  L=30: 1/3 above, largest excess +0.982, max_resid 0.0133-0.0148
+  above at L>=26: 6, at L=24: 1, at L<=22: 0, total 7 of 42
+
+RESCAN of the banks (same algorithm as code/fibonacci/eth_outlier_scan.py) against the stored json: max |dN| 0, max |d max_z| 0.0e+00, max |d max_resid| 0.0e+00
+
+PART 2: max_resid / (0.3 sqrt(2 ln N) D_b^-1/2)  (1 means 'of the size of')
+           key      N  D mean D@maxres  D min | pred(mean) ratio(mean) ratio(@max) ratio(min)
+  L16|untw|eps    495    99.6      100     99 |    0.10591        1.04        1.04       1.04
+   L16|untw|c2    495    99.6       99     99 |    0.10591        1.04        1.04       1.04
+    L16|untw|j    495    99.6       99     99 |    0.10591        1.09        1.09       1.09
+    L16|tw|eps   2260    73.2       60     60 |    0.13779        1.12        1.01       1.01
+     L16|tw|c2   2260    73.2       61     60 |    0.13779        1.19        1.08       1.08
+      L16|tw|j   2260    73.2       61     60 |    0.13779        0.86        0.79       0.78
+  L18|untw|eps   1901   160.3       91     85 |    0.09207        1.33        1.00       0.97
+   L18|untw|c2   1901   160.3      234     85 |    0.09207        1.10        1.33       0.80
+    L18|untw|j   1901   160.3       91     85 |    0.09207        1.42        1.07       1.03
+    L18|tw|eps   6618   170.8      144    141 |    0.09629        1.11        1.02       1.01
+     L18|tw|c2   6618   170.8      142    141 |    0.09629        1.19        1.09       1.08
+      L18|tw|j   6618   170.8      231    141 |    0.09629        1.04        1.21       0.94
+  L20|untw|eps   5259   377.7      204    204 |    0.06390        1.70        1.25       1.25
+   L20|untw|c2   5259   377.7      213    204 |    0.06390        1.75        1.31       1.29
+    L20|untw|j   5259   377.7      213    204 |    0.06390        1.81        1.36       1.33
+    L20|tw|eps  18132   403.0      335    335 |    0.06618        1.57        1.43       1.43
+     L20|tw|c2  18132   403.0      341    335 |    0.06618        1.49        1.37       1.36
+      L20|tw|j  18132   403.0      341    335 |    0.06618        1.24        1.14       1.13
+  L22|untw|eps  13970   900.0      491    491 |    0.04369        1.79        1.32       1.32
+   L22|untw|c2  13970   900.0      491    491 |    0.04369        1.60        1.18       1.18
+    L22|untw|j  13970   900.0      491    491 |    0.04369        1.49        1.10       1.10
+  L24|untw|eps  36839  2159.1     1203   1183 |    0.02961        1.68        1.26       1.24
+   L24|untw|c2  36839  2159.1     1203   1183 |    0.02961        1.61        1.20       1.19
+    L24|untw|j  36839  2159.1     1183   1183 |    0.02961        2.20        1.63       1.63
+    L24|tw|eps 125256  2307.1     1936   1924 |    0.03026        1.65        1.51       1.51
+     L24|tw|c2 125256  2307.1     1936   1924 |    0.03026        1.58        1.44       1.44
+      L24|tw|j 125256  2307.1     1926   1924 |    0.03026        1.42        1.29       1.29
+  L26|untw|eps  97128  5220.0     2871   2871 |    0.01990        1.95        1.45       1.45
+   L26|untw|c2  97128  5220.0     2871   2871 |    0.01990        1.56        1.16       1.16
+    L26|untw|j  97128  5220.0     2900   2871 |    0.01990        1.42        1.06       1.05
+    L26|tw|eps 328794  5580.2     4678   4660 |    0.02024        1.81        1.66       1.66
+     L26|tw|c2 328794  5580.2     4678   4660 |    0.02024        1.76        1.61       1.61
+      L26|tw|j 328794  5580.2     4678   4660 |    0.02024        1.31        1.20       1.19
+  L28|untw|eps 255738 12688.8     6993   6993 |    0.01329        1.50        1.11       1.11
+   L28|untw|c2 255738 12688.8     7037   6993 |    0.01329        1.33        0.99       0.99
+    L28|untw|j 255738 12688.8     7037   6993 |    0.01329        1.56        1.16       1.16
+    L28|tw|eps 246355 11350.4    11364  11336 |    0.01403        1.41        1.41       1.41
+     L28|tw|c2 246355 11350.4    11364  11336 |    0.01403        1.51        1.52       1.51
+      L28|tw|j 246355 11350.4    11338  11336 |    0.01403        1.27        1.27       1.27
+  L30|untw|eps 672911 31007.2    17114  17102 |    0.00883        1.67        1.24       1.24
+   L30|untw|c2 672911 31007.2    17114  17102 |    0.00883        1.51        1.12       1.12
+    L30|untw|j 672911 31007.2    17113  17102 |    0.00883        1.63        1.21       1.21
+
+per L (min - max over the 3 observables x 2 families):  ratio with D_b = mean | D_b at the max-residual block | D_b = smallest block
+  L=16: 0.86 - 1.19 | 0.79 - 1.09 | 0.78 - 1.09
+  L=18: 1.04 - 1.42 | 1.00 - 1.33 | 0.80 - 1.08
+  L=20: 1.24 - 1.81 | 1.14 - 1.43 | 1.13 - 1.43
+  L=22: 1.49 - 1.79 | 1.10 - 1.32 | 1.10 - 1.32
+  L=24: 1.42 - 2.20 | 1.20 - 1.63 | 1.19 - 1.63
+  L=26: 1.31 - 1.95 | 1.06 - 1.66 | 1.05 - 1.66
+  L=28: 1.27 - 1.56 | 0.99 - 1.52 | 0.99 - 1.51
+  L=30: 1.51 - 1.67 | 1.12 - 1.24 | 1.12 - 1.24
+
+Paper text (note): the largest deviation is within a factor of two of 0.3 sqrt(2 ln N) D_b^(-1/2). Comparison: the largest ratio is 2.20 (L=24) with D_b the mean block dimension, and 1.66 with D_b of the block that holds the largest deviation.

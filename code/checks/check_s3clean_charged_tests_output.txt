@@ -1,0 +1,9 @@
+PASS  1 operators: [T,O]=0, [R,O]=0, U(C)/U(T) charges, orbit average (L=6,7)  max err 5.7e-16 (U(C) Zbar U(C)^dag = xi^2 Zbar)
+   (0s)
+PASS  2 selection rules, Wigner-Eckart (all channels, 5 ops), dressed factorization (L=6,7, full spectra)  forbidden max 1.7e-16 (n=880 channels), nonzero min rms 3.7e-02, WE dev 2.9e-16, DT=Obond dev 2.2e-16, DT e2e2 zero 1.0e-16, windowed vs dense 1.0e-15
+   (0s)
+PASS  3 completeness: sum of channel Frobenius^2 over all blocks = ||O||_F^2 (L=6)  dims 729/729, rel err 3.9e-16 | Zbar 121.500000/121.500000 Zbardag 121.500000/121.500000 iA 243.000000/243.000000 Obond 108.000000/108.000000 DT 108.000000/108.000000
+   (0s)
+PASS  4 e2b = U(T) e2 spans library e2b, production process_task kinematics, channel table = fusion table (L=6,7)  span err 9.0e-16, max kinematic dev 8.0e-15, table match True
+   (0s)
+ALL PASS

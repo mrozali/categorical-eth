@@ -1,0 +1,45 @@
+Product-trace method against explicit 3^L matrices (F_ab = ||P_b O P_a||_F^2, maximal relative difference over the nonzero entries)
+L=4 Zbar: 9.3e-16
+PASS brute force L=4 Z
+L=4 Abar: 6.6e-16
+PASS brute force L=4 A
+L=5 Zbar: 4.7e-16
+PASS brute force L=5 Z
+L=5 Abar: 2.2e-16
+PASS brute force L=5 A
+L=6 Zbar: 1.0e-15
+PASS brute force L=6 Z
+L=6 Abar: 5.3e-16
+PASS brute force L=6 A
+
+L | closed forms: relative difference of (2->1, 2->sgn, 2'->2) from k0 (m+L)/(m+1), k0 (m-L)/(m-1), k0 with k0 = 1/(L m); iAbar ratio against 2m^2/(m^2-1)
+ 4  1.7e-16 2.1e-16 1.9e-16  iA 0.0e+00   Zbar spread (max-min)/mean 2.231e-01  iA |r-2| 2.75e-03  spread/(L 3^(1-L)) 1.506
+PASS closed forms at L=4 (to 1e-12)
+ 5  0.0e+00 0.0e+00 1.8e-16  iA 0.0e+00   Zbar spread (max-min)/mean 9.882e-02  iA |r-2| 3.05e-04  spread/(L 3^(1-L)) 1.601
+PASS closed forms at L=5 (to 1e-12)
+ 6  1.5e-16 1.6e-16 3.2e-16  iA 0.0e+00   Zbar spread (max-min)/mean 4.116e-02  iA |r-2| 3.39e-05  spread/(L 3^(1-L)) 1.667
+PASS closed forms at L=6 (to 1e-12)
+ 7  2.7e-16 4.2e-16 2.8e-16  iA 2.2e-16   Zbar spread (max-min)/mean 1.646e-02  iA |r-2| 3.76e-06  spread/(L 3^(1-L)) 1.714
+PASS closed forms at L=7 (to 1e-12)
+ 8  5.9e-16 2.4e-16 3.6e-16  iA 0.0e+00   Zbar spread (max-min)/mean 6.401e-03  iA |r-2| 4.18e-07  spread/(L 3^(1-L)) 1.750
+PASS closed forms at L=8 (to 1e-12)
+ 9  2.0e-16 0.0e+00 2.0e-16  iA 0.0e+00   Zbar spread (max-min)/mean 2.439e-03  iA |r-2| 4.65e-08  spread/(L 3^(1-L)) 1.778
+PASS closed forms at L=9 (to 1e-12)
+10  1.7e-16 3.3e-16 3.3e-16  iA 0.0e+00   Zbar spread (max-min)/mean 9.145e-04  iA |r-2| 5.16e-09  spread/(L 3^(1-L)) 1.800
+PASS closed forms at L=10 (to 1e-12)
+11  2.8e-16 2.8e-16 4.1e-16  iA 0.0e+00   Zbar spread (max-min)/mean 3.387e-04  iA |r-2| 5.74e-10  spread/(L 3^(1-L)) 1.818
+PASS closed forms at L=11 (to 1e-12)
+12  3.4e-16 2.3e-16 5.6e-16  iA 0.0e+00   Zbar spread (max-min)/mean 1.242e-04  iA |r-2| 6.37e-11  spread/(L 3^(1-L)) 1.833
+PASS closed forms at L=12 (to 1e-12)
+
+Paper text against the recomputed spreads (the quoted two-digit numbers are the values rounded to two significant digits):
+  Zbar spread at L=8: 6.401e-03 (stated 6.4e-03)
+PASS Zbar spread L=8 quoted
+  Zbar spread at L=9: 2.439e-03 (stated 2.4e-03)
+PASS Zbar spread L=9 quoted
+  Zbar spread at L=12: 1.242e-04 (stated 1.2e-04)
+PASS Zbar spread L=12 quoted
+PASS iAbar deviation of the ratio from 2 below 1e-6 for L=8..12 (note)
+PASS spread of order L 3^(1-L): spread/(L 3^(1-L)) between 0.5 and 4 for L=8..12
+
+ALL PASS

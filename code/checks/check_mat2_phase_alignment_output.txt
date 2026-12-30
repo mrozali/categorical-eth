@@ -1,0 +1,38 @@
+
+=== L = 8: 8 blocks of W_1, 8 blocks of W_2, observables eps c2 j w3a w3b c3 c4 ===
+  A  W_1(k) - W_-(k),  one phase per eigenvector: worst residual 2.4e-15
+     W_1(k) - W_-(-k): magnitudes 2.9e-15, with phases at least 0.30
+  B  W_2(k) - conj W_3(-k), j -> -j, one phase per eigenvector: worst residual 2.8e-15
+PASS L=8: W_1 and W_- agree at equal momentum, phases included (< 1e-12)
+PASS L=8: at opposite momenta only the magnitudes agree
+PASS L=8: W_2(k) and conj W_3(-k) agree, phases included (< 1e-12)
+
+=== L = 10: 10 blocks of W_1, 10 blocks of W_2, observables eps c2 j w3a w3b c3 c4 ===
+  A  W_1(k) - W_-(k),  one phase per eigenvector: worst residual 1.1e-14
+     W_1(k) - W_-(-k): magnitudes 1.2e-14, with phases at least 0.27
+  B  W_2(k) - conj W_3(-k), j -> -j, one phase per eigenvector: worst residual 8.5e-15
+PASS L=10: W_1 and W_- agree at equal momentum, phases included (< 1e-12)
+PASS L=10: at opposite momenta only the magnitudes agree
+PASS L=10: W_2(k) and conj W_3(-k) agree, phases included (< 1e-12)
+
+=== L = 12: 12 blocks of W_1, 12 blocks of W_2, observables eps c2 j w3a w3b c3 c4 ===
+  A  W_1(k) - W_-(k),  one phase per eigenvector: worst residual 3.7e-14
+     W_1(k) - W_-(-k): magnitudes 1.2e-14, with phases at least 0.16
+  B  W_2(k) - conj W_3(-k), j -> -j, one phase per eigenvector: worst residual 3.3e-14
+PASS L=12: W_1 and W_- agree at equal momentum, phases included (< 1e-12)
+PASS L=12: at opposite momenta only the magnitudes agree
+PASS L=12: W_2(k) and conj W_3(-k) agree, phases included (< 1e-12)
+
+=== L = 6: twisted chain, dim 29, 5 of the 6 projectors are real ===
+  C  solutions V: dimension 3, invertible True, residuals of V K with P_i 1e-15, H 1e-15, T_tw 5e-15
+     overlaps of V K W_a with (W_1, W_2, W_3): W_1 [13.0, 0.0, 0.0], W_2 [0.0, 0.0, 8.0], W_3 [0.0, 8.0, 0.0]
+PASS L=6: V K commutes with every projector, H and T_tw (< 1e-12)
+PASS L=6: V K maps W_1 to itself and exchanges W_2 and W_3
+
+=== L = 7: twisted chain, dim 47, 6 of the 7 projectors are real ===
+  C  solutions V: dimension 3, invertible True, residuals of V K with P_i 3e-15, H 3e-15, T_tw 7e-15
+     overlaps of V K W_a with (W_1, W_2, W_3): W_1 [21.0, 0.0, 0.0], W_2 [0.0, 0.0, 13.0], W_3 [0.0, 13.0, 0.0]
+PASS L=7: V K commutes with every projector, H and T_tw (< 1e-12)
+PASS L=7: V K maps W_1 to itself and exchanges W_2 and W_3
+
+ALL PASS

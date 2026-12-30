@@ -1,0 +1,77 @@
+=== comparison with stored json (key by key)
+keys equal: True 30 30
+largest abs difference per field: {'N': 0, 'env': 0, 'n_gt5': 0, 'maxabsdev_bond': 0, 'cv_field': 0, 'maxz': 0}
+stored txt vs recomputed txt identical: True
+tab_rare.tex byte for byte: True
+
+=== S15/S16: excess of max|z| over sqrt(2 ln N), per L: max over sectors/observables (and which)
+L=8: max excess 3.024 (tm), per sector: tp:0.67 tm:3.02
+L=9: max excess 2.253 (tm), per sector: e1:1.09 esgn:1.00 e2:1.83 tp:1.87 tm:2.25 c1:0.55 cxi:1.21
+L=10: max excess 1.827 (esgn), per sector: e1:1.46 esgn:1.83 e2:1.80 tp:1.35 tm:1.27 c1:1.42 cxi:1.28
+L=11: max excess 2.079 (e1), per sector: e1:2.08 esgn:1.74 e2:1.54 tp:0.98 tm:1.65 c1:1.38 cxi:1.55
+L=12: max excess 1.154 (e1), per sector: e1:1.15 esgn:1.15 e2:0.99 tp:0.50 tm:0.27 c1:0.56 cxi:0.21
+
+=== S17: maxabsdev_bond range per L
+L=8: 0.103-0.106
+L=9: 0.098-0.149
+L=10: 0.058-0.122
+L=11: 0.048-0.078
+L=12: 0.024-0.061
+
+=== S18: CV of per-eigenstate off-diagonal scale (field), per L, per sector
+L=8: range 0.816-0.825   tp:0.825 tm:0.816
+L=9: range 1.091-1.306   e1:1.306 esgn:1.233 e2:1.188 tp:1.189 tm:1.177 c1:1.227 cxi:1.091
+L=10: range 0.784-0.849   e1:0.849 esgn:0.833 e2:0.820 tp:0.797 tm:0.784 c1:0.803 cxi:0.801
+L=11: range 0.557-0.587   e1:0.573 esgn:0.557 e2:0.578 tp:0.587 tm:0.579 c1:0.564 cxi:0.576
+L=12: range 0.628-0.649   e1:0.642 esgn:0.649 e2:0.628 tp:0.635 tm:0.635 c1:0.645 cxi:0.632
+Gaussian reference sqrt(2/40) = 0.22360679774997896
+
+=== S19: correlation of per-eigenstate off-diagonal scale ms (field; rows = central 20% of window) with the diagonal deviation of the same eigenstate; L=12 (and 9,10,11)
+-- L=12
+   field_dev_pearson_pooled       range over sectors 0.345 - 0.399    0.40 0.40 0.36 0.35 0.34 0.37 0.36
+   field_z_pearson_pooled         range over sectors 0.058 - 0.196    0.20 0.19 0.11 0.08 0.06 0.11 0.09
+   field_dev_spearman_pooled      range over sectors 0.305 - 0.349    0.34 0.35 0.32 0.31 0.30 0.33 0.32
+   field_z_spearman_pooled        range over sectors 0.038 - 0.125    0.13 0.12 0.08 0.06 0.04 0.08 0.06
+   bond_dev_pearson_pooled        range over sectors 0.283 - 0.330    0.33 0.33 0.29 0.28 0.29 0.29 0.30
+   bond_z_pearson_pooled          range over sectors 0.048 - 0.163    0.16 0.15 0.09 0.07 0.05 0.08 0.07
+   three_dev_pearson_pooled       range over sectors 0.303 - 0.354    0.35 0.35 0.32 0.30 0.31 0.32 0.32
+   three_z_pearson_pooled         range over sectors 0.053 - 0.172    0.17 0.16 0.10 0.07 0.05 0.09 0.08
+   field_dev_pearson_blockmean    range over sectors 0.345 - 0.413    0.41 0.41 0.37 0.36 0.34 0.38 0.36
+   field_z_pearson_blockmean      range over sectors 0.058 - 0.208    0.21 0.20 0.12 0.09 0.06 0.12 0.09
+   field |dev| per-block Pearson min/max over all blocks: 0.325 0.462
+-- L=11
+   field_dev_pearson_pooled       range over sectors 0.302 - 0.339    0.31 0.30 0.32 0.33 0.33 0.31 0.34
+   field_z_pearson_pooled         range over sectors 0.042 - 0.144    0.12 0.14 0.07 0.04 0.07 0.06 0.06
+   field_dev_spearman_pooled      range over sectors 0.289 - 0.322    0.31 0.29 0.30 0.32 0.32 0.29 0.32
+   field_z_spearman_pooled        range over sectors 0.007 - 0.083    0.06 0.08 0.02 0.01 0.04 0.02 0.02
+   bond_dev_pearson_pooled        range over sectors 0.237 - 0.275    0.25 0.25 0.26 0.26 0.25 0.24 0.27
+   bond_z_pearson_pooled          range over sectors 0.035 - 0.126    0.11 0.13 0.07 0.03 0.05 0.05 0.05
+   three_dev_pearson_pooled       range over sectors 0.248 - 0.276    0.26 0.26 0.26 0.27 0.26 0.25 0.28
+   three_z_pearson_pooled         range over sectors 0.043 - 0.136    0.12 0.14 0.07 0.04 0.06 0.06 0.06
+   field_dev_pearson_blockmean    range over sectors 0.311 - 0.339    0.32 0.31 0.33 0.34 0.34 0.31 0.34
+   field_z_pearson_blockmean      range over sectors 0.043 - 0.150    0.12 0.15 0.08 0.04 0.08 0.07 0.06
+   field |dev| per-block Pearson min/max over all blocks: 0.253 0.378
+-- L=10
+   field_dev_pearson_pooled       range over sectors 0.391 - 0.482    0.41 0.39 0.46 0.47 0.46 0.44 0.48
+   field_z_pearson_pooled         range over sectors 0.171 - 0.283    0.28 0.28 0.22 0.19 0.17 0.24 0.23
+   field_dev_spearman_pooled      range over sectors 0.484 - 0.548    0.52 0.48 0.55 0.55 0.51 0.53 0.55
+   field_z_spearman_pooled        range over sectors 0.175 - 0.291    0.28 0.29 0.22 0.19 0.17 0.24 0.22
+   bond_dev_pearson_pooled        range over sectors 0.328 - 0.398    0.33 0.34 0.38 0.39 0.39 0.35 0.40
+   bond_z_pearson_pooled          range over sectors 0.121 - 0.230    0.20 0.23 0.18 0.13 0.12 0.17 0.15
+   three_dev_pearson_pooled       range over sectors 0.366 - 0.445    0.37 0.37 0.42 0.44 0.43 0.40 0.45
+   three_z_pearson_pooled         range over sectors 0.143 - 0.274    0.27 0.27 0.22 0.18 0.14 0.22 0.20
+   field_dev_pearson_blockmean    range over sectors 0.391 - 0.483    0.41 0.39 0.48 0.48 0.46 0.45 0.48
+   field_z_pearson_blockmean      range over sectors 0.172 - 0.285    0.28 0.28 0.23 0.20 0.17 0.25 0.23
+   field |dev| per-block Pearson min/max over all blocks: 0.312 0.558
+-- L=9
+   field_dev_pearson_pooled       range over sectors 0.454 - 0.610    0.45 0.50 0.57 0.60 0.60 0.61 0.60
+   field_z_pearson_pooled         range over sectors 0.386 - 0.485    0.39 0.45 0.48 0.48 0.47 0.49 0.48
+   field_dev_spearman_pooled      range over sectors 0.362 - 0.513    0.44 0.36 0.45 0.48 0.51 0.50 0.45
+   field_z_spearman_pooled        range over sectors 0.182 - 0.263    0.22 0.18 0.26 0.26 0.22 0.25 0.26
+   bond_dev_pearson_pooled        range over sectors 0.346 - 0.520    0.35 0.48 0.46 0.52 0.49 0.49 0.51
+   bond_z_pearson_pooled          range over sectors 0.307 - 0.432    0.31 0.42 0.39 0.43 0.39 0.39 0.42
+   three_dev_pearson_pooled       range over sectors 0.395 - 0.558    0.39 0.47 0.49 0.54 0.54 0.56 0.52
+   three_z_pearson_pooled         range over sectors 0.368 - 0.495    0.37 0.44 0.45 0.47 0.46 0.50 0.46
+   field_dev_pearson_blockmean    range over sectors 0.464 - 0.632    0.46 0.50 0.58 0.62 0.63 0.60 0.59
+   field_z_pearson_blockmean      range over sectors 0.394 - 0.505    0.39 0.46 0.50 0.50 0.50 0.48 0.48
+   field |dev| per-block Pearson min/max over all blocks: 0.235 0.766

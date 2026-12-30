@@ -1,0 +1,28 @@
+L=12: dimension 521, ranks of (P_1, P_2, P_3) = (233, 144, 144)
+PASS L=12: T_tw is normal with eigenvalues exp(2 pi i m/5L), to 1e-10
+   s=  1: ratio 1.622230, minus phi +0.004196, relative to s=1     1.00, s^2 = 1
+PASS L=12: s=1 gives 1.6222
+   s= -4: ratio 1.674395, minus phi +0.056362, relative to s=1    13.43, s^2 = 16
+   s=  6: ratio 1.748733, minus phi +0.130699, relative to s=1    31.15, s^2 = 36
+   s= -9: ratio 1.929368, minus phi +0.311334, relative to s=1    74.20, s^2 = 81
+   s= 11: ratio 2.110693, minus phi +0.492659, relative to s=1   117.41, s^2 = 121
+L=14: dimension 1364, ranks of (P_1, P_2, P_3) = (610, 377, 377)
+PASS L=14: T_tw is normal with eigenvalues exp(2 pi i m/5L), to 1e-10
+   s=  1: ratio 1.620705, minus phi +0.002671, relative to s=1     1.00, s^2 = 1
+PASS L=14: s=1 gives 1.6207
+   s= -4: ratio 1.659234, minus phi +0.041200, relative to s=1    15.43, s^2 = 16
+   s=  6: ratio 1.712593, minus phi +0.094559, relative to s=1    35.40, s^2 = 36
+   s= -9: ratio 1.840220, minus phi +0.222186, relative to s=1    83.19, s^2 = 81
+   s= 11: ratio 1.963661, minus phi +0.345627, relative to s=1   129.40, s^2 = 121
+L=16: dimension 3571, ranks of (P_1, P_2, P_3) = (1597, 987, 987)
+PASS L=16: T_tw is normal with eigenvalues exp(2 pi i m/5L), to 1e-10
+   s=  1: ratio 1.620000, minus phi +0.001966, relative to s=1     1.00, s^2 = 1
+PASS L=16: s=1 gives 1.6200
+   s= -4: ratio 1.649460, minus phi +0.031426, relative to s=1    15.99, s^2 = 16
+   s=  6: ratio 1.689795, minus phi +0.071761, relative to s=1    36.51, s^2 = 36
+   s= -9: ratio 1.784979, minus phi +0.166945, relative to s=1    84.93, s^2 = 81
+   s= 11: ratio 1.875125, minus phi +0.257091, relative to s=1   130.79, s^2 = 121
+PASS L=16: deviation relative to s=1 within 10% of s^2
+PASS closer to s^2 at L=16 than at L=12, for |s| = 4, 6, 9
+
+ALL PASS

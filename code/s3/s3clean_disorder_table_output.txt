@@ -1,0 +1,10 @@
+tab_disorder.tex byte for byte identical: True  rows: 56
+
+=== S45 strength ratios I_{a->b}/I_{a'->b} = mean_sq ratio * exp((S_a-S_a')/2), per L
+IT  e2>tp / e1>tp   (expect 1/sqrt2=0.707)              L=8:0.805 L=9:0.726 L=10:0.752 L=11:0.726   range 0.726-0.805
+ITA e2>tm / e1>tm   (expect 0.707)                      L=8:0.732 L=9:0.702 L=10:0.700 L=11:0.699   range 0.699-0.732
+IT  esgn>tm / e2>tm (expect sqrt2=1.414)                L=8:1.290 L=9:1.365 L=10:1.425 L=11:1.396   range 1.290-1.425
+ITA esgn>tp / e2>tp (expect 1.414)                      L=8:1.275 L=9:1.390 L=10:1.437 L=11:1.424   range 1.275-1.437
+IC  esgn>c1 / e1>c1 (expect 1)                          L=8:0.984 L=9:1.047 L=10:1.038 L=11:1.022   range 0.984-1.047
+[other, different targets] IC e2>cxi / e1>c1            L=8:1.397 L=9:1.372 L=10:1.152 L=11:1.327   range 1.152-1.397
+printed in note: 0.73-0.81 (I_T, 1/sqrt2), 0.70-0.73 (I_T A), 1.29-1.43 (I_T, sqrt2), 1.28-1.44 (I_T A), 0.98-1.05 (I_C, 1)

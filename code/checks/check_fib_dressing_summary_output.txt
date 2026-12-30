@@ -1,0 +1,13 @@
+Spread across the eight dressings of the plateau mean.  entries: std/mean (max/min)    [R: also absolute std and range]
+quantity                                          L=16              L=18              L=20
+R = (Imm-Ipp)/Ipm                         0.112 (1.48)      0.128 (1.50)      0.061 (1.19)
+I_pp (raw w)                              0.434 (5.05)      0.447 (5.36)      0.443 (5.66)
+I_mm (raw w)                              0.359 (4.95)      0.351 (4.71)      0.350 (4.56)
+I_pm (raw w)                              0.408 (5.41)      0.409 (5.42)      0.404 (5.46)
+I_pp / |w|^2 (unit-norm w)                0.406 (3.75)      0.405 (3.90)      0.420 (4.09)
+I_mm / |w|^2 (unit-norm w)                0.192 (1.96)      0.205 (1.98)      0.206 (1.95)
+I_pm / |w|^2 (unit-norm w)                0.171 (1.62)      0.170 (1.63)      0.157 (1.60)
+
+Combination R: absolute std across dressings L=16: 0.116, L=18: 0.137, L=20: 0.063; range L=16: 0.870-1.289, L=18: 0.902-1.357, L=20: 0.949-1.132
+Paper text (Letter, subsection "Clebsch--Gordan structure", paragraph "The diagonal term"): the spread across dressings falls to 0.06 at L=20, while the individual I_ab do not converge.
+Comparison: the std of R across the dressings is 0.116 (L=16), 0.137 (L=18), 0.063 (L=20), so it is not monotone in L and is 0.063 at L=20. The relative spread of the individual I_ab across dressings (std/mean) is 0.16 to 0.45 over L = 16, 18, 20 (all I_ab, raw and per unit |w|^2).

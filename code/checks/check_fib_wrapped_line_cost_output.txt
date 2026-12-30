@@ -1,0 +1,26 @@
+(a) staged lasso W_tau of the periodic chain
+L=8: dim 47 = F_7 + F_9 = 13 + 34; eigenvalue phi x13, -1/phi x34; ||W^2 - 1 - W|| = 2.3e-15; Tr W/dim = 4.528986e-04 (formula 4.528986e-04)
+PASS L=8: multiplicities F_(L-1) of phi and F_(L+1) of -1/phi
+PASS L=8: W^2 = 1 + W
+PASS L=8: Tr W/dim = formula
+L=10: dim 123 = F_9 + F_11 = 34 + 89; eigenvalue phi x34, -1/phi x89; ||W^2 - 1 - W|| = 9.0e-15; Tr W/dim = 6.610259e-05 (formula 6.610259e-05)
+PASS L=10: multiplicities F_(L-1) of phi and F_(L+1) of -1/phi
+PASS L=10: W^2 = 1 + W
+PASS L=10: Tr W/dim = formula
+
+(b) Tr W / dim H_1 from the multiplicities, and the ratio |ratio(L+2)/ratio(L)| against phi^-4 = 0.1458980338
+L=  8: Tr W/dim =    0.00045289864   |ratio(L+2)/ratio(L)| = 0.1459544921   relative to phi^-4: 0.000387
+L= 10: Tr W/dim =     6.6102592e-5   |ratio(L+2)/ratio(L)| = 0.1459062714   relative to phi^-4: 5.65e-5
+L= 12: Tr W/dim =     9.6447827e-6   |ratio(L+2)/ratio(L)| = 0.1458992356   relative to phi^-4: 8.24e-6
+L= 16: Tr W/dim =     2.0530306e-7   |ratio(L+2)/ratio(L)| = 0.1458980593   relative to phi^-4: 1.75e-7
+L= 20: Tr W/dim =     4.3701303e-9   |ratio(L+2)/ratio(L)| = 0.1458980343   relative to phi^-4: 3.73e-9
+L= 30: Tr W/dim =    2.8889604e-13   |ratio(L+2)/ratio(L)| = 0.1458980338   relative to phi^-4: 2.47e-13
+L= 40: Tr W/dim =    1.9098039e-17   |ratio(L+2)/ratio(L)| = 0.1458980338   relative to phi^-4: 1.63e-17
+L= 60: Tr W/dim =     8.346092e-26   |ratio(L+2)/ratio(L)| = 0.1458980338   relative to phi^-4: 7.13e-26
+L=100: Tr W/dim =    1.5939399e-42   |ratio(L+2)/ratio(L)| = 0.1458980338   relative to phi^-4: 1.36e-42
+L=200: Tr W/dim =    2.5406445e-84   |ratio(L+2)/ratio(L)| = 0.1458980338   relative to phi^-4: 2.17e-84
+PASS |ratio(L+2)/ratio(L)| -> phi^-4 (within 1e-12 at L = 100)
+PASS ratio(L) phi^(2L) tends to a constant: |ratio(102) phi^204 / (ratio(100) phi^200)| = 1 within 1e-12
+PASS ratio(L) is O(phi^-2L) from L = 8: |ratio| phi^(2L) within (0.3, 3) for L = 8..40
+
+ALL PASS

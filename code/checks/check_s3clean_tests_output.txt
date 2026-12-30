@@ -1,0 +1,17 @@
+PASS  1 [H,T_x]=0, T_x^L=U(x), [H,U(g)]=0, H real symmetric (L=5,6,7; x=e,T,C)  max err 0.0e+00
+   (0s)
+PASS  2 block dimensions (all k, copies, parities) sum to 3^L  L5e:243/243(23 blocks) L5T:243/243(12 blocks) L5C:243/243(16 blocks) L6e:729/729(32 blocks) L6T:729/729(14 blocks) L6C:729/729(20 blocks) L7e:2187/2187(32 blocks) L7T:2187/2187(16 blocks) L7C:2187/2187(22 blocks) L8e:6561/6561(40 blocks) L8T:6561/6561(18 blocks) L8C:6561/6561(26 blocks)
+   (2s)
+PASS  3 union of block spectra = eigvalsh(dense H_x)  L6e 6.0e-14 L6T 9.4e-14 L6C 7.3e-14 L7e 1.5e-13 L7T 1.3e-13 L7C 1.4e-13
+   (3s)
+PASS  4 copy relations (conjugate k<->-k, e2 partner, cxi<->cxi2)  L6: e1(n)~e1(-n) 2e-14 esgn(n)~esgn(-n) 1e-14 e2(n)~e2(-n) 2e-14 e2(n)~e2b(n) 3e-14 e2(n)~e2b(-n) 2e-14 tp(n)~tp(-n) 2e-14 tm(n)~tm(-n) 3e-14 c1(n)~c1(-n) 2e-14 cxi(n)~cxi2(-n) 2e-14 | L7: e1(n)~e1(-n) 2e-14 esgn(n)~esgn(-n) 2e-14 e2(n)~e2(-n) 4e-14 e2(n)~e2b(n) 4e-14 e2(n)~e2b(-n) 4e-14 tp(n)~tp(-n) 5e-14 tm(n)~tm(-n) 4e-14 c1(n)~c1(-n) 4e-14 cxi(n)~cxi2(-n) 5e-14
+   (1s)
+PASS  5 e2 (xi charge, all k) spectrum = old sector_basis e2  dim 243 vs 243, err 3.2e-14
+   (0s)
+PASS  6 no exact degeneracies inside final blocks  L8: 47 blocks, 0 near-degenerate gaps, min gap 6.3e-04 | L9: 45 blocks, 0 near-degenerate gaps, min gap 1.1e-04
+   (6s)
+PASS  7 observables commute with T_x, U(g in centralizer), parity unitaries; block diagonal in final blocks  full-space max 0.0e+00, block leakage 1.2e-15
+   (1s)
+PASS  8 L=10 <r> reproduces quick test (k != -k blocks)  e1 0.5331(quick 0.533) incl.selfconj 0.5333 | esgn 0.5326(quick 0.533) incl.selfconj 0.5299 | e2 0.5259(quick None) incl.selfconj 0.5273 | tp 0.5330(quick 0.533) incl.selfconj 0.5316 | tm 0.5282(quick 0.528) incl.selfconj 0.5282 | c1 0.5298(quick 0.53) incl.selfconj 0.5306 | cxi 0.5294(quick 0.529) incl.selfconj 0.5294
+   (68s)
+ALL PASS

@@ -1,0 +1,8 @@
+8 untw max |Im(O_mn conj O'_mn)| offdiag: {'eps*c2': 2.95e-17, 'eps*j': 1.03e-16, 'c2*j': 1.15e-16}
+8 tw1 max |Im(O_mn conj O'_mn)| offdiag: {'eps*c2': 8.63e-17, 'eps*j': 3.52e-16, 'c2*j': 3.71e-16}
+10 untw max |Im(O_mn conj O'_mn)| offdiag: {'eps*c2': 7.67e-17, 'eps*j': 1.93e-16, 'c2*j': 1.94e-16}
+10 tw1 max |Im(O_mn conj O'_mn)| offdiag: {'eps*c2': 1.13e-16, 'eps*j': 2.87e-16, 'c2*j': 4.37e-16}
+12 untw max |Im(O_mn conj O'_mn)| offdiag: {'eps*c2': 1.54e-16, 'eps*j': 4.76e-16, 'c2*j': 7e-16}
+12 tw1 max |Im(O_mn conj O'_mn)| offdiag: {'eps*c2': 2.71e-16, 'eps*j': 9.5e-16, 'c2*j': 1.33e-15}
+14 untw max |Im(O_mn conj O'_mn)| offdiag: {'eps*c2': 1.64e-15, 'eps*j': 6.6e-15, 'c2*j': 8.63e-15}
+14 tw1 max |Im(O_mn conj O'_mn)| offdiag: {'eps*c2': 5.14e-15, 'eps*j': 1.36e-14, 'c2*j': 1.07e-14}

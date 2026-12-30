@@ -1,0 +1,3 @@
+L=18: imag fraction after lock de-phasing = 1.0e-16 (246s)
+  gates: C_ab = -1.4e-16, C_a2+C_a3 = +1.7e-16, C_b2-C_b3 = +6.7e-16, C_22-C_33 = +4.4e-16
+  entries: c_aa +0.585761  c_bb +0.647869  c_a2 +0.333001  c_b2 +0.262303  c_22 +1.383185  c_23 -0.228802

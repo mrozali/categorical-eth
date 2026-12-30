@@ -1,0 +1,38 @@
+
+--- twisted Hamiltonians H_x, L = 6
+H_e: dimension 729, real symmetric: ||H - H^T|| = 0.0e+00
+H_T: dimension 729, real symmetric: ||H - H^T|| = 0.0e+00
+H_C: dimension 729, real symmetric: ||H - H^T|| = 0.0e+00
+
+--- symmetries of each twisted chain (centralizer of the twist)
+H_e: max |[H_e, U(T)]| = 0.00e+00,  max |[H_e, U(C)]| = 0.00e+00
+H_T: max |[H_T, U(T)]| = 0.00e+00,  max |[H_T, U(C)]| = 3.00e+00
+H_C: max |[H_C, U(C)]| = 0.00e+00,  max |[H_C, U(T)]| = 3.00e+00
+H_e: max |[H_e, T_e]| = 0.00e+00,  max |T_e^L - U(e)| = 0.00e+00  (twisted translation)
+H_T: max |[H_T, T_T]| = 0.00e+00,  max |T_T^L - U(T)| = 0.00e+00  (twisted translation)
+H_C: max |[H_C, T_C]| = 0.00e+00,  max |T_C^L - U(C)| = 0.00e+00  (twisted translation)
+
+--- traces of U(g) and the block dimensions
+Tr U(e) = 729 = 3^L,  Tr U(T) = 1,  Tr U(C) = 0
+(e,1)     in H_e: dimension  122   formula  122
+(e,sgn)   in H_e: dimension  121   formula  121
+(e,2)     in H_e: dimension  243   formula  243
+(t,+)     in H_T: dimension  365   formula  365
+(t,-)     in H_T: dimension  364   formula  364
+(c,1)     in H_C: dimension  243   formula  243
+(c,xi)    in H_C: dimension  243   formula  243
+(c,xi^2)  in H_C: dimension  243   formula  243
+(e,2) is the two-dimensional irrep of S3: the block above is one copy, the other is degenerate with it
+
+--- the blocks exhaust each twisted Hilbert space
+H_e: max |union of block spectra - spectrum| = 5.6e-14
+H_T: max |union of block spectra - spectrum| = 8.7e-14
+H_C: max |union of block spectra - spectrum| = 7.5e-14
+
+--- the complex blocks (c,xi) and (c,xi^2)
+max |Im H(c,xi)| = 0.866   max |Im H(c,1)| = 0.0e+00
+max |spectrum(c,xi) - spectrum(c,xi^2)| = 5.3e-14
+three-cycle acts on (c,xi) as xi: max |U(C) B - xi B| = 3.1e-16
+U(T)R: max |[H_C, U(T)R]| = 0.0e+00,  max |(U(T)R)^2 - 1| = 0.0e+00
+U(T)R maps (c,xi) into (c,xi^2): leakage 3.0e-16
+Theta U(T)R acts within (c,xi): leakage 2.0e-16

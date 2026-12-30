@@ -1,0 +1,16 @@
+  H sparse loop: 0.0s, raw nnz = 240948
+
+===== L=18  (16 blocks, 531s) =====
+    single cap w_a: Gamma_direct = 1.6006   r4 = 3.280
+    single cap w_b: Gamma_direct = 1.5990   r4 = 3.258
+    DOUBLET (proj): Gamma_direct = 1.5027   r4 = 3.063
+    bare (1,1,1,1): Gamma_direct = 1.3778   r4 = 2.607
+        calib REAL: Gamma = 1.5676   (anchor)
+        calib CPLX: Gamma = 1.2710   (anchor)
+  L=18: wall time 532 s
+
+==== SUMMARY: single-cap Gamma (direct estimator) vs pi/2 = 1.5708 and vs the REAL-Gaussian calibration through the same cells ====
+  L  cap w_a  cap w_b  REALcal  CPLXcal | cap-pi/2 (a, b) | cap-REALcal (a, b) | doublet  bare
+ 18   1.6006   1.5990   1.5676   1.2710 | +0.030, +0.028  | +0.033, +0.031  | 1.5027 1.3778
+Paper text: each single cap sits within 2% of Gamma = pi/2 = 1.5708 (Letter).
+Comparison: the direct estimator of the single caps deviates from pi/2 by 1.80% to 1.90% over the sizes printed above (within 2%). The estimator carries an offset of about +0.03, see the REAL-Gaussian calibration through the same cells.

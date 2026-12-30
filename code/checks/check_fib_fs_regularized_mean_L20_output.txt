@@ -1,0 +1,45 @@
+  H sparse loop: 0.0s, raw nnz = 81808
+  H sparse loop: 0.0s, raw nnz = 81808
+  H sparse loop: 0.0s, raw nnz = 42768
+[L=16 done 1s]
+  H sparse loop: 0.0s, raw nnz = 240948
+  H sparse loop: 0.0s, raw nnz = 240948
+  H sparse loop: 0.0s, raw nnz = 125964
+[L=18 done 19s]
+  H sparse loop: 0.0s, raw nnz = 700900
+  H sparse loop: 0.0s, raw nnz = 700900
+  H sparse loop: 0.0s, raw nnz = 366420
+[L=20 done 289s]
+
+W-, lambda=1.25, physical V.  R = median(g) / <g_n(mu)>  (a: pooled mean over all central-half levels, b: mean of block means)
+L     D_b    median g    <g>(mu=0)/median   [bare mean, dominated by smallest gap]
+16    99.6        1369        15.09   (block-mean version 15.09)
+18   232.1        4093         3.72   (block-mean version 3.72)
+20   547.0   1.215e+04         3.97   (block-mean version 3.97)
+
+Reading G: mu = c x global mean spacing of block
+   c |   L=16 (a)   (b)     L=18 (a)   (b)     L=20 (a)   (b)   | spread over L of (a)
+  0.25 |    1.201  1.201      1.270  1.270      1.358  1.358   | max/min = 1.131
+   0.5 |    2.524  2.524      2.463  2.463      2.613  2.613   | max/min = 1.061
+     1 |    6.252  6.252      5.715  5.715      5.660  5.661   | max/min = 1.105
+     2 |   17.841 17.841     15.294 15.292     13.615 13.616   | max/min = 1.310
+     3 |   34.367 34.367     28.522 28.519     23.973 23.975   | max/min = 1.434
+     5 |   80.581 80.581     64.657 64.648     51.586 51.590   | max/min = 1.562
+
+Reading L: mu = c x local spacing (E_{n+5}-E_{n-5})/10
+   c |   L=16 (a)   (b)     L=18 (a)   (b)     L=20 (a)   (b)   | spread over L of (a)
+  0.25 |    0.733  0.733      0.797  0.797      0.794  0.794   | max/min = 1.088
+   0.5 |    1.368  1.368      1.325  1.325      1.345  1.345   | max/min = 1.033
+     1 |    2.962  2.962      2.612  2.612      2.583  2.583   | max/min = 1.147
+     2 |    7.469  7.469      6.095  6.096      5.564  5.564   | max/min = 1.342
+     3 |   13.742 13.742     10.740 10.740      9.161  9.161   | max/min = 1.500
+     5 |   31.260 31.260     23.247 23.248     18.188 18.188   | max/min = 1.719
+
+Diagnostic only (not a fit, nothing tuned): the cutoff c that WOULD give R = 2.6 at each L, by log-linear interpolation of (a)
+  reading G: L=16: c*=0.51, L=18: c*=0.52, L=20: c*=0.50
+  reading L: L=16: c*=0.89, L=18: c*=1.00, L=20: c*=1.01
+
+Paper text (note): with the cutoff set at one local level spacing the regularized mean is a factor 2.6--3.0 below the median.
+Comparison: reading L with c = 1 gives the ratio 2.96 (L=16), 2.61 (L=18), 2.58 (L=20), range 2.58 to 2.96.
+
+TOTAL runtime 289s

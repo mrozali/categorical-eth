@@ -1,0 +1,2 @@
+D(S3): |G|=6, 8 anyons, max fusion multiplicity 1, histogram {0: 396, 1: 116}
+D(D4): |G|=8, 22 anyons, max fusion multiplicity 1, histogram {0: 9912, 1: 736}

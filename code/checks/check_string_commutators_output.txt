@@ -1,0 +1,9 @@
+L=10 l=3 body links 0..2; max-abs commutator per site k=0..9: 9e-01 2e-16 9e-01 1e+00 0e+00 0e+00 0e+00 0e+00 0e+00 1e+00
+L=10 l=5 body links 0..4; max-abs commutator per site k=0..9: 7e-01 1e-16 2e-16 1e-16 7e-01 8e-01 0e+00 0e+00 0e+00 8e-01
+L=10 l=7 body links 0..6; max-abs commutator per site k=0..9: 5e-01 1e-16 1e-16 1e-16 1e-16 1e-16 5e-01 6e-01 0e+00 6e-01
+L=12 l=3 body links 0..2; max-abs commutator per site k=0..11: 9e-01 2e-16 9e-01 1e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 1e+00
+L=12 l=5 body links 0..4; max-abs commutator per site k=0..11: 7e-01 1e-16 2e-16 1e-16 7e-01 8e-01 0e+00 0e+00 0e+00 0e+00 0e+00 8e-01
+L=12 l=7 body links 0..6; max-abs commutator per site k=0..11: 5e-01 1e-16 1e-16 1e-16 1e-16 1e-16 5e-01 6e-01 0e+00 0e+00 0e+00 6e-01
+L=14 l=3 body links 0..2; max-abs commutator per site k=0..13: 9e-01 2e-16 9e-01 1e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 1e+00
+L=14 l=5 body links 0..4; max-abs commutator per site k=0..13: 7e-01 1e-16 2e-16 1e-16 7e-01 8e-01 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 0e+00 8e-01
+L=14 l=7 body links 0..6; max-abs commutator per site k=0..13: 5e-01 1e-16 1e-16 1e-16 1e-16 1e-16 5e-01 6e-01 0e+00 0e+00 0e+00 0e+00 0e+00 6e-01

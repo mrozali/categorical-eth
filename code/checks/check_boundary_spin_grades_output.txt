@@ -1,0 +1,72 @@
+=== boundary-changing operators, L = 12 ===
+  H sparse loop: 0.0s, raw nnz = 8952
+  bases built: untw dim 322, tw dim 521 (0s)
+  [PASS] bulk intertwining P^tw_j D = D P^u_{j-1}: 0.00e+00
+  graded averages done (1s)
+  [PASS] empty spin class s = 1 (no such anyon in Z(Fib)): 1.87e-15
+  [PASS] empty spin class s = 4 (no such anyon in Z(Fib)): 2.45e-15
+  [PASS] Pi_2 O_(class 0) = 0: 2.09e-15
+  [PASS] Pi_3 O_(class 0) = 0: 2.16e-15
+  [PASS] Pi_1 O_(class 2) = 0: 2.84e-15
+  [PASS] Pi_3 O_(class 2) = 0: 2.79e-15
+  [PASS] Pi_1 O_(class 3) = 0: 2.81e-15
+  [PASS] Pi_2 O_(class 3) = 0: 2.60e-15
+  measured pairing: m = (5 * k + off_i) mod 60, off_i = {1: 0, 2: 2, 3: 3}, linear over all k: True
+  --- channels: Gram rank / Gamma / strength (bare insertion) ---
+    W+ -> sector (1): rank 2/4, Gamma = 1.9282, e^S<|M|^2> = 6.203e-02
+    W- -> sector (1): rank 4/4, Gamma = 1.5470, e^S<|M|^2> = 5.313e-02
+    W+ -> sector (2): rank 1/4, Gamma = 1.8456, e^S<|M|^2> = 2.802e-02
+    W- -> sector (2): rank 3/4, Gamma = 1.7959, e^S<|M|^2> = 5.657e-02
+    W+ -> sector (3): rank 1/4, Gamma = 1.8071, e^S<|M|^2> = 1.942e-02
+    W- -> sector (3): rank 3/4, Gamma = 1.7595, e^S<|M|^2> = 5.894e-02
+  chirality asymmetry (vacuum source): strength(2)/strength(3) = 1.443
+  total 1s
+
+=== boundary-changing operators, L = 14 ===
+  H sparse loop: 0.0s, raw nnz = 27342
+  bases built: untw dim 843, tw dim 1364 (1s)
+  [PASS] bulk intertwining P^tw_j D = D P^u_{j-1}: 0.00e+00
+  graded averages done (4s)
+  [PASS] empty spin class s = 1 (no such anyon in Z(Fib)): 3.26e-15
+  [PASS] empty spin class s = 4 (no such anyon in Z(Fib)): 3.61e-15
+  [PASS] Pi_2 O_(class 0) = 0: 3.83e-15
+  [PASS] Pi_3 O_(class 0) = 0: 4.08e-15
+  [PASS] Pi_1 O_(class 2) = 0: 4.58e-15
+  [PASS] Pi_3 O_(class 2) = 0: 3.93e-15
+  [PASS] Pi_1 O_(class 3) = 0: 4.48e-15
+  [PASS] Pi_2 O_(class 3) = 0: 3.89e-15
+  measured pairing: m = (5 * k + off_i) mod 70, off_i = {1: 0, 2: 2, 3: 3}, linear over all k: True
+  --- channels: Gram rank / Gamma / strength (bare insertion) ---
+    W+ -> sector (1): rank 2/4, Gamma = 2.0032, e^S<|M|^2> = 4.827e-02
+    W- -> sector (1): rank 4/4, Gamma = 1.5833, e^S<|M|^2> = 4.602e-02
+    W+ -> sector (2): rank 1/4, Gamma = 1.7413, e^S<|M|^2> = 2.191e-02
+    W- -> sector (2): rank 3/4, Gamma = 1.8906, e^S<|M|^2> = 4.353e-02
+    W+ -> sector (3): rank 1/4, Gamma = 1.8423, e^S<|M|^2> = 1.533e-02
+    W- -> sector (3): rank 3/4, Gamma = 1.7593, e^S<|M|^2> = 4.610e-02
+  chirality asymmetry (vacuum source): strength(2)/strength(3) = 1.429
+  total 8s
+
+=== boundary-changing operators, L = 16 ===
+  H sparse loop: 0.0s, raw nnz = 81808
+  bases built: untw dim 2207, tw dim 3571 (6s)
+  [PASS] bulk intertwining P^tw_j D = D P^u_{j-1}: 0.00e+00
+  graded averages done (26s)
+  [PASS] empty spin class s = 1 (no such anyon in Z(Fib)): 5.54e-15
+  [PASS] empty spin class s = 4 (no such anyon in Z(Fib)): 6.56e-15
+  [PASS] Pi_2 O_(class 0) = 0: 7.10e-15
+  [PASS] Pi_3 O_(class 0) = 0: 6.32e-15
+  [PASS] Pi_1 O_(class 2) = 0: 9.01e-15
+  [PASS] Pi_3 O_(class 2) = 0: 8.01e-15
+  [PASS] Pi_1 O_(class 3) = 0: 8.39e-15
+  [PASS] Pi_2 O_(class 3) = 0: 8.72e-15
+  measured pairing: m = (5 * k + off_i) mod 80, off_i = {1: 0, 2: 2, 3: 3}, linear over all k: True
+  --- channels: Gram rank / Gamma / strength (bare insertion) ---
+    W+ -> sector (1): rank 2/4, Gamma = 2.0616, e^S<|M|^2> = 3.368e-02
+    W- -> sector (1): rank 4/4, Gamma = 1.4968, e^S<|M|^2> = 3.539e-02
+    W+ -> sector (2): rank 1/4, Gamma = 1.8740, e^S<|M|^2> = 1.746e-02
+    W- -> sector (2): rank 3/4, Gamma = 1.8284, e^S<|M|^2> = 3.363e-02
+    W+ -> sector (3): rank 1/4, Gamma = 1.8704, e^S<|M|^2> = 1.167e-02
+    W- -> sector (3): rank 3/4, Gamma = 1.7675, e^S<|M|^2> = 3.866e-02
+  chirality asymmetry (vacuum source): strength(2)/strength(3) = 1.495
+  total 96s
+FAILS []
