@@ -4,6 +4,8 @@ Kristan Jensen, Sridip Pal, Moshe Rozali
 
 We formulate the eigenstate thermalization hypothesis (ETH) for 1+1-dimensional systems with a categorical symmetry. Matrix elements must be resolved by representations of the tube algebra, since resolving them by conserved charges alone can lead to apparent violations of the ETH. A categorical Wigner-Eckart theorem splits matrix elements into Clebsch-Gordan coefficients and reduced matrix elements, which we propose obey the ETH. We test this by exact diagonalization in chains with non-abelian, anomalous and non-invertible symmetries, and give evidence that the smooth part of the reduced matrix elements of local operators is nearly the same in every symmetry sector.
 
+[arXiv:2612.49182](https://arxiv.org/abs/2612.49182)
+
 The [Letter and Supplemental Material](paper/categorical_eth_prl.pdf) describe the ansatz and its tests. The [technical note](supplementary/note/categorical_eth_note.pdf) gives the derivations and numerical procedures. The [data deposit](https://doi.org/10.5281/zenodo.25774284) accompanies [version 1.0.0](https://github.com/mrozali/categorical-eth/releases/tag/v1.0.0).
 
 ## A first calculation
@@ -60,7 +62,9 @@ Use `data/README.md` for the data tree: the small files stored in git, the Zenod
 @misc{CategoricalETHLetter,
   author = {Kristan Jensen and Sridip Pal and Moshe Rozali},
   title  = {Categorical eigenstate thermalization},
-  note   = {Submitted to arXiv},
+  eprint = {2612.49182},
+  archivePrefix = {arXiv},
+  url    = {https://arxiv.org/abs/2612.49182},
   year   = {2026}
 }
 ```

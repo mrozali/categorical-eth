@@ -10,6 +10,7 @@ authors:
   - family-names: "Rozali"
     given-names: "Moshe"
 version: "1.0.0"
+date-released: 2026-12-31
 doi: 10.5281/zenodo.25774284
 license: CC-BY-4.0
 repository-code: "https://github.com/mrozali/categorical-eth"
@@ -32,4 +33,5 @@ preferred-citation:
     - family-names: "Rozali"
       given-names: "Moshe"
   year: 2026
+  url: "https://arxiv.org/abs/2612.49182"
   notes: "Version 1.0.0 of the repository mrozali/categorical-eth."

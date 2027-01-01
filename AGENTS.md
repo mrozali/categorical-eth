@@ -10,7 +10,7 @@ authors:
   - name: "Moshe Rozali"
     affiliation: ""
     github: "mrozali"
-arxiv_id: ""
+arxiv_id: "2612.49182"
 paper_format: "latex"
 version: "1.0.0"
 domain: "condensed-matter"
@@ -73,7 +73,9 @@ The ansatz is tested by exact diagonalization in chains with non-abelian (S_3), 
 @misc{CategoricalETHLetter,
   author = {Kristan Jensen and Sridip Pal and Moshe Rozali},
   title  = {Categorical eigenstate thermalization},
-  note   = {Submitted to arXiv},
+  eprint = {2612.49182},
+  archivePrefix = {arXiv},
+  url    = {https://arxiv.org/abs/2612.49182},
   year   = {2026}
 }
 ```
